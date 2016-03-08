@@ -59,7 +59,8 @@ in Xcode. Then go to Project -> General, enable all these options as below and t
 ![](http://www.pbase.com/arjunrc/image/160606356/medium.jpg). Make sure you use your provisioning profiles.
 
 ##3. Making an Android build
-**Note:** You need to have the Android SDK and build tools installed
+**Note:** You need to have the Android SDK and build tools installed. You also need to have ``gcm.jar`` installed - this is a deprecated library, but I haven't gotten around updating the environment. To get ``gcm.jar``, launch Android SDK Manager, make sure you have enabled obsolete libraries, and install ``Google Cloud Messaging for Android Library`` in Extras. This installs gcm.jar in your SDK path, which in my case is ``/Users/pp/Library/Android/sdk/extras/google/gcm/samples/gcm-demo-client/libs/gcm.jar``. You need to copy that file to ``platforms/android/libs``
+
 To compile a debug build for Android:
 
 ```bash
