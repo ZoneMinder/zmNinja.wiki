@@ -10,6 +10,7 @@ Ionic CLI Version: 1.7.0
 Ionic App Lib Version: 0.5.1-beta.0
 ios-deploy version: Not installed
 ios-sim version: 5.0.2 
+Node Version: v0.12.4
 ```
 
 
@@ -27,10 +28,14 @@ sudo apt-get install -y nodejs
 For other systems:
 Just download [NodeJS](https://nodejs.org) and install it 
 
+Sometimes it is necessary to upgrade or downgrade the nodejs version. To do so you can follow these instructions: [change node version](http://stackoverflow.com/questions/7718313/how-to-change-to-an-older-version-of-node-js) 
+
 **Step 2:** install cordova and ionic
 ```bash
 sudo npm install -g cordova ionic
 ```
+
+If you get a newer version, you should adjust your cordova version to the mentioned version above in order to be able to successfully compile zmNinja. To change the version you can follow these instructions: [change cordova version](https://iphonedevlog.wordpress.com/2014/06/25/updating-and-reverting-to-different-cordova-phonegap-versions)
 
 **Step 3:** download zmNinja
 ```bash
@@ -47,6 +52,15 @@ ionic state restore # this may take time, grab a coffee
 
 Note that when you do ``ionic state restore`` it will all android and iOS directories too. You need to do this step even if you run it in desktop. 
 
+**Step 5:** configure zmNinja for push notification (optional)
+
+If you want to enable zmNinja to receive push notification, you have to install the phonegap-plugin-push.
+```
+cordova plugin add phonegap-plugin-push --variable SENDER_ID=XXXXX
+```
+
+Where the XXXXXXX in SENDER_ID="XXXXXXX" maps to the project number in the Google Developer Console. If you are not creating an Android application you can put in anything for this value. 
+
 ##2. Making an iOS build
 **Note:** You need to be doing this on a mac, with Xcode and the SDK installed
 To compile a debug build for iOS:
@@ -57,6 +71,14 @@ ionic build ios
 This does not produce an iOS ready ipa. What you need to do then is to open `platforms/ios/zmNinja.xcodeproj`
 in Xcode. Then go to Project -> General, enable all these options as below and the compile and deploy on your device
 ![](http://www.pbase.com/arjunrc/image/160606356/medium.jpg). Make sure you use your provisioning profiles.
+
+### Troubleshooting
+
+If you're using the push plugin with a cordova version < 4.0.0 you'll get a linkage error when building zmNinja. 
+```
+ld: '<file.o>' does not contain bitcode. You must rebuild it with bitcode enabled (Xcode setting ENABLE_BITCODE), obtain an updated library from the vendor, or disable bitcode for this target. for architecture arm64 clang: error: linker command failed with exit code 1 (use -v to see invocation)
+```
+To get around this error, you'll have to disable bitcode for your zmNinja project as described in this stackoverflow answer: [Disble bitcode in XCode](http://stackoverflow.com/a/32466484/41679)
 
 ##3. Making an Android build
 **Note:** You need to have the Android SDK and build tools installed. You also need to have ``gcm.jar`` installed - this is a deprecated library, but I haven't gotten around updating the environment. To get ``gcm.jar``, launch Android SDK Manager, make sure you have enabled obsolete libraries, and install ``Google Cloud Messaging for Android Library`` in Extras. This installs gcm.jar in your SDK path, which in my case is ``/Users/pp/Library/Android/sdk/extras/google/gcm/samples/gcm-demo-client/libs/gcm.jar``. You need to copy that file to ``platforms/android/libs``
