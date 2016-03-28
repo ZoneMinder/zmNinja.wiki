@@ -30,7 +30,7 @@ sudo apt-get install -y nodejs
 For other systems:
 Just download [NodeJS](https://nodejs.org) and install it 
 
-Sometimes it is necessary to upgrade or downgrade the nodejs version. To do so you can follow these instructions: [change node version](http://stackoverflow.com/questions/7718313/how-to-change-to-an-older-version-of-node-js) 
+Note that if you land up into issues running the app, specifically, if you see the app consuming all available memory on the device, you may need to downgrade nodeJS to the version mentioned. To do so you can follow these instructions: [change node version](http://stackoverflow.com/questions/7718313/how-to-change-to-an-older-version-of-node-js) 
 
 **Step 2:** install cordova and ionic
 ```bash
