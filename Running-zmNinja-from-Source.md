@@ -80,7 +80,7 @@ If you're using the push plugin with a cordova version < 4.0.0 you'll get a link
 ```
 ld: '<file.o>' does not contain bitcode. You must rebuild it with bitcode enabled (Xcode setting ENABLE_BITCODE), obtain an updated library from the vendor, or disable bitcode for this target. for architecture arm64 clang: error: linker command failed with exit code 1 (use -v to see invocation)
 ```
-To get around this error, you'll have to disable bitcode for your zmNinja project as described in this stackoverflow answer: [Disble bitcode in XCode](http://stackoverflow.com/a/32466484/41679)
+To get around this error, you'll have to disable bitcode for your zmNinja project as described in this stackoverflow answer: [Disable bitcode in XCode](http://stackoverflow.com/a/32466484/41679)
 
 ##3. Making an Android build
 **Note:** You need to have the Android SDK and build tools installed. You also need to have ``gcm.jar`` installed - this is a deprecated library, but I haven't gotten around updating the environment. To get ``gcm.jar``, launch Android SDK Manager, make sure you have enabled obsolete libraries, and install ``Google Cloud Messaging for Android Library`` in Extras. This installs gcm.jar in your SDK path, which in my case is ``/Users/pp/Library/Android/sdk/extras/google/gcm/samples/gcm-demo-client/libs/gcm.jar``. You need to copy that file to ``platforms/android/libs``
