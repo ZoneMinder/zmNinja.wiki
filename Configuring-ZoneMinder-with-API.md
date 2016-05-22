@@ -10,11 +10,10 @@ Instructions for installation are provided below:
 ###For Ubuntu 14.x (Ubuntu systems with systemV)
 * [Easy Way: Install from Package] (https://github.com/pliablepixels/zmNinja/wiki/Easy-Way:-Ubuntu-14,-Install-ZoneMinder-API-from-Package)
 
-###For Debian 8, till an API version is released
-* [Getting APIs to work on Debian 8](https://github.com/pliablepixels/zmNinja/wiki/Getting-APIs-to-work-on-ZM-1.28.x)
-
 ###For CentOS or Fedora
-Note: **The APIs will NOT work on CentOS 6** -- they require PHP 5.4 which is only available with CentOS 7.
+Note: **The APIs will NOT work by default on CentOS 6** -- they require PHP 5.4 which is only available with CentOS 7.
+There are third party packages that you can use as well as other means to upgrade php as documented [here](https://www.freesoftwareservers.com/index.php/2016/05/21/upgrade-to-php-v-5-4-on-centos-6/) that you can follow
+
 * As of Sep 1 2015, knnnigget has released a testing branch of zmrepo. If you are already using zmrepo, edit this file: ```/etc/yum.repos.d/zmrepo-centos-testing.repo``` (for centOS) or ```/etc/yum.repos.d/zmrepo-fedora-testing.repo``` (for Fedora)  and change the line ```enabled=0``` to ```enabled=1```
 Then just do a ```yum update```
 * If you are not using zmrepo, visit [zmrepo](http://zmrepo.zoneminder.com) to set it up. All you really have to do is select your distribution at the bottom of the page and it will show you instructions on what to do. Follow them, get ZoneMinder installed and follow the instructions in the bullet point above to enable the testing repo and upgrade to the API version
