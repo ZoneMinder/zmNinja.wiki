@@ -34,7 +34,7 @@ Note that if you land up into issues running the app, specifically, if you see t
 
 **Step 2:** install cordova and ionic
 ```bash
-sudo npm install -g cordova ionic
+sudo npm install -g cordova ionic@beta # this install ionic2
 ```
 
 If you get a newer version, you should adjust your cordova version to the mentioned version above in order to be able to successfully compile zmNinja. To change the version you can follow these instructions: [change cordova version](https://iphonedevlog.wordpress.com/2014/06/25/updating-and-reverting-to-different-cordova-phonegap-versions)
@@ -49,6 +49,7 @@ git clone https://github.com/pliablepixels/zmNinja.git
 cd zmNinja
 sudo npm install
 sudo npm install -g gulp
+sudo npm install node-sass
 ionic state restore # this may take time, grab a coffee
 ```
 
