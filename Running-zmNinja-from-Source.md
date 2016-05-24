@@ -5,16 +5,31 @@ Version note: The code is compiled using the following versions of tools. **If y
 Also note that more recent versions of the toolchain can cause memory consumption errors as reported [here](https://github.com/pliablepixels/zmNinja/issues/212), so its important, that you use exactly these versions listed below.
 
 ```
-Gulp version:  CLI version 3.9.0
+$ ionic -v
+2.0.0-beta.25
+
+$ionic info
+Cordova CLI: 6.1.1
+Gulp version:  CLI version 3.9.1
 Gulp local:   Local version 3.9.0
-Ionic Version: 1.1.0
-Ionic CLI Version: 1.7.0
-Ionic App Lib Version: 0.5.1-beta.0
+Ionic Framework Version: 1.2.4
+Ionic CLI Version: 2.0.0-beta.25
+Ionic App Lib Version: 2.0.0-beta.15
 ios-deploy version: Not installed
 ios-sim version: 5.0.2 
-Node Version: v0.12.4
-```
+OS: Mac OS X El Capitan
+Node Version: v4.4.4
+Xcode version: Xcode 7.3.1 Build version 7D1014 
 
+```
+For Android, you will need Android Tools and Java
+```
+$java -version
+java version "1.8.0_91"
+Java(TM) SE Runtime Environment (build 1.8.0_91-b14)
+Java HotSpot(TM) 64-Bit Server VM (build 25.91-b14, mixed mode)
+
+```
 
 ## 1. Common steps - Desktop/Android/iOS
 
