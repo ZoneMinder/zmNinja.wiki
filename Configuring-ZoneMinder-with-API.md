@@ -3,7 +3,7 @@ zmNinja uses ZoneMinder APIs. You need to upgrade your ZM to an API version. 1.2
 Instructions for installation are provided below:
 
 ###For Ubuntu 
-https://wiki.zoneminder.com/Ubuntu#Common_Issues_with_Zoneminder_Installation_on_Ubuntu._Includes_upgrade_instructions.21
+Refer to [Bill Bunge's ubuntu page for Zoneminder](https://wiki.zoneminder.com/Ubuntu)
 
 ###For CentOS or Fedora
 Note: **The APIs will NOT work by default on CentOS 6** -- they require PHP 5.4 which is only available with CentOS 7.
