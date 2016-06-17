@@ -4,6 +4,7 @@ Instructions for installation are provided below:
 
 ###For Ubuntu 
 Refer to [Bill Bunge's ubuntu page for Zoneminder](https://wiki.zoneminder.com/Ubuntu)
+( I used to have detailed instructions here, but I don't have time to keep updating them and Bill does an excellent job anyway with his Wiki, so just use that)
 
 ###For CentOS or Fedora
 Note: **The APIs will NOT work by default on CentOS 6** -- they require PHP 5.4 which is only available with CentOS 7.
