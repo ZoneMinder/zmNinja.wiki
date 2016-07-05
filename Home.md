@@ -2,6 +2,8 @@ Check out the table of contents on the right for direct access to sub-topics
 
 [The official zmNinja FAQ] (FAQ) 
 
+[How to make sure your APIs are working in ZM] (https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM)
+
 [Configuring ZoneMinder with APIs] (https://github.com/pliablepixels/zmNinja/wiki/Configuring-ZoneMinder-with-API)
 
 [Compiling zmNinja from source] (https://github.com/pliablepixels/zmNinja/wiki/Running-zmNinja-from-Source) (only if you need to)
