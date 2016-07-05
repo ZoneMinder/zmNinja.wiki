@@ -107,3 +107,8 @@ I'd strongly encourage you to [donate to  to Zoneminder](https://www.bountysourc
 #### I want to donate time/expertise/code ####
 
 Great. Make sure you read the [license](https://github.com/pliablepixels/zmNinja/blob/master/LICENSE) , read the [contributing guidelines](https://github.com/pliablepixels/zmNinja/blob/master/CONTRIBUTING.md) and if it works for you, happy to see what you'd like to do.
+
+#### How to report errors
+
+* I'm not a magician. I don't know why something is not working if you don't provide sufficient inputs. Enable debug logs in zmNinja Developer options and then email me the logs. Thats a good start. 
+* Its often hard to infer a problem especially when its due to some unique apache/nginx mungling you might have done but haven't told me about it. In such cases, try and give me remote access to your ZM for a day. Configure a limited user with just one monitor. It will save hours of frustration (mostly on my side). Thanks
