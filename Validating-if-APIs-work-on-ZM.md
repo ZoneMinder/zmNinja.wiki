@@ -9,7 +9,7 @@
 * Step 2: Log into ZM
 * Step 3: Open another tab in the same browser (**IMPORTANT**: Has to be from the same browser you logged into ZM)
 * Step 4: Type in ``http://server/zm/api`` --> you should see a page with green bars. If you see red, your APIs are **not** working
-* Step 5: Type in ``http://server/zm/api/host/getVersion.json`` --> you should see a response like 👍 
+* Step 5: Type in ``http://server/zm/api/host/getVersion.json`` --> you should see a response like:
 ```
 {
     "version": "1.30.0",
@@ -17,3 +17,11 @@
 }
 ```
 version/apiversion may be different. If you don't see such a response, your APIs are **not** working
+* Step 6: Type in ``http://server/zm/api/host/monitors.json`` --> you should see a JSON list of monitors. If you see no monitors, the login you used does not have read access to monitors. Or you have no monitors. Please correct user permissions
+
+#### zmNinja API notes:
+
+* Please make sure the user credentials you use has:
+** view or edit access to monitors
+** view or edit access to streams
+** view or edit access to system
