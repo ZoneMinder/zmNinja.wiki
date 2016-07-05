@@ -22,6 +22,6 @@ version/apiversion may be different. If you don't see such a response, your APIs
 #### zmNinja API notes:
 
 * Please make sure the user credentials you use has:
-** view or edit access to monitors
-** view or edit access to streams
-** view or edit access to system
+ - view or edit access to monitors
+ - view or edit access to streams
+ - view or edit access to system
