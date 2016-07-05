@@ -11,3 +11,8 @@ Check out the table of contents on the right for direct access to sub-topics
 [Configuring nginx for APIs] (https://github.com/pliablepixels/zmNinja/wiki/How-to-configure-APIs-with-nginx)
 
 [The Ninja loves RaspberryPi] (https://github.com/pliablepixels/zmNinja/wiki/Running-zmNinja-on-ARM-systems-like-raspberry-pi)
+
+### How to report errors
+
+* I'm not a magician. I don't know why something is not working if you don't provide sufficient inputs. Enable debug logs in zmNinja Developer options and then email me the logs. Thats a good start. 
+* Its often hard to infer a problem especially when its due to some unique apache/nginx mungling you might have done but haven't told me about it. In such cases, try and give me remote access to your ZM for a day. Configure a limited user with just one monitor. It will save hours of frustration (mostly on my side). Thanks
