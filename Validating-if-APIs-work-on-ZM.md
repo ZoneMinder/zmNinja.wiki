@@ -25,3 +25,5 @@ version/apiversion may be different. If you don't see such a response, your APIs
  - view or edit access to monitors
  - view or edit access to streams
  - view or edit access to system
+
+* If you are accessing zmNinja remotely, make sure you first access ZM remotely from your desktop browser, ensure it works and then use the same DNS/IP for zmNinja
