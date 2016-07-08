@@ -1,3 +1,4 @@
+
 #### Everything works! but live streaming does not - either in ZoneMinder or ZMNinja ####
 Check if streaming works in the web interface. If it does not work, zmNinja won't work either. Fix ZM first
 
@@ -11,6 +12,38 @@ Go to zmNinja settings and fix your cgi-bin path. the automatic path that is fil
 There are two situations why this may happen
 * You don't have php5-gd installed (or php-gd). You need this package. For ubuntu it's ``sudo apt-get install php5-gd``. **Make sure you restart apache**.
 * It's possible you are not using the latest version of ZM and you need to replace your version of ``web/views/image.php`` with [this](https://raw.githubusercontent.com/abishai/ZoneMinder/551194227d35d7eb300a34fb841c2e6106e42083/web/views/image.php) file
+
+
+#### Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP
+
+This is likely happening if you use self signed SSL certs.
+If you are using self signed certificated, you should make sure the "common name" matches the hostname (or public IP)
+of the server you are installing ZM in. If not, zmNinja's SSL handshake will fail.
+
+If you have used 'make-ssl-cert' or a similar tool that automatically generates the cert for you, its very likely
+you have certificate that uses the 'unix hostname' of your server. That will not work.
+
+Assuming you are usin apache and have SSL enabled, here is how to regenerate the certs
+
+This will create a self-signed certificate/key pair and store it in /etc/apache2/ssl (you may have to create that directory, or store it elsewhere)
+
+```
+sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/apache2/ssl/zoneminder.key -out /etc/apache2/ssl/zoneminder.crt
+```
+
+Next up, edit your apache ssl config (example /etc/apache2/sites-available/default-ssl.conf)
+And add/modify the following lines:
+
+```
+SSLCertificateFile /etc/apache2/ssl/zoneminder.crt
+SSLCertificateKeyFile /etc/apache2/ssl/zoneminder.key
+```
+
+restart apache
+
+```
+sudo service apache2 restart
+```
 
 #### I use self signed certificates with SSL and zmNinja auth doesn't work! (works with http) ####
 
