@@ -4,7 +4,8 @@ Check if streaming works in the web interface. If it does not work, zmNinja won'
 
 #### Everything works! but live streaming does not  in ZMNinja (works in ZoneMinder) ####
 
-Go to zmNinja settings and fix your cgi-bin path. the automatic path that is filled in won't work. Here is a hint, go to zoneminder->options->paths and check the value of the cgi-bin path - your zmNinja path will be "base path of your server" + cgi-bin path. 
+* Try to use the wizard. If it fails,
+* Go to zmNinja settings and fix your cgi-bin path. the automatic path that is filled in won't work. Here is a hint, go to zoneminder->options->paths and check the value of the cgi-bin path - your zmNinja path will be "base path of your server" + cgi-bin path. 
 
 
 #### Everything works! but event viewing does not work - I see question marks ####
