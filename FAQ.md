@@ -103,7 +103,7 @@ Nope. It only sends the latest events. What it does is before sending push notif
 
 #### Oooh. I have 20 cameras and I have 15 phones. I've registered push on all of them and I love getting notifications ####
 
-Awesome. Happy you liked it. But please help me by configuring zones properly so you don't keep routing a huge number of false alarms to my server. ~~Its running in a VM in an iMac and I'd appreciate you tuning your intervals and zones so my server doesn't die.~~ The push server is now hosted by a kind ZMNinja user in Europe on a VM - but please be kind to that load too!
+Awesome. Happy you liked it. But please help me by configuring zones properly so you don't keep routing a huge number of false alarms to my server. ~~Its running in a VM in an iMac and I'd appreciate you tuning your intervals and zones so my server doesn't die.~~ The push server is now hosted by [www.wk-it.net](www.wk-it.net) - thanks Kevin!
 
 
 #### Is this free? ####
