@@ -14,6 +14,26 @@ There are two situations why this may happen
 * You don't have php5-gd installed (or php-gd). You need this package. For ubuntu it's ``sudo apt-get install php5-gd``. **Make sure you restart apache**.
 * It's possible you are not using the latest version of ZM and you need to replace your version of ``web/views/image.php`` with [this](https://raw.githubusercontent.com/abishai/ZoneMinder/551194227d35d7eb300a34fb841c2e6106e42083/web/views/image.php) file
 
+#### APIs are not working ! ZM console works fine.
+
+ZM does not use APIs for its web console. zmNinja does.
+To test if your APIs are working, 
+(replace serverip/zm/api with the path to your APIs)
+
+Open your browser and type in
+```
+http://serverip/zm/api
+```
+Do you see green? Good. Do you see red? Then you have a problem.
+
+Now try
+```
+http://serverip/zm/api/host/getVersion.json
+```
+See 1.29 or 1.30 or something similar ? Good.
+
+Your APIs are working. If not, your APIs are misconfigured.
+Please post in ZM forums (it is not a zmNinja issue)
 
 #### Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP
 
