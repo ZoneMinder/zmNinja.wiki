@@ -6,20 +6,22 @@ Also note that more recent versions of the toolchain can cause memory consumptio
 
 ```
 $ ionic -v
-2.0.0-beta.25
+2.0.0-beta.32
 
 $ionic info
+Your system information:
+
 Cordova CLI: 6.1.1
 Gulp version:  CLI version 3.9.1
-Gulp local:   Local version 3.9.0
-Ionic Framework Version: 1.2.4
-Ionic CLI Version: 2.0.0-beta.25
-Ionic App Lib Version: 2.0.0-beta.15
+Gulp local:   Local version 3.9.1
+Ionic Framework Version: 2.0.0-beta.10
+Ionic CLI Version: 2.0.0-beta.32
+Ionic App Lib Version: 2.0.0-beta.18
 ios-deploy version: Not installed
 ios-sim version: 5.0.2 
 OS: Mac OS X El Capitan
-Node Version: v4.4.4
-Xcode version: Xcode 7.3.1 Build version 7D1014 
+Node Version: v5.11.0
+Xcode version: Xcode 7.3.1 Build version 7D1014
 
 ```
 For Android, you will need Android Tools and Java
@@ -99,7 +101,7 @@ ld: '<file.o>' does not contain bitcode. You must rebuild it with bitcode enable
 To get around this error, you'll have to disable bitcode for your zmNinja project as described in this stackoverflow answer: [Disable bitcode in XCode](http://stackoverflow.com/a/32466484/41679)
 
 ##3. Making an Android build
-**Note:** You need to have the Android SDK and build tools installed. You also need to have ``gcm.jar`` installed - this is a deprecated library, but I haven't gotten around updating the environment. To get ``gcm.jar``, launch Android SDK Manager, make sure you have enabled obsolete libraries, and install ``Google Cloud Messaging for Android Library`` in Extras. This installs gcm.jar in your SDK path, which in my case is ``/Users/pp/Library/Android/sdk/extras/google/gcm/samples/gcm-demo-client/libs/gcm.jar``. You need to copy that file to ``platforms/android/libs``
+**Note:** You need to have the Android SDK and build tools installed. 
 
 To compile a debug build for Android:
 
