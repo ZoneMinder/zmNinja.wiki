@@ -73,7 +73,7 @@ If you are building for other platforms, then you should have downloaded the cor
 * `zmNinja-win32bit` - Win32
 * `zmNinja-win64bit` - Win64
 
-**Step 4:** : Cross your fingers and build
+**Step 4: Cross your fingers and build**
 ```
 cd zmNinja
 ./make_desktop
