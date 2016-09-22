@@ -1,4 +1,67 @@
-> Note: If you are building from source, you are mostly on your own. Please don't expect hand holding.
+> Note: If you are building from source, you are mostly on your own. Please don't expect hand holding. I'm not a nodejs/grunt etc expert and stuff seems to change all the time.
 
 # Building Desktop versions with electron
+
+The desktop binaries you download from my GitHub page are made with electron. I use a mac. The instructions here however are for ubuntu -- you might need to adapt it to whatever you are using.
+
+**Step 1:** Get the right versions of Node JS, npm and all that 
+
+You also need to make sure you have a `node` soft link that when invoked calls nodejs. It seems ubuntu has another package called node, which is not nodejs. When you install nodejs in ubuntu, it is called `nodejs`. Well, that won't work with electron. You need to make it `node`. There may be better solutions to this, I didn't have time to explore.
+
+What I found out was Ubuntu comes with some really old nodeJS version. Here are the steps I did:
+
+```
+sudo apt-get --purge remove node
+sudo apt-get --purge remove nodejs
+sudo apt-get install nodejs
+sudo apt-get install npm
+sudo npm install -g n
+sudo n stable
+sudo ln -sf /usr/local/n/versions/node/6.6.0/bin/node node # replace 6.6.0 with the version that was fetched
+```
+
+At the end of this process you'll have an updated node version. Do a `node -version` from the terminal to make sure its reporting the correct version.
+
+**Step 2:** Install electron and asar
+
+You now need to install electron and some other tools
+
+```
+sudo npm install -g electron
+sudo npm install -g asar
+```
+
+**Step 3:** : Get zmNinja source and set it up to be able to generate desktop binaries
+
+Let's assume your base directory for building is `~/zmninja-src`
+```
+cd ~/zmninja-src
+git clone https://github.com/pliablepixels/zmNinja
+```
+
+when you checkout zmNinja code, you'll find a script called `make-desktop.sh`. This is the script that builds desktop binaries for all platforms. This script expects electron binaries to be present before it starts. It also expects them to be named correctly (more on this later)
+
+In our example, we are building on a linux-64 bit system, so:
+
+Now you need to get the electron binary for your platform, Visit  https://github.com/electron/electron/releases and download the right version. In my case:
+
+```
+mkdir zmNinja-linux-64bit
+cd zmNinja-linux-64bit
+wget https://github.com/electron/electron/releases/download/v1.4.1/electron-v1.4.1-linux-x64.zip
+unzip electron-v1.4.1-linux-x64.zip 
+rm  electron-v1.4.1-linux-x64.zip 
+mv electron zmNinja
+cd ../zmNinja
+```
+
+At this stage, your directory structure should look like
+```
+zmninja-src
+   |---zmNinja
+   |---zmNinja-linux-64bit
+``
+If you are building for other platforms, then you should have downloaded the correct binaries for that platform and the directory name would be one of `zmNinja-linux32bit` `zmNinja-linux64bit` `zmNinja-linuxarm``zmNinja-mac.app` `zmNinja-win32bit` `zmNinja-win64bit`
+
+
 
