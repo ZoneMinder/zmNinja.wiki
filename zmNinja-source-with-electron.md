@@ -60,7 +60,7 @@ At this stage, your directory structure should look like
 zmninja-src
    |---zmNinja
    |---zmNinja-linux-64bit
-``
+```
 If you are building for other platforms, then you should have downloaded the correct binaries for that platform and the directory name would be one of `zmNinja-linux32bit` `zmNinja-linux64bit` `zmNinja-linuxarm``zmNinja-mac.app` `zmNinja-win32bit` `zmNinja-win64bit`
 
 
