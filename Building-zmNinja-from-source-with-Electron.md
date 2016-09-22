@@ -1,6 +1,5 @@
 > Note: If you are building from source, you are mostly on your own. I have very limited time to debug environment differences/package differences between what I have and what you may have. I'm not a nodejs/grunt etc expert and stuff seems to change all the time.
 
-# Building Desktop versions with electron
 
 The desktop binaries you download from my GitHub page are made with electron. I use a mac. The instructions here however are for ubuntu -- you might need to adapt it to whatever you are using.
 
