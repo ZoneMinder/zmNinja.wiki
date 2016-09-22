@@ -3,9 +3,9 @@
 
 The desktop binaries you download from my GitHub page are made with electron. I use a mac. The instructions here however are for ubuntu (chances are more folks will be using some variant of linux to try and compile instead of a mac, so that's why) -- you might need to adapt it to whatever you are using.
 
-**Step 1:** Get the right versions of Node JS, npm and all that 
+**Step 1: Get the right versions of Node JS, npm and all that**
 
-You also need to make sure you have a `node` soft link that when invoked calls nodejs. It seems ubuntu has another package called node, which is not nodejs. When you install nodejs in ubuntu, it is called `nodejs`. Well, that won't work with electron. You need to make it `node`. There may be better solutions to this, I didn't have time to explore.
+You also need to make sure you have a `node` soft link that when invoked calls nodejs. It seems ubuntu has another package called node, which is not nodejs. When you install nodejs in ubuntu, it is called `nodejs`. Well, that won't work with electron. You need to make it `node`. There may be better solutions to this, I didn't have time to explore. If you don't want to remove "node" I suppose you could link nodejs to node in another path and give it priority during install, and other such tricks.
 
 What I found out was Ubuntu comes with some really old nodeJS version. Here are the steps I did:
 
