@@ -122,10 +122,7 @@ Note, if you are facing issues with http/https requests failing, I'd recommend y
 
 **Step 1**: Set up the proxy redirect
 
-```bash
-cp ionic.project.sample ionic.project
-```
-Now edit ionic.project and the in the line that says
+ edit `ionic.config.json` and the in the line that says
 
 ```
 "proxyUrl": "http://server/zm",
