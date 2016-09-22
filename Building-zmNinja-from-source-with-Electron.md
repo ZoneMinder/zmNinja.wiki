@@ -21,7 +21,7 @@ sudo ln -sf /usr/local/n/versions/node/6.6.0/bin/node node # replace 6.6.0 with 
 
 At the end of this process you'll have an updated node version. Do a `node --version` from the terminal to make sure its reporting the correct version.
 
-**Step 2: Install electron and asar **
+**Step 2: Install electron and asar**
 
 You now need to install electron and some other tools
 
@@ -43,7 +43,7 @@ when you checkout zmNinja code, you'll find a script called `make-desktop.sh`. T
 
 In our example, we are building on a linux-64 bit system, so:
 
-Now you need to get the electron binary for your platform, Visit  https://github.com/electron/electron/releases and download the right version. In my case:
+Now you need to get the electron binary for your platform. Visit  [the electron binary release page](https://github.com/electron/electron/releases) and download the right version. In my case:
 
 (Refer to [this part](#otherbins) if you are building for another desktop platform and replace `-linux-x64` with that platform version)
 ```
