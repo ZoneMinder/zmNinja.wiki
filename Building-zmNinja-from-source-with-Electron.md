@@ -62,7 +62,7 @@ zmninja-src
    |---zmNinja
    |---zmNinja-linux-64bit
 ```
-**Do NOT** put this electron folder inside zmNinja. They need to be peer-directories like above.
+**Do NOT** put this zmNinja-linux-64bit folder inside zmNinja. They need to be peer-directories like above. Bad things will happen if you do it. Like, maybe, Superman will die. Oh wait, he probably already did in the latest idiotic Superman vs. Batman movie. Okay, other bad things. 
 
 <a name="otherbins"></a>
 If you are building for other platforms, then you should have downloaded the correct binaries for that platform and the directory name would be one of 
