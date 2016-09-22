@@ -118,7 +118,7 @@ adb install -r platforms/android/build/outputs/apk/android-armv7-debug.apk
 
 ##3. Running it on a desktop
 zmNinja can also run inside your browser as a desktop app. 
-Note, if you are facing issues with http/https requests failing, I'd recommend you go the electron way. My desktop binaries are built using electron. Its a bit of a pain to setup but once done, you can just use my `make_desktop` script to keep building new versions. Instructions here. 
+Note, if you are facing issues with http/https requests failing, I'd recommend you go the electron way. My desktop binaries are built using electron. Its a bit of a pain to setup but once done, you can just use my `make_desktop` script to keep building new versions. Instructions [here](https://github.com/pliablepixels/zmNinja/wiki/zmNinja-source-with-electron). 
 
 **Step 1**: Set up the proxy redirect
 
