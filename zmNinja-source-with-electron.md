@@ -62,6 +62,8 @@ zmninja-src
    |---zmNinja
    |---zmNinja-linux-64bit
 ```
+**Do NOT** put this electron folder inside zmNinja. They need to be peer-directories like above.
+
 <a name="otherbins"></a>
 If you are building for other platforms, then you should have downloaded the correct binaries for that platform and the directory name would be one of 
 * `zmNinja-linux32bit` - Linux 32bit
@@ -71,3 +73,23 @@ If you are building for other platforms, then you should have downloaded the cor
 * `zmNinja-win32bit` - Win32
 * `zmNinja-win64bit` - Win64
 
+**Step 4:** : Cross your fingers and build
+```
+cd zmNinja
+./make_desktop
+```
+
+If this exits without errors, you'll be able to run zmNinja by executing to `~/zmninja-src/zmNinja-linux64but/zmninja`
+
+**Subsequent builds**
+Hack, change stuff, and simply invoke `make-desktop` and you should find an updated version in the above directory.
+
+**Debugging**
+
+When you double click zmNinja, you won't be able to see developer consoles for logs. To be able to do that 
+```
+electron ~/zmninjastc/zmNinja-linux64bit/resources/app.asar
+```
+And you'll see a menu option at the top to launch developer console.
+
+Enjoy.
