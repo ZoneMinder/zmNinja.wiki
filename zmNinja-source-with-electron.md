@@ -1,4 +1,4 @@
-> Note: If you are building from source, you are mostly on your own. Please don't expect hand holding. I'm not a nodejs/grunt etc expert and stuff seems to change all the time.
+> Note: If you are building from source, you are mostly on your own. Please don't expect me to hand hold you through this process now that I wrote up this document. I'm not a nodejs/grunt etc expert and stuff seems to change all the time.
 
 # Building Desktop versions with electron
 
