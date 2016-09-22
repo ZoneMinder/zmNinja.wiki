@@ -45,6 +45,7 @@ In our example, we are building on a linux-64 bit system, so:
 
 Now you need to get the electron binary for your platform, Visit  https://github.com/electron/electron/releases and download the right version. In my case:
 
+(Refer to [this part](#otherbins) if you are building for another desktop platform and replace `-linux-x64` with that platform version)
 ```
 mkdir zmNinja-linux-64bit 
 cd zmNinja-linux-64bit
@@ -69,5 +70,4 @@ If you are building for other platforms, then you should have downloaded the cor
 * `zmNinja-mac.app`  - MacOS
 * `zmNinja-win32bit` - Win32
 * `zmNinja-win64bit` - Win64
-
 
