@@ -77,10 +77,12 @@ If you are building for other platforms, then you should have downloaded the cor
 cd zmNinja
 ./make_desktop
 ```
+If you see many errors like `Recursive process.nextTick detected` followed by `Range error`, you weren't paying attention in Step 1 where I asked you to upgrade node version.
 
 If this exits without errors, you'll be able to run zmNinja by executing to `~/zmninja-src/zmNinja-linux64but/zmninja`
 
 **Subsequent builds**
+
 Hack, change stuff, and simply invoke `make-desktop` and you should find an updated version in the above directory.
 
 **Debugging**
