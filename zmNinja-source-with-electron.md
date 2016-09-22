@@ -46,7 +46,7 @@ In our example, we are building on a linux-64 bit system, so:
 Now you need to get the electron binary for your platform, Visit  https://github.com/electron/electron/releases and download the right version. In my case:
 
 ```
-mkdir zmNinja-linux-64bit
+mkdir zmNinja-linux-64bit 
 cd zmNinja-linux-64bit
 wget https://github.com/electron/electron/releases/download/v1.4.1/electron-v1.4.1-linux-x64.zip
 unzip electron-v1.4.1-linux-x64.zip 
@@ -61,7 +61,13 @@ zmninja-src
    |---zmNinja
    |---zmNinja-linux-64bit
 ```
-If you are building for other platforms, then you should have downloaded the correct binaries for that platform and the directory name would be one of `zmNinja-linux32bit` `zmNinja-linux64bit` `zmNinja-linuxarm``zmNinja-mac.app` `zmNinja-win32bit` `zmNinja-win64bit`
-
+<a name="otherbins"></a>
+If you are building for other platforms, then you should have downloaded the correct binaries for that platform and the directory name would be one of 
+* `zmNinja-linux32bit` - Linux 32bit
+* `zmNinja-linux64bit`  - Linux 64bit
+* `zmNinja-linuxarm` - Linux ARM
+* `zmNinja-mac.app`  - MacOS
+* `zmNinja-win32bit` - Win32
+* `zmNinja-win64bit` - Win64
 
 
