@@ -92,7 +92,7 @@ If this exits without errors, you'll be able to run zmNinja by executing to `~/z
 
 **Subsequent builds**
 
-Hack, change stuff, and simply invoke `make-desktop` and you should find an updated version in the above directory.
+Hack, change stuff, and simply invoke `./make_desktop.sh` and you should find an updated version in the above directory. Make sure you are inside the zmNinja directory when invoking make_desktop.sh -> don't call it from another directory.
 
 **Debugging**
 
