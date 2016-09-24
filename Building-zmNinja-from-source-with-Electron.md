@@ -98,7 +98,7 @@ Hack, change stuff, and simply invoke `./make_desktop.sh` and you should find an
 
 When you double click zmNinja, you won't be able to see developer consoles for logs. To be able to do that 
 ```
-electron ~/zmninjastc/zmNinja-linux64bit/resources/app.asar
+electron ~/zmninja-src/zmNinja-linux64bit/resources/app.asar
 ```
 And you'll see a menu option at the top to launch developer console.
 
