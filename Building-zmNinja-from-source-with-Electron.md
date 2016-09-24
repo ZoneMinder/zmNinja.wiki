@@ -84,7 +84,7 @@ If you are building for other platforms, then you should have downloaded the cor
 **Step 4: Cross your fingers and build**
 ```
 cd zmNinja
-./make_desktop
+./make_desktop.sh
 ```
 If you see many errors like `Recursive process.nextTick detected` followed by `Range error`, you weren't paying attention in Step 1 where I asked you to upgrade node version.
 
