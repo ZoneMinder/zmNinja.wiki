@@ -47,7 +47,7 @@ cd ~/zmninja-src
 git clone https://github.com/pliablepixels/zmNinja
 ```
 
-when you checkout zmNinja code, you'll find a script called `make-desktop.sh`. This is the script that builds desktop binaries for all platforms. This script expects electron binaries to be present before it starts. It also expects them to be named correctly (more on this later)
+when you checkout zmNinja code, you'll find a script called `make_desktop.sh`. This is the script that builds desktop binaries for all platforms. This script expects electron binaries to be present before it starts. It also expects them to be named correctly (more on this later)
 
 In our example, we are building on a linux-64 bit system, so:
 
@@ -92,7 +92,7 @@ If this exits without errors, you'll be able to run zmNinja by executing to `~/z
 
 **Subsequent builds**
 
-Hack, change stuff, and simply invoke `./make_desktop.sh` and you should find an updated version in the above directory. Make sure you are inside the zmNinja directory when invoking make_desktop.sh -> don't call it from another directory.
+Hack, change stuff, and simply invoke `./make_desktop.sh` and you should find an updated version in the above directory. Make sure you are inside the zmNinja directory when invoking `make_desktop.sh` -> don't call it from another directory.
 
 **Debugging**
 
