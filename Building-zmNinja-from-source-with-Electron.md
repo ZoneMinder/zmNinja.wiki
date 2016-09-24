@@ -47,8 +47,8 @@ Now you need to get the electron binary for your platform. Visit  [the electron 
 
 (Refer to [this part](#otherbins) if you are building for another desktop platform and replace `-linux-x64` with that platform version)
 ```
-mkdir zmNinja-linux-64bit 
-cd zmNinja-linux-64bit
+mkdir zmNinja-linux64bit 
+cd zmNinja-linux64bit
 wget https://github.com/electron/electron/releases/download/v1.4.1/electron-v1.4.1-linux-x64.zip
 unzip electron-v1.4.1-linux-x64.zip 
 rm  electron-v1.4.1-linux-x64.zip 
@@ -60,7 +60,7 @@ At this stage, your directory structure should look like
 ```
 zmninja-src
    |---zmNinja
-   |---zmNinja-linux-64bit
+   |---zmNinja-linux64bit
 ```
 **Do NOT** put this zmNinja-linux-64bit folder inside zmNinja. They need to be peer-directories like above. Bad things will happen if you do it. Like, maybe, Superman will die. Oh wait, he probably already did in the latest idiotic Superman vs. Batman movie. Okay, other bad things. 
 
