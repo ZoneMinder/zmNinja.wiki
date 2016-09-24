@@ -29,6 +29,14 @@ You now need to install electron and some other tools
 sudo npm install -g electron
 sudo npm install -g asar
 ```
+Make sure you did this right (with -g)
+```
+pp@ubuntu:~/fiddle/zmNinja/zmNinja-linux64bit$ which electron
+/usr/local/bin/electron
+pp@ubuntu:~/fiddle/zmNinja/zmNinja-linux64bit$ which electron
+/usr/local/bin/electron
+```
+
 (Electron is the application shell that creates an "executable" out of zmNinja and [asar](https://github.com/electron/asar) is used by my `make_desktop` script to pack zmNinja into an archive that electron loads up (not necessary, but cleaner) 
 
 **Step 3:** : Get zmNinja source and set it up to be able to generate desktop binaries
