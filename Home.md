@@ -8,7 +8,7 @@ Check out the table of contents on the right for direct access to sub-topics
 
 [Compiling zmNinja from source - using electron - RECOMMENDED] (https://github.com/pliablepixels/zmNinja/wiki/Building-zmNinja-from-source-with-Electron)
 
-[Compiling zmNinja from source - using ionic serve] (https://github.com/pliablepixels/zmNinja/wiki/Running-zmNinja-from-Source) (only if you need to)
+[Compiling zmNinja from source - using ionic serve] (https://github.com/pliablepixels/zmNinja/wiki/Running-zmNinja-from-Source) 
 
 [Configuring nginx for APIs] (https://github.com/pliablepixels/zmNinja/wiki/How-to-configure-APIs-with-nginx)
 
