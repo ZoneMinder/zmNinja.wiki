@@ -103,7 +103,7 @@ ld: '<file.o>' does not contain bitcode. You must rebuild it with bitcode enable
 To get around this error, you'll have to disable bitcode for your zmNinja project as described in this stackoverflow answer: [Disable bitcode in XCode](http://stackoverflow.com/a/32466484/41679)
 
 ##3. Making an Android build
-**Note:** You need to have the Android SDK and build tools installed. 
+**Note:** You need to have the [Android SDK and build tools](https://developer.android.com/studio/index.html) installed. 
 
 To compile a debug build for Android:
 
