@@ -17,9 +17,8 @@
 }
 ```
 version/apiversion may be different. If you don't see such a response, your APIs are **not** working
-* Step 6: Type in ``http://server/zm/api/monitors.json`` --> you should see a JSON list of monitors. If you see no monitors, the login you used does not have read access to monitors. Or you have no monitors. Please correct user permissions
 
-Also make sure you can see monitors and events:
+* Step 6:make sure you can see monitors and events:
 
 Type in ``http://server/zm/api/monitors.json`` --> you should see a response like:
 ```
@@ -42,6 +41,9 @@ Type in ``http://server/zm/api/events`` --> you should see a response like: (thi
 {"events":[{"Event":{ <many more details> }}]}
 ```
 
+** Top reasons why monitors and events API returns blank while getVersion works:**
+* A
+* B
 
 #### zmNinja API notes:
 
