@@ -35,10 +35,12 @@ Type in ``http://server/zm/api/monitors.json`` --> you should see a response lik
 
 ```
 
-Type in ``http://server/zm/api/events`` --> you should see a response like:
+Type in ``http://server/zm/api/events`` --> you should see a response like: (this list may be an empty set if you don't have events but you will still see the `{"events":[]}` text - if you find the page empty, your APIs have a problem. Please post in the ZM forums (**please DON'T contact** me as its not a zmNinja bug)
+
 ```
 {"events":[{"Event":{ <many more details> }}]}
 ```
+
 
 #### zmNinja API notes:
 
