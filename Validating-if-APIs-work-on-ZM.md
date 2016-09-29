@@ -44,7 +44,9 @@ Type in ``http://server/zm/api/events`` --> you should see a response like: (thi
 *Top reasons why monitors and events API returns blank while getVersion works:*
 * You don't have monitor/event view permissions allocated to the user
 * You have an invalid camera definition (happens sometimes when you remove and re-add cameras)
-* If you are using non UTF8 characters in your monitor names/zone names this can cause issues. Apply [this](https://github.com/ZoneMinder/ZoneMinder/pull/1635) patch to your `database.php` file in this case if its not already patched (basically uncomment utf-8)
+* If you are using non UTF8 characters in your monitor names/zone names this can cause issues. Edit `/usr/share/zoneminder/www/api/app/Config/database.php` (assuming ZM is in /usr/share) and make sure `'encoding' => 'utf8'` is *uncommented* (remove `//`) around line 74. I've submitted a [patch](https://github.com/ZoneMinder/ZoneMinder/pull/1635/commits/92d7cad5f154359a5b249d7a63fb5034f7d1b51a) but till its merged, you might have to do it manually. 
+
+
 
 #### zmNinja API notes:
 
