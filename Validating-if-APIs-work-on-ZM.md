@@ -19,6 +19,27 @@
 version/apiversion may be different. If you don't see such a response, your APIs are **not** working
 * Step 6: Type in ``http://server/zm/api/monitors.json`` --> you should see a JSON list of monitors. If you see no monitors, the login you used does not have read access to monitors. Or you have no monitors. Please correct user permissions
 
+Also make sure you can see monitors and events:
+
+Type in ``http://server/zm/api/monitors.json`` --> you should see a response like:
+```
+{
+    "monitors": [
+        {
+            "Monitor": {
+                <lots of additional details>
+            },
+            <more monitor objects if you have more than one>
+        }]
+}
+
+```
+
+Type in ``http://server/zm/api/events`` --> you should see a response like:
+```
+{"events":[{"Event":{ <many more details> }}]}
+```
+
 #### zmNinja API notes:
 
 * Please make sure the user credentials you use has:
