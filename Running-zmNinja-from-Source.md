@@ -60,7 +60,7 @@ If you get a newer version, you should adjust your cordova version to the mentio
 
 **Step 3:** download zmNinja
 ```bash
-git clone https://github.com/pliablepixels/zmNinja.git
+git clone --depth 1 https://github.com/pliablepixels/zmNinja.git
 ```
 
 **Step 4:** configure zmNinja and get all required plugins
