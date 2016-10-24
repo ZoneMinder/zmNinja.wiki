@@ -51,7 +51,7 @@ sudo ln -s /usr/local/n/versions/node/6.6.0/lib/node_modules/electron/cli.js /us
 Let's assume your base directory for building is `~/zmninja-src`
 ```
 cd ~/zmninja-src
-git clone https://github.com/pliablepixels/zmNinja
+git clone --depth 1 https://github.com/pliablepixels/zmNinja 
 ```
 
 when you checkout zmNinja code, you'll find a script called `make_desktop.sh`. This is the script that builds desktop binaries for all platforms. This script expects electron binaries to be present before it starts. It also expects them to be named correctly (more on this later)
