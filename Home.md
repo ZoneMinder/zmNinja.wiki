@@ -4,6 +4,8 @@ Check out the table of contents on the right for direct access to sub-topics
 
 [How to make sure your APIs are working in ZM] (https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM)
 
+[Contributing a new language] (https://github.com/pliablepixels/zmNinja/blob/master/www/lang/README.md)
+
 [Configuring ZoneMinder with APIs] (https://github.com/pliablepixels/zmNinja/wiki/Configuring-ZoneMinder-with-API)
 
 [Desktop Version - Compiling zmNinja from source - using electron - RECOMMENDED] (https://github.com/pliablepixels/zmNinja/wiki/Desktop--Version:Building-zmNinja-from-source-with-Electron)
