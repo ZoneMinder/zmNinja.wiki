@@ -33,8 +33,8 @@ Make sure you did this right (with -g)
 ```
 pp@ubuntu:~/fiddle/zmNinja/zmNinja-linux64bit$ which electron
 /usr/local/bin/electron
-pp@ubuntu:~/fiddle/zmNinja/zmNinja-linux64bit$ which electron
-/usr/local/bin/electron
+pp@ubuntu:~/fiddle/zmNinja/zmNinja-linux64bit$ which asar
+/usr/local/bin/asar
 ```
 
 Note: [@PartialVolume](https://github.com/PartialVolume) noted that in his Kubuntu system, these links were not created and he manually had to do:
