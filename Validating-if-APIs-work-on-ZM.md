@@ -1,10 +1,10 @@
 #### Please make sure you go through this before you wonder why zmNinja is not working.
-(Note - nginx users, if you are facing API issues, please see if [this page](https://github.com/pliablepixels/zmNinja/wiki/How-to-configure-APIs-with-nginx) helps)
 
 > Assumption: 
 > Your ZM server is accessible at ``http://server/zm`` -> replace this with your actual path
 
 ##### Make sure ZM APIs are working:
+(Note - nginx users, if you are facing API issues, please see if [this page](https://github.com/pliablepixels/zmNinja/wiki/How-to-configure-APIs-with-nginx) helps)
 
 * Step 1: Open up a browser
 * Step 2: Log into ZM
