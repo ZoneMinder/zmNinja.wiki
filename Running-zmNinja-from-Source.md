@@ -53,7 +53,7 @@ Note that if you land up into issues running the app, specifically, if you see t
 
 **Step 2:** install cordova and ionic
 ```bash
-sudo npm install -g cordova ionic@beta # this install ionic2
+sudo npm install -g cordova ionic # this install ionic2
 ```
 
 If you get a newer version, you should adjust your cordova version to the mentioned version above in order to be able to successfully compile zmNinja. To change the version you can follow these instructions: [change cordova version](https://iphonedevlog.wordpress.com/2014/06/25/updating-and-reverting-to-different-cordova-phonegap-versions)
@@ -120,7 +120,7 @@ adb install -r platforms/android/build/outputs/apk/android-armv7-debug.apk
 
 ##3. Running it on a desktop
 zmNinja can also run inside your browser as a desktop app. 
-Note, if you are facing issues with http/https requests failing, I'd recommend you go the electron way. My desktop binaries are built using electron. Its a bit of a pain to set up but once done, you can just use my `make_desktop` script to keep building new versions. Instructions [HERE](https://github.com/pliablepixels/zmNinja/wiki/Building-zmNinja-from-source-with-Electron). 
+Note, if you are facing issues with http/https requests failing, I'd recommend you go the electron way. My desktop binaries are built using electron. Its a bit of a pain to set up but once done, you can just use my `make_desktop` script to keep building new versions. Instructions [HERE](https://github.com/pliablepixels/zmNinja/wiki/Desktop--Version:Building-zmNinja-from-source-with-Electron). 
 
 **Step 1**: Set up the proxy redirect
 
