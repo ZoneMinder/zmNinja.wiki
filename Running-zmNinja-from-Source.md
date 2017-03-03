@@ -8,22 +8,22 @@ Also note that more recent versions of the toolchain can cause memory consumptio
 
 ```
 $ ionic -v
-2.0.0-beta.32
+2.1.17
 
 $ionic info
 Your system information:
 
-Cordova CLI: 6.1.1
-Gulp version:  CLI version 3.9.1
-Gulp local:   Local version 3.9.1
-Ionic Framework Version: 2.0.0-beta.10
-Ionic CLI Version: 2.0.0-beta.32
-Ionic App Lib Version: 2.0.0-beta.18
-ios-deploy version: Not installed
+Your system information:
+
+Cordova CLI: 6.5.0 
+Ionic Framework Version: 2.0.0-rc.1
+Ionic CLI Version: 2.1.17
+Ionic App Lib Version: 2.1.7
+ios-deploy version: 1.9.0 
 ios-sim version: 5.0.2 
-OS: Mac OS X El Capitan
+OS: macOS Sierra
 Node Version: v5.11.0
-Xcode version: Xcode 7.3.1 Build version 7D1014
+Xcode version: Xcode 8.2.1 Build version 8C1002
 
 ```
 For Android, you will need Android Tools and Java
