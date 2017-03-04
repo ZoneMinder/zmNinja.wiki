@@ -95,7 +95,7 @@ cd zmNinja
 ```
 If you see many errors like `Recursive process.nextTick detected` followed by `Range error`, you weren't paying attention in [Step 1](#dontforget) where I asked you to upgrade node version.
 
-If this exits without errors, you'll be able to run zmNinja by executing to `~/zmninja-src/zmNinja-linux64but/zmninja`
+If this exits without errors, you'll be able to run zmNinja by executing to `~/zmninja-src/zmNinja-linux64bit/zmninja`
 
 **Subsequent builds**
 
