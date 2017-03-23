@@ -12,9 +12,9 @@ Check out the table of contents on the right for direct access to sub-topics
 
 [Compiling zmNinja from source - using ionic serve](https://github.com/pliablepixels/zmNinja/wiki/Running-zmNinja-from-Source) 
 
-[Configuring nginx for APIs] (https://github.com/pliablepixels/zmNinja/wiki/How-to-configure-APIs-with-nginx)
+[Configuring nginx for APIs](https://github.com/pliablepixels/zmNinja/wiki/How-to-configure-APIs-with-nginx)
 
-[The Ninja loves RaspberryPi] (https://github.com/pliablepixels/zmNinja/wiki/Running-zmNinja-on-ARM-systems-like-raspberry-pi)
+[The Ninja loves RaspberryPi](https://github.com/pliablepixels/zmNinja/wiki/Running-zmNinja-on-ARM-systems-like-raspberry-pi)
 
 ### How to report errors
 
