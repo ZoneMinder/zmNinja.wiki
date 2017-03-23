@@ -1,6 +1,6 @@
 Check out the table of contents on the right for direct access to sub-topics
 
-**The official zmNinja FAQ (FAQ) **
+# The official zmNinja FAQ (FAQ)
 
 [How to make sure your APIs are working in ZM] (https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM)
 
