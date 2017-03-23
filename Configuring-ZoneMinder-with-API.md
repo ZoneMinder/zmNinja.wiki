@@ -2,11 +2,11 @@ zmNinja uses ZoneMinder APIs. You need to upgrade your ZM to an API version. 1.2
 
 Instructions for installation are provided below:
 
-###For Ubuntu 
+## For Ubuntu 
 Refer to [Bill Bunge's ubuntu page for Zoneminder](https://wiki.zoneminder.com/Ubuntu)
 ( I used to have detailed instructions here, but I don't have time to keep updating them and Bill does an excellent job anyway with his Wiki, so just use that)
 
-###For CentOS or Fedora
+## For CentOS or Fedora
 Note: **The APIs will NOT work by default on CentOS 6** -- they require PHP 5.4 which is only available with CentOS 7.
 There are third party packages that you can use as well as other means to upgrade php as documented [here](https://www.freesoftwareservers.com/index.php/2016/05/21/upgrade-to-php-v-5-4-on-centos-6/) that you can follow
 
@@ -16,6 +16,6 @@ Then just do a ```yum update```
 * Note that if you have changed the DB login/password after installing ZM, you need to modify the API's Database.php file to reflect this change. Please see **Step 6** of [this](https://github.com/pliablepixels/zmNinja/wiki/Easy-Way:-Ubuntu-15,-Install-ZoneMinder-API-from-Package) tutorial
 
 
-###Note before you send me an email that zmNinja is not working:
+## Note before you send me an email that zmNinja is not working:
 * Unless Zoneminder is installed and working (along with a working video feed), zmNinja will not work
 * If you are facing problems with ZoneMinder please join [irc.freenode.net](http://webchat.freenode.net/) and join the channel: #zoneminder or post in the [ZoneMinder forums](http://www.zoneminder.com/forums/viewforum.php?f=32) instead of emailing ZM problems to me
