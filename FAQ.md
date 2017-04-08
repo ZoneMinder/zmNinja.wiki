@@ -9,8 +9,10 @@ Check if streaming works in the web interface. If it does not work, zmNinja won'
 
 
 #### Everything works! but event viewing does not work - I see question marks ####
-* Look at apache error logs - it often gives you hints 
+* Look at apache error logs - it often gives you hints
+ 
 If you are using ZM < 1.30:
+
 * You don't have php5-gd installed (or php-gd). You need this package. For ubuntu it's ``sudo apt-get install php5-gd``. **Make sure you restart apache**.
 * It's possible you are not using the latest version of ZM and you need to replace your version of ``web/views/image.php`` with [this](https://raw.githubusercontent.com/abishai/ZoneMinder/551194227d35d7eb300a34fb841c2e6106e42083/web/views/image.php) file
 
