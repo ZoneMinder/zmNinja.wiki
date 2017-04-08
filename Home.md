@@ -2,6 +2,8 @@ Check out the table of contents on the right for direct access to sub-topics
 
 # The official zmNinja FAQ (FAQ)
 
+[General Troubleshooting and Common Issues](https://github.com/pliablepixels/zmNinja/wiki/FAQ)
+
 [How to make sure your APIs are working in ZM](https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM)
 
 [Contributing a new language](https://github.com/pliablepixels/zmNinja/blob/master/www/lang/README.md)
