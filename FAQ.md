@@ -7,6 +7,11 @@ Check if streaming works in the web interface. If it does not work, zmNinja won'
 * Try to use the wizard. If it fails,
 * Go to zmNinja settings and fix your cgi-bin path. the automatic path that is filled in won't work. Here is a hint, go to zoneminder->options->paths and check the value of the cgi-bin path - your zmNinja path will be "base path of your server" + cgi-bin path. 
 
+
+#### zmNinja is unable to reach my ZoneMinder server but I tried on a regular browser (Firefox/Opera/IE) and it I can reach it ####
+
+zmNinja on Android and Desktops uses an embedded chrome browser. Chrome marks certain ports as "unsafe" and won't allow connections to go out. The list of ports to avoid are [here](http://tech-stuff.org/which-ports-are-considered-unsafe-in-browsers/)
+
 #### The Montage screen is causing issues with my ZM server - I get connection timeout issues or MySQL connection problems ###
 
 * zmNinja uses a different approach to display montage than ZoneMinder. In zmNinja montage screen, I display a snapshot of each monitor and refresh it every few seconds. This results in many short TCP connections constantly being opened and closed. The reason I have to do this is Chrome only allows 6 connections to a domain, which means if I don't keep terminating TCP connections, I won't be able to show more than 6 monitors. Each time I open a new TCP connection for a snapshot, the ZM backend invokes mySQL to authenticate the request. You will need to increase mySQL `max_connections` in `my.cnf` if you are facing time_wait/timeout issues.
