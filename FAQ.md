@@ -160,7 +160,7 @@ No. But the ZM developers are amazing people who have been very helpful.
 
 #### I want to donate money ####
 
-I'd strongly encourage you to [donate to  to Zoneminder](https://www.bountysource.com/teams/zoneminder). They need funds much more than I do as ZoneMinder is a very complex product. If you have already, or would still like to donate to zmNinja, let me know and I'll set up a donation page (which I don't have now). 
+You could either [donate to  to Zoneminder](https://www.bountysource.com/teams/zoneminder) or [donate to zmNinja](https://salt.bountysource.com/teams/zmninja). Donations to ZoneMinder don't contribute to zmNinja, but the ZoneMinder devs will benefit from it, which is fine too.
 
 #### I want to donate time/expertise/code ####
 
