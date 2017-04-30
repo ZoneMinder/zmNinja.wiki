@@ -1,3 +1,5 @@
+* DEPRECATED - please don't ask for support on ZM 1.28. You should consider upgrading ZM *
+
 **Instructions to get APIs working on ZM 1.28.x, till a debian port is released**
 
 > Note: zmNinja will work after you make these changes, but there are still some important changes (not related to APIs)
