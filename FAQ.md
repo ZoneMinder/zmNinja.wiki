@@ -34,6 +34,8 @@ ZM does not use APIs for its web console. zmNinja does.
 To test if your APIs are working, 
 (replace serverip/zm/api with the path to your APIs)
 
+**Note**: If you are on ZM 1.30.2 or above, `http://serverip/zm/api/` will return an error. That's fine. 1.30.2 fixed some security issues which resulted in this page being turned off. If you are on ZM 1.30.2 or above skip to the next part that says "Now try"
+
 Open your browser and type in
 ```
 http://serverip/zm/api
