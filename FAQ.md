@@ -3,7 +3,8 @@
 ZoneMinder changed API packaging with ZM 1.30.2 and above. You will have to read your distro notes on how to **properly** update. Read [this](https://forums.zoneminder.com/viewtopic.php?f=36&t=26002&start=30&hilit=api+broken) thread. Before you think zmNinja is the problem, make sure your [APIs are working](https://github.com/pliablepixels/zmNinja/wiki/FAQ#apis-are-not-working--zm-console-works-fine). Summary of reasons why zmNinja might have stopped working:
 - You did not check if your APIs are working after the upgrade 
 - You did not upgrade properly (just updating the ZM package without following distro instructions with ZM is not sufficient)
-- You are missing some key CakePHP modules, likely `php5-apc` which would have been installed if you read all the package instructions
+- You are missing some key CakePHP modules, likely `php5-apc` which would have been installed if you read all the package instructions. You can install it manually
+- You might need to restart your system after upgrading (properly)
 
 #### Everything works! but live streaming does not - either in ZoneMinder or ZMNinja ####
 Check if streaming works in the web interface. If it does not work, zmNinja won't work either. Fix ZM first
