@@ -1,3 +1,21 @@
+### zmNinja is suddenly showing Red Xs for images - APIs are working, ZM is working and I did not upgrade ZM either!
+
+It seems the latest update of Chrome (v59) broke access if used with basic credentials. The bug report is [here](https://bugs.chromium.org/p/chromium/issues/detail?id=435547#c33)
+
+How this affects you: 
+* If you are running zmNinja on Android
+* AND your Chrome version shows version 59.x (or maybe even 60.x)
+* AND you are using HTTP Basic Authentication
+
+Then your images won't show. According to Chrome developers, a fix will be posted in v61 of Chrome.
+
+Possible Workarounds:
+ * Disable HTTP Basic auth for now
+ * Downgrade Chrome
+ * Wait for v61 to be released (of Chrome) _and_ hope they fix the bug (I can't control when the fix is provided by Google)
+ * Shoot me an email for an interim version of the app that uses crosswalk - it essentially bundles its own browser, but you'll have to delete your existing zmNinja app before you install the new APK and it won't auto upgrade (its a sideloaded app)
+
+
 ### I upgraded ZoneMinder to 1.30.2 or above and zmNinja stopped working!
 
 ZoneMinder changed API packaging with ZM 1.30.2 and above. You will have to read your distro notes on how to **properly** update. Read [this](https://forums.zoneminder.com/viewtopic.php?f=36&t=26002&start=30&hilit=api+broken) thread. Before you think zmNinja is the problem, make sure your [APIs are working](https://github.com/pliablepixels/zmNinja/wiki/FAQ#apis-are-not-working--zm-console-works-fine). Summary of reasons why zmNinja might have stopped working:
