@@ -15,6 +15,8 @@ Possible Workarounds:
  * Wait for v61 to be released (of Chrome) _and_ hope they fix the bug (I can't control when the fix is provided by Google)
  * Shoot me an email for an interim version of the app that uses crosswalk - it essentially bundles its own browser, but you'll have to delete your existing zmNinja app before you install the new APK and it won't auto upgrade (its a sideloaded app)
 
+### zmNinja is showing Red X for live view, but I can see events?
+The chances are very high that you have enabled ZoneMinder's [Multi-Server](http://zoneminder.readthedocs.io/en/stable/installationguide/multiserver.html) option and you entered something like `localhost` in server settings. DON'T. You can't enter localhost. If you are not using multi-server, remove any server settings. If you are using multi-server, you need to put in a valid server IP or hostname, not `localhost`
 
 ### I upgraded ZoneMinder to 1.30.2 or above and zmNinja stopped working!
 
