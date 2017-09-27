@@ -73,6 +73,7 @@ sudo npm install node-sass
 cd zmNinja
 npm install
 bower install
+cordova plugin add https://github.com/pliablepixels/email-composer --nofetch --save
 ionic cordova platform add ios # if you need iOS
 ionic cordova platform add android #if you need Android
 
