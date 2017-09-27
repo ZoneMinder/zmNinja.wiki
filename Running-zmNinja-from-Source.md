@@ -4,34 +4,36 @@
 
 Version note: The code is compiled using the following versions of tools. **If you are using newer versions of ionic the code may not compile - I don't have the time to upgrade yet. Finally, if you choose to go the source route, I expect you to spend a lot of time yourself debugging first before you create an issue. Even if you do create an issue, I have very limited bandwidth to debug source compilation issues for you.** Thanks.
 
-Also note that more recent versions of the toolchain can cause memory consumption errors as reported [here](https://github.com/pliablepixels/zmNinja/issues/212), so its important, that you use exactly these versions listed below.
 
 ```
-$ ionic -v
-2.1.17
+cli packages: (/usr/local/lib/node_modules)
 
-$ionic info
-Your system information:
+    @ionic/cli-utils  : 1.12.0
+    ionic (Ionic CLI) : 3.12.0
 
-Your system information:
+global packages:
 
-Cordova CLI: 6.5.0 
-Ionic Framework Version: 2.0.0-rc.1
-Ionic CLI Version: 2.1.17
-Ionic App Lib Version: 2.1.7
-ios-deploy version: 1.9.0 
-ios-sim version: 5.0.2 
-OS: macOS Sierra
-Node Version: v5.11.0
-Xcode version: Xcode 8.2.1 Build version 8C1002
+    cordova (Cordova CLI) : 7.0.1 
+    Gulp CLI              : CLI version 3.9.1
 
-```
-For Android, you will need Android Tools and Java
-```
-$java -version
-java version "1.8.0_91"
-Java(TM) SE Runtime Environment (build 1.8.0_91-b14)
-Java HotSpot(TM) 64-Bit Server VM (build 25.91-b14, mixed mode)
+local packages:
+
+    Cordova Platforms : android 6.2.3 ios 4.4.0
+    Ionic Framework   : ionic1 1.3.3
+
+System:
+
+    Android SDK Tools : 25.2.5
+    ios-deploy        : 1.9.0 
+    ios-sim           : 5.0.2 
+    Node              : v6.11.2
+    npm               : 5.3.0 
+    OS                : macOS Sierra
+    Xcode             : Xcode 9.0 Build version 9A235 
+
+Misc:
+
+    backend : legacy
 
 ```
 
@@ -65,23 +67,18 @@ git clone --depth 1 https://github.com/pliablepixels/zmNinja.git
 
 **Step 4:** configure zmNinja and get all required plugins
 ```bash
-cd zmNinja
-sudo npm install
 sudo npm install -g gulp
 sudo npm install node-sass
-ionic state restore # this may take time, grab a coffee
+
+cd zmNinja
+npm install
+bower install
+ionic cordova platform add ios # if you need iOS
+ionic cordova platform add android #if you need Android
+
 ```
 
-Note that when you do ``ionic state restore`` it will all android and iOS directories too. You need to do this step even if you run it in desktop. 
 
-**Step 5:** configure zmNinja for push notification (optional)
-
-If you want to enable zmNinja to receive push notification, you have to install the phonegap-plugin-push.
-```
-cordova plugin add phonegap-plugin-push --variable SENDER_ID=XXXXX
-```
-
-Where the XXXXXXX in SENDER_ID="XXXXXXX" maps to the project number in the Google Developer Console. If you are not creating an Android application you can put in anything for this value. 
 
 ##2. Making an iOS build
 **Note:** You need to be doing this on a mac, with Xcode and the SDK installed
