@@ -73,10 +73,15 @@ sudo npm install node-sass
 cd zmNinja
 npm install
 bower install
-cordova plugin add https://github.com/pliablepixels/email-composer --nofetch --save
-ionic cordova platform add ios # if you need iOS
-ionic cordova platform add android #if you need Android
 
+cordova prepare
+```
+
+You will likely see 2 errors related to `com.jcjee.plugins.emailcomposer' and `org.devgeeks.Canvas2ImagePlugin`. To fix that:
+
+```
+cordova plugin add https://github.com/pliablepixels/email-composer --nofetch
+cordova plugin add https://github.com/flache/Canvas2ImagePlugin --nofetch
 ```
 
 
