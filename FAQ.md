@@ -18,6 +18,9 @@ Possible Workarounds:
 ### zmNinja is showing Red X for live view, but I can see events?
 The chances are very high that you have enabled ZoneMinder's [Multi-Server](http://zoneminder.readthedocs.io/en/stable/installationguide/multiserver.html) option and you entered something like `localhost` in server settings. **DON'T. You can't enter localhost**. If you are not using multi-server, remove any server settings. If you are using multi-server, you need to put in a valid server IP or hostname, not `localhost`. BTW, if you did put in `localhost` you will note that your ZM web console also won't work if you try to launch your browser on a different machine from where ZM is running.
 
+### I'm seeing Red Xs and neither of the above suggestions work
+If you are seeing Red X marks for both live view _and_ events, you likely have a wrong cgi-bin path set in settings. Please run the wizard.
+
 ### I upgraded ZoneMinder to 1.30.2 or above and zmNinja stopped working!
 
 ZoneMinder changed API packaging with ZM 1.30.2 and above. You will have to read your distro notes on how to **properly** update. Read [this](https://forums.zoneminder.com/viewtopic.php?f=36&t=26002&start=30&hilit=api+broken) thread. Before you think zmNinja is the problem, make sure your [APIs are working](https://github.com/pliablepixels/zmNinja/wiki/FAQ#apis-are-not-working--zm-console-works-fine). Summary of reasons why zmNinja might have stopped working:
