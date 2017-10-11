@@ -4,7 +4,7 @@ It seems the latest update of Chrome (v59) broke access if used with basic crede
 
 How this affects you: 
 * If you are running zmNinja on Android
-* AND your Chrome version shows version 59.x (or maybe even 60.x)
+* AND your Chrome version shows version 59.x (or maybe even 60/61.x)
 * AND you are using HTTP Basic Authentication
 
 Then your images won't show. According to Chrome developers, a fix will be posted in v61 of Chrome.
