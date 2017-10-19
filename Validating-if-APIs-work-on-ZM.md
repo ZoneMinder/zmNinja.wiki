@@ -10,7 +10,7 @@
 * Step 2: Log into ZM
 * Step 3: Open another tab in the same browser (**IMPORTANT**: Has to be from the same browser you logged into ZM)
 
-Skip step 4 if you are using ZM 1.30.2 or above. Go directly to Step 5 (Step 4 will result in an error in ZM 1.30.2 or above)
+**Skip step 4 if you are using ZM 1.30.2 or above. Go directly to Step 5 (Step 4 will result in an error in ZM 1.30.2 or above)**
 * Step 4: Type in ``http://server/zm/api`` --> you should see a page with green bars. If you see red, your APIs are **not** working
 * Step 5: Type in ``http://server/zm/api/host/getVersion.json`` --> you should see a response like:
 ```
