@@ -1,3 +1,42 @@
+
+<!-- TOC -->
+
+- [Feed Display issues](#feed-display-issues)
+    - [zmNinja is suddenly showing Red Xs for images - APIs are working, ZM is working and I did not upgrade ZM either!](#zmninja-is-suddenly-showing-red-xs-for-images---apis-are-working-zm-is-working-and-i-did-not-upgrade-zm-either)
+    - [zmNinja is showing Red X for live view, but I can see events?](#zmninja-is-showing-red-x-for-live-view-but-i-can-see-events)
+    - [I'm seeing Red Xs and neither of the above suggestions work](#im-seeing-red-xs-and-neither-of-the-above-suggestions-work)
+    - [Everything works! but live streaming does not - either in ZoneMinder or ZMNinja](#everything-works-but-live-streaming-does-not---either-in-zoneminder-or-zmninja)
+    - [Everything works! but live streaming does not  in ZMNinja (works in ZoneMinder)](#everything-works-but-live-streaming-does-not--in-zmninja-works-in-zoneminder)
+- [I upgraded ZoneMinder to 1.30.2 or above and zmNinja stopped working!](#i-upgraded-zoneminder-to-1302-or-above-and-zmninja-stopped-working)
+- [I am running ZM on a custom port. zmNinja is unable to reach my ZoneMinder server but I tried on a regular browser (Firefox/Opera/IE) and it I can reach it](#i-am-running-zm-on-a-custom-port-zmninja-is-unable-to-reach-my-zoneminder-server-but-i-tried-on-a-regular-browser-firefoxoperaie-and-it-i-can-reach-it)
+- [The Montage screen is causing issues with my ZM server - I get connection timeout issues or MySQL connection problems](#the-montage-screen-is-causing-issues-with-my-zm-server---i-get-connection-timeout-issues-or-mysql-connection-problems)
+- [Everything works! but event viewing does not work - I see question marks](#everything-works-but-event-viewing-does-not-work---i-see-question-marks)
+- [The app works great - except it doesn't work on ONE Android phone - works in others!](#the-app-works-great---except-it-doesnt-work-on-one-android-phone---works-in-others)
+- [APIs are not working ! ZM console works fine.](#apis-are-not-working--zm-console-works-fine)
+- [Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP](#everything-works-when-i-use-lan-ip-but-i-get-not-authenticated-when-i-use-wan-ip)
+- [I use self signed certificates with SSL and zmNinja auth doesn't work! (works with http)](#i-use-self-signed-certificates-with-ssl-and-zmninja-auth-doesnt-work-works-with-http)
+- [I have 20 monitors but zmNinja only shows 10](#i-have-20-monitors-but-zmninja-only-shows-10)
+- [zmNinja montage screen shows all my monitors, but in Event Montage, I only see 5?](#zmninja-montage-screen-shows-all-my-monitors-but-in-event-montage-i-only-see-5)
+- [HTTP Basic Auth is not working](#http-basic-auth-is-not-working)
+- [It doesn't work](#it-doesnt-work)
+- [My events list is stale - I don't see the latest events](#my-events-list-is-stale---i-dont-see-the-latest-events)
+- [I'm using mocord/record and I don't see events without alarms](#im-using-mocordrecord-and-i-dont-see-events-without-alarms)
+- [Pan/Tilt/Zoom doesn't work](#pantiltzoom-doesnt-work)
+- [What is this Event Server](#what-is-this-event-server)
+    - [I am using your event server. I get push notifications to my desktop apps, but not my iPhone/Android phone](#i-am-using-your-event-server-i-get-push-notifications-to-my-desktop-apps-but-not-my-iphoneandroid-phone)
+    - [It looks like you allow me to modify the frequency of push notifications. Very cool - will it send me all events that I missed if I make the frequency of a monitor event push to say, 600 seconds?](#it-looks-like-you-allow-me-to-modify-the-frequency-of-push-notifications-very-cool---will-it-send-me-all-events-that-i-missed-if-i-make-the-frequency-of-a-monitor-event-push-to-say-600-seconds)
+    - [Oooh. I have 20 cameras and I have 15 phones. I've registered push on all of them and I love getting notifications](#oooh-i-have-20-cameras-and-i-have-15-phones-ive-registered-push-on-all-of-them-and-i-love-getting-notifications)
+- [Is this free?](#is-this-free)
+- [Who are the developers behind this?](#who-are-the-developers-behind-this)
+- [Is zmNinja an official ZoneMinder product?](#is-zmninja-an-official-zoneminder-product)
+- [I want to donate money](#i-want-to-donate-money)
+- [I want to donate time/expertise/code](#i-want-to-donate-timeexpertisecode)
+- [How to report errors](#how-to-report-errors)
+
+<!-- /TOC -->
+
+## Feed Display issues
+
 ### zmNinja is suddenly showing Red Xs for images - APIs are working, ZM is working and I did not upgrade ZM either!
 
 It seems the latest update of Chrome (v59) broke access if used with basic credentials. The bug report is [here](https://bugs.chromium.org/p/chromium/issues/detail?id=435547#c33)
@@ -21,7 +60,16 @@ The chances are very high that you have enabled ZoneMinder's [Multi-Server](http
 ### I'm seeing Red Xs and neither of the above suggestions work
 If you are seeing Red X marks for both live view _and_ events, you likely have a wrong cgi-bin path set in settings. Please run the wizard.
 
-### I upgraded ZoneMinder to 1.30.2 or above and zmNinja stopped working!
+### Everything works! but live streaming does not - either in ZoneMinder or ZMNinja ####
+Check if streaming works in the web interface. If it does not work, zmNinja won't work either. Fix ZM first
+
+### Everything works! but live streaming does not  in ZMNinja (works in ZoneMinder) ####
+
+* Try to use the wizard. If it fails,
+* Go to zmNinja settings and fix your cgi-bin path. the automatic path that is filled in won't work. Here is a hint, go to zoneminder->options->paths and check the value of the cgi-bin path - your zmNinja path will be "base path of your server" + cgi-bin path. 
+
+
+## I upgraded ZoneMinder to 1.30.2 or above and zmNinja stopped working!
 
 ZoneMinder changed API packaging with ZM 1.30.2 and above. You will have to read your distro notes on how to **properly** update. Read [this](https://forums.zoneminder.com/viewtopic.php?f=36&t=26002&start=30&hilit=api+broken) thread. Before you think zmNinja is the problem, make sure your [APIs are working](https://github.com/pliablepixels/zmNinja/wiki/FAQ#apis-are-not-working--zm-console-works-fine). Summary of reasons why zmNinja might have stopped working:
 - You did not check if your APIs are working after the upgrade 
@@ -29,24 +77,17 @@ ZoneMinder changed API packaging with ZM 1.30.2 and above. You will have to read
 - You are missing some key CakePHP modules, likely `php5-apc` which would have been installed if you read all the package instructions. You can install it manually
 - You might need to restart your system after upgrading (properly)
 
-#### Everything works! but live streaming does not - either in ZoneMinder or ZMNinja ####
-Check if streaming works in the web interface. If it does not work, zmNinja won't work either. Fix ZM first
-
-#### Everything works! but live streaming does not  in ZMNinja (works in ZoneMinder) ####
-
-* Try to use the wizard. If it fails,
-* Go to zmNinja settings and fix your cgi-bin path. the automatic path that is filled in won't work. Here is a hint, go to zoneminder->options->paths and check the value of the cgi-bin path - your zmNinja path will be "base path of your server" + cgi-bin path. 
 
 
-#### I am running ZM on a custom port. zmNinja is unable to reach my ZoneMinder server but I tried on a regular browser (Firefox/Opera/IE) and it I can reach it ####
+##I am running ZM on a custom port. zmNinja is unable to reach my ZoneMinder server but I tried on a regular browser (Firefox/Opera/IE) and it I can reach it ####
 
 zmNinja on Android and Desktops uses an embedded chrome browser. Chrome marks certain ports as "unsafe" and won't allow connections to go out. The list of ports to avoid are [here](http://tech-stuff.org/which-ports-are-considered-unsafe-in-browsers/)
 
-#### The Montage screen is causing issues with my ZM server - I get connection timeout issues or MySQL connection problems ###
+## The Montage screen is causing issues with my ZM server - I get connection timeout issues or MySQL connection problems ###
 
 * zmNinja uses a different approach to display montage than ZoneMinder. In zmNinja montage screen, I display a snapshot of each monitor and refresh it every few seconds. This results in many short TCP connections constantly being opened and closed. The reason I have to do this is Chrome only allows 6 connections to a domain, which means if I don't keep terminating TCP connections, I won't be able to show more than 6 monitors. Each time I open a new TCP connection for a snapshot, the ZM backend invokes mySQL to authenticate the request. You will need to increase mySQL `max_connections` in `my.cnf` if you are facing time_wait/timeout issues.
 
-#### Everything works! but event viewing does not work - I see question marks ####
+## Everything works! but event viewing does not work - I see question marks ####
 * Look at apache error logs - it often gives you hints
  
 If you are using ZM < 1.30:
@@ -54,11 +95,11 @@ If you are using ZM < 1.30:
 * You don't have php5-gd installed (or php-gd). You need this package. For ubuntu it's ``sudo apt-get install php5-gd``. **Make sure you restart apache**.
 * It's possible you are not using the latest version of ZM and you need to replace your version of ``web/views/image.php`` with [this](https://raw.githubusercontent.com/abishai/ZoneMinder/551194227d35d7eb300a34fb841c2e6106e42083/web/views/image.php) file
 
-#### The app works great - except it doesn't work on ONE Android phone - works in others!
+## The app works great - except it doesn't work on ONE Android phone - works in others!
 
 zmNinja uses an embedded chrome browser in its app. If you have safe browsing enabled, it may affect zmNinja. However, if you are facing this problem, its likely you can't access ZM from a mobile web browser either.  The problem that might be occurring is that zmNinja is trying to reach your ZM server and your settings prohibit it from reaching ZM, so it fails. See [this](https://forums.zoneminder.com/viewtopic.php?f=33&t=25946) discussion 
 
-#### APIs are not working ! ZM console works fine.
+##APIs are not working ! ZM console works fine.
 
 ZM does not use APIs for its web console. zmNinja does.
 To test if your APIs are working, 
@@ -81,7 +122,7 @@ See 1.29 or 1.30 or something similar ? Good.
 Your APIs are working. If not, your APIs are misconfigured.
 Please post in ZM forums (it is not a zmNinja issue)
 
-#### Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP
+## Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP
 
 This is likely happening if you use self signed SSL certs.
 If you are using self signed certificated, you should make sure the "common name" matches the hostname (or public IP)
@@ -112,7 +153,7 @@ restart apache
 sudo service apache2 restart
 ```
 
-#### I use self signed certificates with SSL and zmNinja auth doesn't work! (works with http) ####
+## I use self signed certificates with SSL and zmNinja auth doesn't work! (works with http) 
 
 **Starting release 1.0.6, you no longer need to install SSL certificates on the phone**. If you are running a version less than 1.0.6 the stuff below applies:
 
@@ -121,87 +162,87 @@ For versions <1.0.6: Please read [the SSL guide] (https://github.com/pliablepixe
 * You need to make sure you import the SSL cert into your phone (if you are using the mobile app).
 
 
-#### I have 20 monitors but zmNinja only shows 10 ####
+## I have 20 monitors but zmNinja only shows 10 
 
 Go to developer settings - increase the limit. 
 
-#### zmNinja montage screen shows all my monitors, but in Event Montage, I only see 5? ####
+## zmNinja montage screen shows all my monitors, but in Event Montage, I only see 5? ##
 
 You are likely using Chrome (Android or desktop version). Chrome allows a total of 6 simultaneous connections to a domain/sub-domain. ZoneMinder uses a long running TCP stream for each monitor display (keeps sending jpeg images). This means you can only display 6 streams at a time in Chrome. I work around this problem by _not_ asking for live streams in montages - I ask for 'snapshots' and keep refreshing snapshots every 2 seconds. This makes montage display non-realtime, but scales to as many monitors you have. In Event Montage however, I am using zms to display long running streams - trying to do snapshots in event montage is a lot of work and I need to keep track of when the event ends, move to next image etc. I limit this to 5 because I need 1 for control messages.  
 
 
-#### HTTP Basic Auth is not working ####
+## HTTP Basic Auth is not working 
 
 The login/password fields of zmNinja are not passed on to basic auth. They are for ZM's own OPT_AUTH system. To use basic auth, specify the URLs as user:password@server.com/path in the ZM URL, API URL and cgi-bin URL. Also enable authentication and put in any random login/password in the ZM auth fields (x/x)
 
-#### It doesn't work ####
+## It doesn't work 
 
 It does. 
 If you need more help, please enable Debug Logs (Developer Settings) then please look at the logs and let me know what you see. 
 
-#### My events list is stale - I don't see the latest events ####
+## My events list is stale - I don't see the latest events ##
 
 Tap on the "..." menu option and tap refresh. Alternately, exit events view, load another view, and go back to events.
 
 
-#### I'm using mocord/record and I don't see events without alarms ####
+## I'm using mocord/record and I don't see events without alarms 
 
 Tap on the "..." menu option and toggle "Show all events". By default, it shows events with at least one alarm frame
 
 
-#### Pan/Tilt/Zoom doesn't work ####
+## Pan/Tilt/Zoom doesn't work
 
 Tilt/Zoom/Presets support has not been added.
 But for this to work, PTZ needs to work in ZM first. Once it works in ZM, try it in ZMNinja. 
 
 
-#### What is this Event Server ####
+## What is this Event Server 
 
 The Event Server is a contribution I made to ZoneMinder that adds a daemon to the existing list. It listens for new events using shared memory (aka very efficient) and then sends notifications of events to listeners (you can write your own app that listen as well as use zmNinja). This is a chapter on its own, and I have a dedicated page/project for this [here](https://github.com/pliablepixels/zmeventserver). I'd encourage you to install and use it - its very nice.
 
 
-#### I am using your event server. I get push notifications to my desktop apps, but not my iPhone/Android phone ####
+### I am using your event server. I get push notifications to my desktop apps, but not my iPhone/Android phone 
 
 Both Apple and Android require that only trusted "servers" can push notifications to your phone. By "trusted", they mean the server needs to use the same SSL certificates that zmNinja uses. That way they can make sure only the author of the app can send the app messages. This makes a lot of sense, because otherwise anyone could spam your phone.
 
 What this means is that you need to enable "usePushProxy" in the event server and have it point to my public push server. If you install the event server, this is enabled by default. If it is not working, check your ZM logs (not ZMNinja) to see if zmeventserver is complaining about anything
 
 
-#### It looks like you allow me to modify the frequency of push notifications. Very cool - will it send me all events that I missed if I make the frequency of a monitor event push to say, 600 seconds? ####
+### It looks like you allow me to modify the frequency of push notifications. Very cool - will it send me all events that I missed if I make the frequency of a monitor event push to say, 600 seconds? 
 
 Nope. It only sends the latest events. What it does is before sending push notifications, it checks if the last time a push was sent for this monitor is < the time you specified. If it is, it does not send. That's all.
 
 
-#### Oooh. I have 20 cameras and I have 15 phones. I've registered push on all of them and I love getting notifications ####
+### Oooh. I have 20 cameras and I have 15 phones. I've registered push on all of them and I love getting notifications 
 
 Awesome. Happy you liked it. But please help me by configuring zones properly so you don't keep routing a huge number of false alarms to my server. ~~Its running in a VM in an iMac and I'd appreciate you tuning your intervals and zones so my server doesn't die.~~ The push server is now hosted by [www.wk-it.net](www.wk-it.net) - thanks Kevin!
 
 
-#### Is this free? ####
+## Is this free? 
 
 The source code is free, grab it, compile it, use it.
 The desktop ports are free as of today. I may charge for it some day.
 The mobile ports are in Appstore/Playstore for a fee.
 
 
-#### Who are the developers behind this? ####
+## Who are the developers behind this? 
 
 Me.
 
-#### Is zmNinja an official ZoneMinder product? ####
+## Is zmNinja an official ZoneMinder product? 
 
 No. But the ZM developers are amazing people who have been very helpful.
 
 
-#### I want to donate money ####
+## I want to donate money 
 
 You could either [donate to  to Zoneminder](https://www.bountysource.com/teams/zoneminder) or [donate to zmNinja](https://salt.bountysource.com/teams/zmninja). Donations to ZoneMinder don't contribute to zmNinja, but the ZoneMinder devs will benefit from it, which is fine too.
 
-#### I want to donate time/expertise/code ####
+## I want to donate time/expertise/code 
 
 Great. Make sure you read the [license](https://github.com/pliablepixels/zmNinja/blob/master/LICENSE) , read the [contributing guidelines](https://github.com/pliablepixels/zmNinja/blob/master/CONTRIBUTING.md) and if it works for you, happy to see what you'd like to do.
 
-#### How to report errors
+## How to report errors
 
 * I'm not a magician. I don't know why something is not working if you don't provide sufficient inputs. Enable debug logs in zmNinja Developer options and then email me the logs. Thats a good start. 
 * Its often hard to infer a problem especially when its due to some unique apache/nginx mungling you might have done but haven't told me about it. In such cases, try and give me remote access to your ZM for a day. Configure a limited user with just one monitor. It will save hours of frustration (mostly on my side). Thanks
