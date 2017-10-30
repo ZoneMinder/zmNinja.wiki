@@ -101,7 +101,7 @@ zmNinja uses an embedded chrome browser in its app. If you have safe browsing en
 
 ## APIs are not working ! ZM console works fine.
 
-Read [this] (https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM)
+Read [this](https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM)
 
 ## Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP
 
