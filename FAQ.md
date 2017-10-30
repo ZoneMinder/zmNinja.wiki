@@ -3,10 +3,10 @@
 
 - [Live Streaming  issues](#live-streaming--issues)
     - [zmNinja is suddenly showing Red Xs for images - APIs are working, ZM is working and I did not upgrade ZM either!](#zmninja-is-suddenly-showing-red-xs-for-images---apis-are-working-zm-is-working-and-i-did-not-upgrade-zm-either)
-    - [zmNinja is showing Red X for live view, but I can see events?](#zmninja-is-showing-red-x-for-live-view-but-i-can-see-events)
-    - [I'm seeing Red Xs and neither of the above suggestions work](#im-seeing-red-xs-and-neither-of-the-above-suggestions-work)
-    - [Everything works! but live streaming does not - either in ZoneMinder or ZMNinja](#everything-works-but-live-streaming-does-not---either-in-zoneminder-or-zmninja)
+    - [zmNinja is showing Red X for live view, but I can see events](#zmninja-is-showing-red-x-for-live-view-but-i-can-see-events)
     - [Everything works! but live streaming does not  in ZMNinja (works in ZoneMinder)](#everything-works-but-live-streaming-does-not--in-zmninja-works-in-zoneminder)
+    - [I'm seeing Red Xs and none of the above suggestions work](#im-seeing-red-xs-and-none-of-the-above-suggestions-work)
+    - [Everything works! but live streaming does not - either in ZoneMinder or ZMNinja](#everything-works-but-live-streaming-does-not---either-in-zoneminder-or-zmninja)
 - [I upgraded ZoneMinder to 1.30.2 or above and zmNinja stopped working!](#i-upgraded-zoneminder-to-1302-or-above-and-zmninja-stopped-working)
 - [I am running ZM on a custom port. zmNinja is unable to reach my ZoneMinder server but I tried on a regular browser (Firefox/Opera/IE) and it I can reach it](#i-am-running-zm-on-a-custom-port-zmninja-is-unable-to-reach-my-zoneminder-server-but-i-tried-on-a-regular-browser-firefoxoperaie-and-it-i-can-reach-it)
 - [The Montage screen is causing issues with my ZM server - I get connection timeout issues or MySQL connection problems](#the-montage-screen-is-causing-issues-with-my-zm-server---i-get-connection-timeout-issues-or-mysql-connection-problems)
@@ -54,19 +54,18 @@ Possible Workarounds:
  * Wait for v61 to be released (of Chrome) _and_ hope they fix the bug (I can't control when the fix is provided by Google)
  * Shoot me an email for an interim version of the app that uses crosswalk - it essentially bundles its own browser, but you'll have to delete your existing zmNinja app before you install the new APK and it won't auto upgrade (its a sideloaded app)
 
-### zmNinja is showing Red X for live view, but I can see events?
+### zmNinja is showing Red X for live view, but I can see events
 The chances are very high that you have enabled ZoneMinder's [Multi-Server](http://zoneminder.readthedocs.io/en/stable/installationguide/multiserver.html) option and you entered something like `localhost` in server settings. **DON'T. You can't enter localhost**. If you are not using multi-server, remove any server settings. If you are using multi-server, you need to put in a valid server IP or hostname, not `localhost`. BTW, if you did put in `localhost` you will note that your ZM web console also won't work if you try to launch your browser on a different machine from where ZM is running.
 
-### I'm seeing Red Xs and neither of the above suggestions work
+### Everything works! but live streaming does not  in ZMNinja (works in ZoneMinder) 
+* Try to use the wizard. If it fails,
+* Go to zmNinja settings and fix your cgi-bin path. the automatic path that is filled in won't work. Here is a hint, go to zoneminder->options->paths and check the value of the cgi-bin path - your zmNinja path will be "base path of your server" + cgi-bin path. 
+
+### I'm seeing Red Xs and none of the above suggestions work
 If you are seeing Red X marks for both live view _and_ events, you likely have a wrong cgi-bin path set in settings. Please run the wizard.
 
 ### Everything works! but live streaming does not - either in ZoneMinder or ZMNinja ####
 Check if streaming works in the web interface. If it does not work, zmNinja won't work either. Fix ZM first
-
-### Everything works! but live streaming does not  in ZMNinja (works in ZoneMinder) ####
-
-* Try to use the wizard. If it fails,
-* Go to zmNinja settings and fix your cgi-bin path. the automatic path that is filled in won't work. Here is a hint, go to zoneminder->options->paths and check the value of the cgi-bin path - your zmNinja path will be "base path of your server" + cgi-bin path. 
 
 
 ## I upgraded ZoneMinder to 1.30.2 or above and zmNinja stopped working!
@@ -76,7 +75,6 @@ ZoneMinder changed API packaging with ZM 1.30.2 and above. You will have to read
 - You did not upgrade properly (just updating the ZM package without following distro instructions with ZM is not sufficient)
 - You are missing some key CakePHP modules, likely `php5-apc` which would have been installed if you read all the package instructions. You can install it manually
 - You might need to restart your system after upgrading (properly)
-
 
 
 ##I am running ZM on a custom port. zmNinja is unable to reach my ZoneMinder server but I tried on a regular browser (Firefox/Opera/IE) and it I can reach it ####
@@ -154,7 +152,7 @@ You are likely using Chrome (Android or desktop version). Chrome allows a total 
 
 ## HTTP Basic Auth is not working 
 
-The login/password fields of zmNinja are not passed on to basic auth. They are for ZM's own OPT_AUTH system. To use basic auth, specify the URLs as user:password@server.com/path in the ZM URL, API URL and cgi-bin URL. Also enable authentication and put in any random login/password in the ZM auth fields (x/x)
+The login/password fields of zmNinja are not the same as basic auth credentials. These are for ZM's own OPT_AUTH system. To use basic auth, specify the URLs as user:password@server.com/path in the ZM URL, API URL and cgi-bin URL. Also enable authentication and put in any random login/password in the ZM auth fields (x/x)
 
 ## It doesn't work 
 
