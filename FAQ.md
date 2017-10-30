@@ -26,6 +26,7 @@
     - [I am using your event server. I get push notifications to my desktop apps, but not my iPhone/Android phone](#i-am-using-your-event-server-i-get-push-notifications-to-my-desktop-apps-but-not-my-iphoneandroid-phone)
     - [It looks like you allow me to modify the frequency of push notifications. Very cool - will it send me all events that I missed if I make the frequency of a monitor event push to say, 600 seconds?](#it-looks-like-you-allow-me-to-modify-the-frequency-of-push-notifications-very-cool---will-it-send-me-all-events-that-i-missed-if-i-make-the-frequency-of-a-monitor-event-push-to-say-600-seconds)
     - [Oooh. I have 20 cameras and I have 15 phones. I've registered push on all of them and I love getting notifications](#oooh-i-have-20-cameras-and-i-have-15-phones-ive-registered-push-on-all-of-them-and-i-love-getting-notifications)
+    - [Weird issue. I'm on Android. When I exit the app via the 'back key' or from the menu, I get a "the connection to the server was unsuccessful" error when I start the app again.](#weird-issue-im-on-android-when-i-exit-the-app-via-the-back-key-or-from-the-menu-i-get-a-the-connection-to-the-server-was-unsuccessful-error-when-i-start-the-app-again)
 - [Is this free?](#is-this-free)
 - [Who are the developers behind this?](#who-are-the-developers-behind-this)
 - [Is zmNinja an official ZoneMinder product?](#is-zmninja-an-official-zoneminder-product)
@@ -195,6 +196,10 @@ Nope. It only sends the latest events. What it does is before sending push notif
 ### Oooh. I have 20 cameras and I have 15 phones. I've registered push on all of them and I love getting notifications 
 
 Awesome. Happy you liked it. But please help me by configuring zones properly so you don't keep routing a huge number of false alarms to my server. ~~Its running in a VM in an iMac and I'd appreciate you tuning your intervals and zones so my server doesn't die.~~ The push server is now hosted by [www.wk-it.net](www.wk-it.net) - thanks Kevin!
+
+### Weird issue. I'm on Android. When I exit the app via the 'back key' or from the menu, I get a "the connection to the server was unsuccessful" error when I start the app again.
+
+See [this](https://github.com/pliablepixels/zmNinja/issues/550#issuecomment-340592978) proposed workaround. I currently have no clue why that is occuring.
 
 
 ## Is this free? 
