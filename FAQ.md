@@ -1,7 +1,7 @@
 
 <!-- TOC -->
 
-- [Feed Display issues](#feed-display-issues)
+- [Live Streaming  issues](#live-streaming--issues)
     - [zmNinja is suddenly showing Red Xs for images - APIs are working, ZM is working and I did not upgrade ZM either!](#zmninja-is-suddenly-showing-red-xs-for-images---apis-are-working-zm-is-working-and-i-did-not-upgrade-zm-either)
     - [zmNinja is showing Red X for live view, but I can see events?](#zmninja-is-showing-red-x-for-live-view-but-i-can-see-events)
     - [I'm seeing Red Xs and neither of the above suggestions work](#im-seeing-red-xs-and-neither-of-the-above-suggestions-work)
@@ -35,7 +35,7 @@
 
 <!-- /TOC -->
 
-## Feed Display issues
+## Live Streaming  issues
 
 ### zmNinja is suddenly showing Red Xs for images - APIs are working, ZM is working and I did not upgrade ZM either!
 
