@@ -99,28 +99,9 @@ If you are using ZM < 1.30:
 
 zmNinja uses an embedded chrome browser in its app. If you have safe browsing enabled, it may affect zmNinja. However, if you are facing this problem, its likely you can't access ZM from a mobile web browser either.  The problem that might be occurring is that zmNinja is trying to reach your ZM server and your settings prohibit it from reaching ZM, so it fails. See [this](https://forums.zoneminder.com/viewtopic.php?f=33&t=25946) discussion 
 
-##APIs are not working ! ZM console works fine.
+## APIs are not working ! ZM console works fine.
 
-ZM does not use APIs for its web console. zmNinja does.
-To test if your APIs are working, 
-(replace serverip/zm/api with the path to your APIs)
-
-**Note**: If you are on ZM 1.30.2 or above, `http://serverip/zm/api/` will return an error. That's fine. 1.30.2 fixed some security issues which resulted in this page being turned off. If you are on ZM 1.30.2 or above skip to the next part that says "Now try"
-
-Open your browser and type in
-```
-http://serverip/zm/api
-```
-Do you see green? Good. Do you see red? Then you have a problem.
-
-Now try
-```
-http://serverip/zm/api/host/getVersion.json
-```
-See 1.29 or 1.30 or something similar ? Good.
-
-Your APIs are working. If not, your APIs are misconfigured.
-Please post in ZM forums (it is not a zmNinja issue)
+Read [this] (https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM)
 
 ## Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP
 
