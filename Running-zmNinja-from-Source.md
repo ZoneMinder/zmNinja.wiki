@@ -95,16 +95,28 @@ cordova plugin add https://github.com/flache/Canvas2ImagePlugin --nofetch
 
 
 
-##2. Making an iOS build
-**Note:** You need to be doing this on a mac, with Xcode and the SDK installed
-To compile a debug build for iOS:
+## Making an iOS build
+Note: You need to be doing this on a mac, with Xcode and the SDK installed
 
+To compile a debug build for iOS:
 ```bash
-ionic build ios
+ ionic cordova platform add ios # if not added already
+ ionic cordova build ios
 ```
 This does not produce an iOS ready ipa. What you need to do then is to open `platforms/ios/zmNinja.xcodeproj`
 in Xcode. Then go to Project -> General, enable all these options as below and the compile and deploy on your device
 ![](http://www.pbase.com/arjunrc/image/160606356/medium.jpg). Make sure you use your provisioning profiles.
+
+## Making an Android build
+
+Note that you need the [Android SDK](http://developer.android.com/sdk/index.html) installed and configured properly for this to work.
+
+```bash
+ ionic cordova platform add android # if not added already
+ ionic cordova build android
+```
+
+## Making a desktop build
 
 ### Troubleshooting
 
