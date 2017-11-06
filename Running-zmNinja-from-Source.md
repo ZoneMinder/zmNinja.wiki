@@ -8,32 +8,36 @@ Version note: The code is compiled using the following versions of tools. **If y
 ```
 cli packages: (/usr/local/lib/node_modules)
 
-    @ionic/cli-utils  : 1.12.0
-    ionic (Ionic CLI) : 3.12.0
+    @ionic/cli-utils  : 1.16.0
+    ionic (Ionic CLI) : 3.16.0
 
 global packages:
 
     cordova (Cordova CLI) : 7.0.1 
-    Gulp CLI              : CLI version 3.9.1
+    Gulp CLI              : not installed globally
 
 local packages:
 
     Cordova Platforms : android 6.2.3 ios 4.4.0
-    Ionic Framework   : ionic1 1.3.3
+    Ionic Framework   : ionic1 1.3.5
 
 System:
 
     Android SDK Tools : 25.2.5
-    ios-deploy        : 1.9.0 
-    ios-sim           : 5.0.2 
-    Node              : v6.11.2
+    ios-deploy        : 1.9.2 
+    Node              : v8.6.0
     npm               : 5.3.0 
     OS                : macOS Sierra
-    Xcode             : Xcode 9.0 Build version 9A235 
+    Xcode             : Xcode 9.1 Build version 9B55 
+
+Environment Variables:
+
+    ANDROID_HOME : /Users/pp/Library/Android/sdk/
 
 Misc:
 
     backend : legacy
+
 
 ```
 
