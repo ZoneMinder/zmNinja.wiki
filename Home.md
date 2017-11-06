@@ -10,9 +10,11 @@ Check out the table of contents on the right for direct access to sub-topics
 
 [Configuring ZoneMinder with APIs](https://github.com/pliablepixels/zmNinja/wiki/Configuring-ZoneMinder-with-API)
 
+[Compiling zmNinja from source - using ionic serve](https://github.com/pliablepixels/zmNinja/wiki/Running-zmNinja-from-Source) 
+
 [Desktop Version - Compiling zmNinja from source - using electron - RECOMMENDED](https://github.com/pliablepixels/zmNinja/wiki/Desktop--Version:Building-zmNinja-from-source-with-Electron)
 
-[Compiling zmNinja from source - using ionic serve](https://github.com/pliablepixels/zmNinja/wiki/Running-zmNinja-from-Source) 
+
 
 [Configuring nginx for APIs](https://github.com/pliablepixels/zmNinja/wiki/How-to-configure-APIs-with-nginx)
 
