@@ -1,3 +1,23 @@
+<!-- TOC -->
+
+- [Install Dependencies - needed for all platforms](#install-dependencies---needed-for-all-platforms)
+    - [Install NodeJS](#install-nodejs)
+    - [Install cordova, ionic, and bower](#install-cordova-ionic-and-bower)
+- [Download zmNinja](#download-zmninja)
+- [Configure build configure zmNinja and get all required plugins](#configure-build-configure-zmninja-and-get-all-required-plugins)
+- [Making an iOS build](#making-an-ios-build)
+- [Making an Android build](#making-an-android-build)
+- [Making a desktop build](#making-a-desktop-build)
+    - [Set up desktop dependencies](#set-up-desktop-dependencies)
+    - [First time setup](#first-time-setup)
+    - [Make the desktop build](#make-the-desktop-build)
+    - [Running desktop builds](#running-desktop-builds)
+    - [Subsequent builds](#subsequent-builds)
+- [Troubleshooting](#troubleshooting)
+
+<!-- /TOC -->
+
+
 **NOTE** If you want to run it on your desktop, you can directly download desktop binaries [here](https://github.com/pliablepixels/zmNinja#desktop-platforms) and if you want it for Android/iOS you can get from the play/appstore. This is only for those who _want_ to run from source.
 
 > Note: If you are building from source, you are mostly on your own. I have very limited time to debug environment differences/package differences between what I have and what you may have. I'm not a nodejs/grunt etc expert and stuff seems to change all the time.
@@ -103,9 +123,10 @@ To compile a debug build for iOS:
  ionic cordova platform add ios # if not added already
  ionic cordova build ios
 ```
-This does not produce an iOS ready ipa. What you need to do then is to open `platforms/ios/zmNinja.xcodeproj`
-in Xcode. Then go to Project -> General, enable all these options as below and the compile and deploy on your device
-![](http://www.pbase.com/arjunrc/image/160606356/medium.jpg). Make sure you use your provisioning profiles.
+If this results in a missing provisioning profile error, load up `platforms/ios/zmNinja.xcworkspace` and assign it a code signing profile. I'm going light on details, because I assume you are a developer. 
+
+This does not produce an iOS ready ipa. What you need to do then is to open `platforms/ios/zmNinja.xcworkspace`
+in Xcode, and run (after making sure your options are ok - orientation/push notifications in capabilities)
 
 ## Making an Android build
 
@@ -116,24 +137,6 @@ Note that you need the [Android SDK](http://developer.android.com/sdk/index.html
  ionic cordova build android
 ```
 
-## Making a desktop build
-
-### Troubleshooting
-
-If you're using the push plugin with a cordova version < 4.0.0 you'll get a linkage error when building zmNinja. 
-```
-ld: '<file.o>' does not contain bitcode. You must rebuild it with bitcode enabled (Xcode setting ENABLE_BITCODE), obtain an updated library from the vendor, or disable bitcode for this target. for architecture arm64 clang: error: linker command failed with exit code 1 (use -v to see invocation)
-```
-To get around this error, you'll have to disable bitcode for your zmNinja project as described in this stackoverflow answer: [Disable bitcode in XCode](http://stackoverflow.com/a/32466484/41679)
-
-##3. Making an Android build
-**Note:** You need to have the [Android SDK and build tools](https://developer.android.com/studio/index.html) installed. 
-
-To compile a debug build for Android:
-
-```bash
-ionic build android
-```
 
 If this complains of missing SDKs, you need to install the SDK version it requests
 This should produce an APK file. To install it on your phone over adb, you'd do something like
@@ -142,29 +145,43 @@ This should produce an APK file. To install it on your phone over adb, you'd do 
 adb install -r platforms/android/build/outputs/apk/android-armv7-debug.apk
 ```
 
-##3. Running it on a desktop
-zmNinja can also run inside your browser as a desktop app. 
-Note, if you are facing issues with http/https requests failing, I'd recommend you go the electron way. My desktop binaries are built using electron. Its a bit of a pain to set up but once done, you can just use my `make_desktop` script to keep building new versions. Instructions [HERE](https://github.com/pliablepixels/zmNinja/wiki/Desktop--Version:Building-zmNinja-from-source-with-Electron). 
+## Making a desktop build
 
-**Step 1**: Set up the proxy redirect
+I use [electron](https://electron.atom.io) to build the desktop app. 
 
- edit `ionic.config.json` and the in the line that says
-
-```
-"proxyUrl": "http://server/zm",
-```
-replace ``server`` with your ZM hostname or IP. Note that if you are using SSL its important that the hostname matches the common name you used when generating the certificate. For example, if you used a common name of _myserver.ddns.net_ and then specified its IP here, SSL would fail.
-
-What we are doing here is telling ionic to proxy requests to ZM via a proxy server - this is needed so that SSL as well as API authentication works. Plus this is needed to avoid CORS problems in desktops
-
-**Step 2:** Run with it!
-
-Simply do a (while inside the zmNinja root directory)
+### Set up desktop dependencies
 
 ```bash
-ionic serve 
--or-
-ionic serve -c # to display console logs in the terminal - recommended to debug and figure out what's going wrong
+ npm install -g electron
+ npm install -g asar
+```
+Make sure `electron` is installed. You should be able to do a `which electron`
+
+Also make sure `unzip` and `wget` tools are installed in your system.
+
+### First time setup
+If this is the first time you are building a desktop version, you need to download electron images
+for various platforms. There is a helper script called `prepare_desktop.sh` that you can run. This creates
+a directory called `desktop` inside your zmNinja directory. It currently downloads all supported platforms.
+
+
+```bash
+./prepare_desktop.sh
 ```
 
-Enjoy.
+This will download a bunch of files. If completed successfully, you can proceed to the next step.
+
+### Make the desktop build
+Once you are done with `prepare_desktop.sh`, you can do a `./make_destop.sh`. This will actually build images for all platforms.
+
+### Running desktop builds
+`cd` into the desktop directory and run whichever port you want
+
+### Subsequent builds
+You need to `./make_desktop.sh` each time you make changes.
+
+## Troubleshooting
+Lots of things can go wrong.
+* Please make sure you don't post issues about why your own build is not working - please figure it out
+* Look carefully at error messages 
+
