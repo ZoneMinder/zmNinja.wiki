@@ -41,11 +41,11 @@ Misc:
 
 ```
 
-## 1. Common steps - Desktop/Android/iOS
+## Install Dependencies - needed for all platforms
 
-**Step 1:** install node.js
+### Install NodeJS
 
-For Ubuntu:
+For Ubuntu/Linux:
 ```bash
 sudo apt-get install curl
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
@@ -55,26 +55,31 @@ sudo apt-get install -y nodejs
 For other systems:
 Just download [NodeJS](https://nodejs.org) and install it 
 
-Note that if you land up into issues running the app, specifically, if you see the app consuming all available memory on the device, you may need to downgrade nodeJS to the version mentioned. To do so you can follow these instructions: [change node version](http://stackoverflow.com/questions/7718313/how-to-change-to-an-older-version-of-node-js) 
 
-**Step 2:** install cordova, ionic, and bower
+### Install cordova, ionic, and bower
 ```bash
-sudo npm install -g cordova@7.0.1 ionic bower # this installs ionic2, bower, and the version of cordova specified above
+npm install -g cordova@7.0.1 ionic bower # this installs ionic2, bower, and the version of cordova specified above
 ```
+
+And some more:
+```bash 
+npm install -g gulp
+npm install node-sass
+npm install async
+npm install jshint
+```
+
+(Note you may need to do `sudo` depending on how your system is set up. It's [better you don't](https://johnpapa.net/how-to-use-npm-global-without-sudo-on-osx/), but if you must, well, you must)
 
 If you get a newer version, you should adjust your cordova version to the mentioned version above in order to be able to successfully compile zmNinja. To change the version you can follow these instructions: [change cordova version](https://iphonedevlog.wordpress.com/2014/06/25/updating-and-reverting-to-different-cordova-phonegap-versions)
 
-**Step 3:** download zmNinja
+## Download zmNinja
 ```bash
 git clone --depth 1 https://github.com/pliablepixels/zmNinja.git
 ```
 
-**Step 4:** configure zmNinja and get all required plugins
+## Configure build configure zmNinja and get all required plugins
 ```bash
-sudo npm install -g gulp
-sudo npm install node-sass
-npm install async
-npm install jshint
 
 cd zmNinja
 npm install
@@ -82,10 +87,9 @@ bower install
 cordova prepare
 ```
 
-You will likely see 2 errors related to `com.jcjee.plugins.emailcomposer' and `org.devgeeks.Canvas2ImagePlugin`. To fix that:
+You may see an error related to `org.devgeeks.Canvas2ImagePlugin`. To fix that:
 
 ```
-cordova plugin add https://github.com/pliablepixels/email-composer --nofetch
 cordova plugin add https://github.com/flache/Canvas2ImagePlugin --nofetch
 ```
 
