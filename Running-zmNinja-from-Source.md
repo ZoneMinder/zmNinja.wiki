@@ -53,9 +53,9 @@ Just download [NodeJS](https://nodejs.org) and install it
 
 Note that if you land up into issues running the app, specifically, if you see the app consuming all available memory on the device, you may need to downgrade nodeJS to the version mentioned. To do so you can follow these instructions: [change node version](http://stackoverflow.com/questions/7718313/how-to-change-to-an-older-version-of-node-js) 
 
-**Step 2:** install cordova and ionic
+**Step 2:** install cordova, ionic, and bower
 ```bash
-sudo npm install -g cordova ionic # this install ionic2
+sudo npm install -g cordova@7.0.1 ionic bower # this installs ionic2, bower, and the version of cordova specified above
 ```
 
 If you get a newer version, you should adjust your cordova version to the mentioned version above in order to be able to successfully compile zmNinja. To change the version you can follow these instructions: [change cordova version](https://iphonedevlog.wordpress.com/2014/06/25/updating-and-reverting-to-different-cordova-phonegap-versions)
@@ -69,11 +69,12 @@ git clone --depth 1 https://github.com/pliablepixels/zmNinja.git
 ```bash
 sudo npm install -g gulp
 sudo npm install node-sass
+npm install async
+npm install jshint
 
 cd zmNinja
 npm install
 bower install
-
 cordova prepare
 ```
 
