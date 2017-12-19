@@ -64,15 +64,7 @@ Misc:
 
 ### Install NodeJS
 
-For Ubuntu/Linux:
-```bash
-sudo apt-get install curl
-curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
-sudo apt-get install -y nodejs
-```
-
-For other systems:
-Just download [NodeJS](https://nodejs.org) and install it 
+Install NodeJS from [here](https://nodejs.org/en/download/). As of Dec 2017, I'm using Node `v8.6.0`
 
 
 ### Install cordova, ionic, and bower
@@ -183,4 +175,3 @@ You need to `./make_desktop.sh` each time you make changes.
 Lots of things can go wrong.
 * Please make sure you don't post issues about why your own build is not working - please figure it out
 * Look carefully at error messages 
-
