@@ -69,7 +69,7 @@ Install NodeJS from [here](https://nodejs.org/en/download/). As of Dec 2017, I'm
 
 ### Install cordova, ionic, and bower
 ```bash
-npm install -g cordova@7.1.0 ionic bower # this installs ionic2, bower, and the version of cordova specified above
+npm install -g cordova ionic bower 
 ```
 
 And some more:
