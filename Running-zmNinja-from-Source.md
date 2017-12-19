@@ -28,27 +28,27 @@ Version note: The code is compiled using the following versions of tools. **If y
 ```
 cli packages: (/usr/local/lib/node_modules)
 
-    @ionic/cli-utils  : 1.16.0
-    ionic (Ionic CLI) : 3.16.0
+    @ionic/cli-utils  : 1.19.0
+    ionic (Ionic CLI) : 3.19.0
 
 global packages:
 
-    cordova (Cordova CLI) : 7.0.1 
-    Gulp CLI              : not installed globally
+    cordova (Cordova CLI) : 7.1.0 
+    Gulp CLI              : CLI version 3.9.1 Local version 3.9.1
 
 local packages:
 
-    Cordova Platforms : android 6.2.3 ios 4.4.0
+    Cordova Platforms : android 6.3.0 ios 4.5.4
     Ionic Framework   : ionic1 1.3.5
 
 System:
 
-    Android SDK Tools : 25.2.5
+    Android SDK Tools : 26.1.1
     ios-deploy        : 1.9.2 
     Node              : v8.6.0
     npm               : 5.3.0 
-    OS                : macOS Sierra
-    Xcode             : Xcode 9.1 Build version 9B55 
+    OS                : macOS High Sierra
+    Xcode             : Xcode 9.2 Build version 9C40b 
 
 Environment Variables:
 
@@ -57,7 +57,6 @@ Environment Variables:
 Misc:
 
     backend : legacy
-
 
 ```
 
