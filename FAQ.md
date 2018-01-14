@@ -1,6 +1,7 @@
 
 <!-- TOC -->
 
+- [zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?](#zmninja-12515-and-beyond-says-need-api-upgrade-for-the-24hr-review-feature-what-does-that-mean)
 - [Live Streaming  issues](#live-streaming--issues)
     - [zmNinja is suddenly showing Red Xs for images - APIs are working, ZM is working and I did not upgrade ZM either!](#zmninja-is-suddenly-showing-red-xs-for-images---apis-are-working-zm-is-working-and-i-did-not-upgrade-zm-either)
     - [zmNinja is showing Red X for live view, but I can see events](#zmninja-is-showing-red-x-for-live-view-but-i-can-see-events)
@@ -35,6 +36,11 @@
 - [How to report errors](#how-to-report-errors)
 
 <!-- /TOC -->
+
+## zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?
+
+You need to update an API file in Zoneminder server. ZoneMinder folks haven't yet made a release with that API change.
+To do it manually,simply replace your `EventsController.php` (typically in `/usr/share/zoneminder/www/api/app/Controller`) with the [latest one from Zoneminder master](https://raw.githubusercontent.com/ZoneMinder/ZoneMinder/master/web/api/app/Controller/EventsController.php).
 
 ## Live Streaming  issues
 
