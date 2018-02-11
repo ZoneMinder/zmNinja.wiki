@@ -163,7 +163,7 @@ a directory called `desktop` inside your zmNinja directory. It currently downloa
 This will download a bunch of files. If completed successfully, you can proceed to the next step.
 
 ### Make the desktop build
-Once you are done with `prepare_desktop.sh`, you can do a `./make_destop.sh`. This will actually build images for all platforms.
+Once you are done with `prepare_desktop.sh`, you can do a `./make_desktop.sh`. This will actually build images for all platforms.
 
 ### Running desktop builds
 `cd` into the desktop directory and run whichever port you want
