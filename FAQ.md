@@ -3,10 +3,11 @@
 
 - [zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?](#zmninja-12515-and-beyond-says-need-api-upgrade-for-the-24hr-review-feature-what-does-that-mean)
 - [Live Streaming  issues](#live-streaming--issues)
-    - [zmNinja is suddenly showing Red Xs for images - APIs are working, ZM is working and I did not upgrade ZM either!](#zmninja-is-suddenly-showing-red-xs-for-images---apis-are-working-zm-is-working-and-i-did-not-upgrade-zm-either)
-    - [zmNinja is showing Red X for live view, but I can see events](#zmninja-is-showing-red-x-for-live-view-but-i-can-see-events)
+    - [zmNinja montage does not seem smooth - feeds seem a little delayed compared to ZM console](#zmninja-montage-does-not-seem-smooth---feeds-seem-a-little-delayed-compared-to-zm-console)
+    - [zmNinja is suddenly showing Red Xs (or green dots) for images - APIs are working, ZM is working and I did not upgrade ZM either!](#zmninja-is-suddenly-showing-red-xs-or-green-dots-for-images---apis-are-working-zm-is-working-and-i-did-not-upgrade-zm-either)
+    - [zmNinja is showing Red X (or green dots) for live view, but I can see events](#zmninja-is-showing-red-x-or-green-dots-for-live-view-but-i-can-see-events)
     - [Everything works! but live streaming does not  in ZMNinja (works in ZoneMinder)](#everything-works-but-live-streaming-does-not--in-zmninja-works-in-zoneminder)
-    - [I'm seeing Red Xs and none of the above suggestions work](#im-seeing-red-xs-and-none-of-the-above-suggestions-work)
+    - [I'm seeing Red Xs (or green dots) and none of the above suggestions work](#im-seeing-red-xs-or-green-dots-and-none-of-the-above-suggestions-work)
     - [Everything works! but live streaming does not - either in ZoneMinder or ZMNinja](#everything-works-but-live-streaming-does-not---either-in-zoneminder-or-zmninja)
 - [I upgraded ZoneMinder to 1.30.2 or above and zmNinja stopped working!](#i-upgraded-zoneminder-to-1302-or-above-and-zmninja-stopped-working)
 - [I am running ZM on a custom port. zmNinja is unable to reach my ZoneMinder server but I tried on a regular browser (Firefox/Opera/IE) and it I can reach it](#i-am-running-zm-on-a-custom-port-zmninja-is-unable-to-reach-my-zoneminder-server-but-i-tried-on-a-regular-browser-firefoxoperaie-and-it-i-can-reach-it)
@@ -44,7 +45,11 @@ To do it manually,simply replace your `EventsController.php` (typically in `/usr
 
 ## Live Streaming  issues
 
-### zmNinja is suddenly showing Red Xs for images - APIs are working, ZM is working and I did not upgrade ZM either!
+### zmNinja montage does not seem smooth - feeds seem a little delayed compared to ZM console
+
+zmNinja does not use `nph-zms` to display live feeds in montage. This is because Chrome only allows a maximum of 6 connections per (sub)domain which means you can't have more than 6 active TCP connections to a single domain at the same time. This also means that you can't display more than 6 monitors together. To avoid this, I use the zoneminder "snapshot" feature that displays a still from the monitor and then refresh it every X seconds (by default X=2 unless you switch to low bandwidth mode. You can change X in developer settings)
+
+### zmNinja is suddenly showing Red Xs (or green dots) for images - APIs are working, ZM is working and I did not upgrade ZM either!
 
 It seems the latest update of Chrome (v59) broke access if used with basic credentials. The bug report is [here](https://bugs.chromium.org/p/chromium/issues/detail?id=435547#c33)
 
@@ -61,14 +66,14 @@ Possible Workarounds:
  * Wait for v61 to be released (of Chrome) _and_ hope they fix the bug (I can't control when the fix is provided by Google)
  * Shoot me an email for an interim version of the app that uses crosswalk - it essentially bundles its own browser, but you'll have to delete your existing zmNinja app before you install the new APK and it won't auto upgrade (its a sideloaded app)
 
-### zmNinja is showing Red X for live view, but I can see events
+### zmNinja is showing Red X (or green dots) for live view, but I can see events
 The chances are very high that you have enabled ZoneMinder's [Multi-Server](http://zoneminder.readthedocs.io/en/stable/installationguide/multiserver.html) option and you entered something like `localhost` in server settings. **DON'T. You can't enter localhost**. If you are not using multi-server, remove any server settings. If you are using multi-server, you need to put in a valid server IP or hostname, not `localhost`. BTW, if you did put in `localhost` you will note that your ZM web console also won't work if you try to launch your browser on a different machine from where ZM is running.
 
 ### Everything works! but live streaming does not  in ZMNinja (works in ZoneMinder) 
 * Try to use the wizard. If it fails,
 * Go to zmNinja settings and fix your cgi-bin path. the automatic path that is filled in won't work. Here is a hint, go to zoneminder->options->paths and check the value of the cgi-bin path - your zmNinja path will be "base path of your server" + cgi-bin path. 
 
-### I'm seeing Red Xs and none of the above suggestions work
+### I'm seeing Red Xs (or green dots) and none of the above suggestions work
 If you are seeing Red X marks for both live view _and_ events, you likely have a wrong cgi-bin path set in settings. Please run the wizard.
 
 ### Everything works! but live streaming does not - either in ZoneMinder or ZMNinja ####
