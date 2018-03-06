@@ -3,6 +3,7 @@
 
 - [zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?](#zmninja-12515-and-beyond-says-need-api-upgrade-for-the-24hr-review-feature-what-does-that-mean)
 - [Live Streaming  issues](#live-streaming--issues)
+    - [Summary of "Everything works, but I can't see live feed"](#summary-of-everything-works-but-i-cant-see-live-feed)
     - [zmNinja montage does not seem smooth - feeds seem a little delayed compared to ZM console](#zmninja-montage-does-not-seem-smooth---feeds-seem-a-little-delayed-compared-to-zm-console)
     - [zmNinja is suddenly showing Red Xs (or green dots) for images - APIs are working, ZM is working and I did not upgrade ZM either!](#zmninja-is-suddenly-showing-red-xs-or-green-dots-for-images---apis-are-working-zm-is-working-and-i-did-not-upgrade-zm-either)
     - [zmNinja is showing Red X (or green dots) for live view, but I can see events](#zmninja-is-showing-red-x-or-green-dots-for-live-view-but-i-can-see-events)
@@ -44,6 +45,18 @@ You need to update an API file in Zoneminder server. ZoneMinder folks haven't ye
 To do it manually,simply replace your `EventsController.php` (typically in `/usr/share/zoneminder/www/api/app/Controller`) with the [latest one from Zoneminder master](https://raw.githubusercontent.com/ZoneMinder/ZoneMinder/master/web/api/app/Controller/EventsController.php).
 
 ## Live Streaming  issues
+
+### Summary of "Everything works, but I can't see live feed"
+
+*Please* be diligent in reviewing this list. You'd be surprised how many times I've had users tell me 'they have checked this list' only to find out later they skimmed details.
+
+* Your ZoneMinder live view from the web console doesn't work either. If this is the case, fix ZoneMinder first
+* Your `cgi-bin` setting in zmNinja is incorrect. Please run the wizard
+* You are running zmNinja on Android and you are using Basic Authentication. See [here](#zmninja-is-suddenly-showing-red-xs-or-green-dots-for-images---apis-are-working-zm-is-working-and-i-did-not-upgrade-zm-either)
+* When trying to view live images, look at your *webserver* error logs - example Apache's `error.log` - see any image/jpg errors? That means you are missing libraries
+* You have set up a multi-server install of ZM without knowing you did See [here](#im-seeing-red-xs-or-green-dots-and-none-of-the-above-suggestions-work)
+* Look at  zmNinja, ZoneMinder and web server error logs at the time of error - one of them should give more clues. Please send me _all_ the logs if you ask for help
+* Read the set of notes below
 
 ### zmNinja montage does not seem smooth - feeds seem a little delayed compared to ZM console
 
