@@ -1,5 +1,4 @@
 <!-- TOC -->
-
 - [zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?](#zmninja-12515-and-beyond-says-need-api-upgrade-for-the-24hr-review-feature-what-does-that-mean)
 - [Live Streaming  issues](#live-streaming--issues)
     - [Summary of "Everything works, but I can't see live feed"](#summary-of-everything-works-but-i-cant-see-live-feed)
@@ -35,7 +34,6 @@
 - [I want to donate money](#i-want-to-donate-money)
 - [I want to donate time/expertise/code](#i-want-to-donate-timeexpertisecode)
 - [How to report errors](#how-to-report-errors)
-
 <!-- /TOC -->
 
 ## 0.1. zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?
