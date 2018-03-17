@@ -1,5 +1,6 @@
 <!-- TOC -->
 
+- [Please fix my ZoneMinder issues. If ZoneMinder is not working, neither will zmNinja!](#please-fix-my-zoneminder-issues-if-zoneminder-is-not-working-neither-will-zmninja)
 - [0.1. zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?](#01-zmninja-12515-and-beyond-says-need-api-upgrade-for-the-24hr-review-feature-what-does-that-mean)
 - [0.2. Live Streaming  issues](#02-live-streaming--issues)
     - [0.2.1. Summary of "Everything works, but I can't see live feed"](#021-summary-of-everything-works-but-i-cant-see-live-feed)
@@ -37,6 +38,12 @@
 - [0.25. How to report errors](#025-how-to-report-errors)
 
 <!-- /TOC -->
+
+## Please fix my ZoneMinder issues. If ZoneMinder is not working, neither will zmNinja!
+
+Yeah, look - I understand zmNinja won't work if ZoneMinder web console doesn't work. That being said, I really don't have time to help you debug basic ZoneMinder issues. I only develop the app (zmNinja). If you can't set up ZoneMinder properly, please post your questions in the [ZM forum](https://forums.zoneminder.com). You'll find more qualified people to help you. I don't develop not control ZoneMinder. It's a different set of folks. Now, I'll help you, but only after you have spent sufficient time trying your best and provide sufficient logs of what you have done. Also remember, if you buy zmNinja, I'm happy to refund it anytime - just send me an email. 
+
+In short, I don't have the time to support ZoneMinder install issues - sorry about that
 
 ## 0.1. zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?
 
@@ -112,11 +119,8 @@ zmNinja on Android and Desktops uses an embedded chrome browser. Chrome marks ce
 
 ## 0.6. Everything works! but event viewing does not work - I see question marks ####
 * Look at apache error logs - it often gives you hints
- 
-If you are using ZM < 1.30:
+* You don't have php5-gd installed (or php-gd, or libgd). You need this package. For ubuntu it's ``sudo apt-get install php5-gd``. **Make sure you restart apache**.
 
-* You don't have php5-gd installed (or php-gd). You need this package. For ubuntu it's ``sudo apt-get install php5-gd``. **Make sure you restart apache**.
-* It's possible you are not using the latest version of ZM and you need to replace your version of ``web/views/image.php`` with [this](https://raw.githubusercontent.com/abishai/ZoneMinder/551194227d35d7eb300a34fb841c2e6106e42083/web/views/image.php) file
 
 ## 0.7. The app works great - except it doesn't work on ONE Android phone - works in others!
 
