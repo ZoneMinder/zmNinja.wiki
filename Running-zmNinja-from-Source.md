@@ -28,8 +28,8 @@ Version note: The code is compiled using the following versions of tools. **If y
 ```
 cli packages: (/usr/local/lib/node_modules)
 
-    @ionic/cli-utils  : 1.19.0
-    ionic (Ionic CLI) : 3.19.0
+    @ionic/cli-utils  : 1.19.1
+    ionic (Ionic CLI) : 3.19.1
 
 global packages:
 
@@ -46,9 +46,9 @@ System:
     Android SDK Tools : 26.1.1
     ios-deploy        : 1.9.2 
     Node              : v8.6.0
-    npm               : 5.3.0 
+    npm               : 5.6.0 
     OS                : macOS High Sierra
-    Xcode             : Xcode 9.2 Build version 9C40b 
+    Xcode             : Xcode 9.3 Build version 9E145 
 
 Environment Variables:
 
