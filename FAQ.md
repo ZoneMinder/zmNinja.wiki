@@ -43,7 +43,8 @@
 ## Connection/Authentication Issues
 
 * Most of the issues I've seen so far are because zmNinja cannot reach ZoneMinder
-* To make sure there are no connection issues, launch your phone Chrome browser and try to reach ZoneMinder. If that doesn't work, neither with zmNinja. Many users try to access ZoneMinder from the same server it is running and forget the phone is not running on the same server!
+* To make sure there are no connection issues, launch your **phone browser** and try to reach ZoneMinder. If that doesn't work, neither with zmNinja. Many users try to access ZoneMinder from a desktop browser and/or on the same server it is running and forget the phone is a different device!
+* If you are using SSL, make sure you read the [SSL section](#010-i-use-self-signed-certificates-with-ssl-and-zmninja-auth-doesnt-work-works-with-http)
 * Don't use funky/special characters in passwords - try changing it to a complex password without funky characters and try
 * Use the wizard - I've seen many examples of typos when the user thinks they don't have a typo 
 * Look at your ZM logs and zmNinja logs - they help isolate the problem 
