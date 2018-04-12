@@ -1,5 +1,6 @@
 <!-- TOC -->
 
+- [Connection/Authentication Issues](#connectionauthentication-issues)
 - [Please fix my ZoneMinder issues. If ZoneMinder is not working, neither will zmNinja!](#please-fix-my-zoneminder-issues-if-zoneminder-is-not-working-neither-will-zmninja)
 - [0.1. zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?](#01-zmninja-12515-and-beyond-says-need-api-upgrade-for-the-24hr-review-feature-what-does-that-mean)
 - [0.2. Live Streaming  issues](#02-live-streaming--issues)
@@ -38,6 +39,12 @@
 - [0.25. How to report errors](#025-how-to-report-errors)
 
 <!-- /TOC -->
+
+## Connection/Authentication Issues
+
+* Most of the issues I've seen so far are because zmNinja cannot reach ZoneMinder
+* To make sure there are no connection issues, launch your phone Chrome browser and try to reach ZoneMinder. If that doesn't work, neither with zmNinja. Many users try to access ZoneMinder from the same server it is running and forget the phone is not running on the same server!
+* Don't use funky/special characters in passwords - try changing it to a complex password without funky characters and try 
 
 ## Please fix my ZoneMinder issues. If ZoneMinder is not working, neither will zmNinja!
 
