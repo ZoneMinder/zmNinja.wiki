@@ -64,7 +64,7 @@ Misc:
 
 ### Install NodeJS
 
-Install NodeJS from [here](https://nodejs.org/en/download/). As of Dec 2017, I'm using Node `v8.6.0`
+Install NodeJS from [here](https://nodejs.org/en/download/). As of Dec 2017, I'm using Node `v6.11.2` (ionic-v1 projects seem to cause errors with newer versions of node. I use [n](https://github.com/tj/n) to manage node versions and switch between them)
 
 
 ### Install cordova, ionic, and bower
