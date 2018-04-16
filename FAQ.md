@@ -57,8 +57,6 @@ I put out the source code, so people who know how to compile are able to do it t
 * Use the wizard - I've seen many examples of typos when the user thinks they don't have a typo 
 * Look at your ZM logs and zmNinja logs - they help isolate the problem 
 
-
-
 ## zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?
 
 You need to update an API file in Zoneminder server. ZoneMinder folks haven't yet made a release with that API change.
@@ -235,17 +233,14 @@ Go to developer settings - increase the limit.
 
 You are likely using Chrome (Android or desktop version). Chrome allows a total of 6 simultaneous connections to a domain/sub-domain. ZoneMinder uses a long running TCP stream for each monitor display (keeps sending jpeg images). This means you can only display 6 streams at a time in Chrome. I work around this problem by _not_ asking for live streams in montages - I ask for 'snapshots' and keep refreshing snapshots every 2 seconds. This makes montage display non-realtime, but scales to as many monitors you have. In Event Montage however, I am using zms to display long running streams - trying to do snapshots in event montage is a lot of work and I need to keep track of when the event ends, move to next image etc. I limit this to 5 because I need 1 for control messages.  
 
-
 ## It doesn't work 
 
 It does. 
 If you need more help, please enable Debug Logs (Developer Settings) then please look at the logs and let me know what you see. 
 
-
 ## I'm using mocord/record and I don't see events without alarms 
 
 Tap on the "..." menu option and toggle "Show all events". By default, it shows events with at least one alarm frame
-
 
 ## Pan/Tilt/Zoom doesn't work
 
@@ -253,11 +248,9 @@ Tilt/Zoom/Presets support has not been added.
 But for this to work, PTZ needs to work in ZM first. Once it works in ZM, try it in ZMNinja. 
 Also note that you may need to disable CSRF in your Options in ZoneMinder - it seems to cause all sorts of issues.
 
-
 ## What is this Event Server 
 
 The Event Server is a contribution I made to ZoneMinder that adds a daemon to the existing list. It listens for new events using shared memory (aka very efficient) and then sends notifications of events to listeners (you can write your own app that listen as well as use zmNinja). This is a chapter on its own, and I have a dedicated page/project for this [here](https://github.com/pliablepixels/zmeventserver). I'd encourage you to install and use it - its very nice.
-
 
 ### I am using your event server. I get push notifications to my desktop apps, but not my iPhone/Android phone 
 
@@ -265,23 +258,19 @@ Both Apple and Android require that only trusted "servers" can push notification
 
 What this means is that you need to enable "usePushProxy" in the event server and have it point to my public push server. If you install the event server, this is enabled by default. If it is not working, check your ZM logs (not ZMNinja) to see if zmeventserver is complaining about anything
 
-
 ### It looks like you allow me to modify the frequency of push notifications. Very cool - will it send me all events that I missed if I make the frequency of a monitor event push to say, 600 seconds? 
 
 Nope. It only sends the latest events. What it does is before sending push notifications, it checks if the last time a push was sent for this monitor is < the time you specified. If it is, it does not send. That's all.
 
-
-##  Weird issue. I'm on Android. When I exit the app via the 'back key' or from the menu, I get a "the connection to the server was unsuccessful" error when I start the app again.
+## Weird issue. I'm on Android. When I exit the app via the 'back key' or from the menu, I get a "the connection to the server was unsuccessful" error when I start the app again.
 
 See [this](https://github.com/pliablepixels/zmNinja/issues/550#issuecomment-340592978) proposed workaround. I currently have no clue why that is occuring.
 
-
-##  Is this free? 
+## Is this free? 
 
 The source code is free, grab it, compile it, use it.
 The desktop ports are free as of today. I may charge for it some day.
 The mobile ports are in Appstore/Playstore for a fee.
-
 
 ## Who are the developers behind this? 
 
@@ -291,12 +280,11 @@ Me.
 
 No. But the ZM developers are amazing people who have been very helpful.
 
-
 ## I want to donate money 
 
 You could either [donate to  to Zoneminder](https://www.bountysource.com/teams/zoneminder) or [donate to zmNinja](https://salt.bountysource.com/teams/zmninja). Donations to ZoneMinder don't contribute to zmNinja, but the ZoneMinder devs will benefit from it, which is fine too.
 
-##I want to donate time/expertise/code 
+## I want to donate time/expertise/code 
 
 Great. Make sure you read the [license](https://github.com/pliablepixels/zmNinja/blob/master/LICENSE) , read the [contributing guidelines](https://github.com/pliablepixels/zmNinja/blob/master/CONTRIBUTING.md) and if it works for you, happy to see what you'd like to do.
 
