@@ -2,7 +2,7 @@ nginx is another popular web server. The htaccess rules won't work with nginx as
 
 User **jhmiller** got the APIs to work with the following settings. He originally posted this settings [here](https://forums.zoneminder.com/viewtopic.php?f=32&t=23730&sid=b2dcb37254159076920e59c3ef1e472e#p91000). If you are facing problems, you may want to track that thread for updates.
 
-```
+```nginx
 location /zm/cgi-bin {
     gzip off;
     alias /usr/lib/cgi-bin;
