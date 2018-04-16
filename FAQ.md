@@ -156,8 +156,7 @@ The chances are very high that you have enabled ZoneMinder's [Multi-Server](http
 
 zmNinja does not use `nph-zms` to display live feeds in montage. This is because Chrome only allows a maximum of 6 connections per (sub)domain which means you can't have more than 6 active TCP connections to a single domain at the same time. This also means that you can't display more than 6 monitors together. To avoid this, I use the zoneminder "snapshot" feature that displays a still from the monitor and then refresh it every X seconds (by default X=2 unless you switch to low bandwidth mode. You can change X in developer settings)
 
-That being said, starting v1.3.0 of zmNinja onwards, I now support multi-port that lets you stream as many monitors as you need. As of April 2018, multiport is only available from Isaac Connor's Storage Area fork and is not part of mainstream Zoneminder, unfortunately. Read [this]
-(https://medium.com/zmninja/multi-port-storage-areas-and-more-d5836a336c93) post for more details. Note that thanks to a [webkit bug](https://bugs.webkit.org/show_bug.cgi?id=35377), this feature won't be enabled for iOS devices.
+That being said, starting v1.3.0 of zmNinja onwards, I now support multi-port that lets you stream as many monitors as you need. As of April 2018, multiport is only available from Isaac Connor's Storage Area fork and is not part of mainstream Zoneminder, unfortunately. Read [this](https://medium.com/zmninja/multi-port-storage-areas-and-more-d5836a336c93) post for more details. Note that thanks to a [webkit bug](https://bugs.webkit.org/show_bug.cgi?id=35377), this feature won't be enabled for iOS devices.
 
 ## I upgraded ZoneMinder to 1.30.2 or above and zmNinja stopped working!
 
@@ -224,7 +223,7 @@ sudo service apache2 restart
 
 **Starting release 1.0.6, you no longer need to install SSL certificates on the phone**. If you are running a version less than 1.0.6 the stuff below applies:
 
-For versions <1.0.6: Please read [the SSL guide] (https://github.com/pliablepixels/zmNinja/blob/master/docs/SSL-Configuration.md). Summary:
+For versions <1.0.6: Please read [the SSL guide](https://github.com/pliablepixels/zmNinja/blob/master/docs/SSL-Configuration.md). Summary:
 * You need to make sure the common name used while generating the cert is the same as the hostname you specify in zmNinja
 * You need to make sure you import the SSL cert into your phone (if you are using the mobile app).
 
