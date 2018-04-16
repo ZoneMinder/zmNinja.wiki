@@ -99,6 +99,10 @@ Possible Workarounds:
 
  For example, [this](https://pastebin.adamoutler.com/zkHR) is what user [Adam Outler](https://github.com/adamoutler) has done to get basic auth working. He uses a Reverse Proxy + Basic Auth. Please don't ask me how to customize it for your needs - I don't know. I don't use Reverse Proxies and/or Basic Auth.
 
+ Adam also has this to say about why proxies should be recommended for HTTPS enabled ZoneMinder instances: 
+
+> A proxy server should be on the list of recommendations for Zoneminder.  HTTPS requires processing to encrypt and decrypt.  This takes processor cycles away from Zoneminder's recording.  Since HTTPS is now basically a requirement, there should be a page dedicated to proxy, https, auth, and their nuances.   I just picked up 2-4K cameras and processing suddenly became an issue :)"
+
 ```
 <IfModule mod_ssl.c>
 <VirtualHost *:443>
