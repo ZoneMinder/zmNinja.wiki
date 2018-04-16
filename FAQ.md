@@ -40,7 +40,7 @@
 
 ## zmNinja doesn't work. Actually, even ZoneMinder web console doesn't work. You should fix this!
 
-Yeah, look - I understand zmNinja won't work if ZoneMinder web console doesn't work. That being said, I really don't have time to help you debug  ZoneMinder issues. I only develop the app (zmNinja). If you can't set up ZoneMinder properly, please post your questions in the [ZM forum](https://forums.zoneminder.com). You'll find more qualified people to help you. I don't develop not control ZoneMinder. It's a different set of folks. Now, I'll help you, but only after you have spent sufficient time trying your best and provide sufficient logs of what you have done. Also remember, if you buy zmNinja, **I'm happy to refund it anytime - just send me an email.**
+Yeah, look - I understand zmNinja won't work if ZoneMinder web console doesn't work. That being said, I really don't have time to help you debug  ZoneMinder issues. I only develop the app (zmNinja). If you can't set up ZoneMinder properly, please post your questions in the [ZM forum](https://forums.zoneminder.com). You'll find more qualified people to help you. I don't develop nor control ZoneMinder. It's a different set of folks. Now, I'll help you, but only after you have spent sufficient time trying your best and provide sufficient logs of what you have done. Also remember, if you buy zmNinja, **I'm happy to refund it anytime - just send me an email.**
 
 In short, I don't have the time to support ZoneMinder install issues - sorry about that
 
