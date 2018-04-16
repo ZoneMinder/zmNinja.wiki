@@ -10,7 +10,7 @@
 * Step 2: Log into ZM
 * Step 3: Open another tab in the same browser (**IMPORTANT**: Has to be from the same browser you logged into ZM)
 * Step 4: Type in ``http://server/zm/api/host/getVersion.json`` --> you should see a response like:
-```
+```json
 {
     "version": "1.30.0",
     "apiversion": "1.0"
@@ -21,14 +21,14 @@ version/apiversion may be different. If you don't see such a response, your APIs
 * Step 5:make sure you can see monitors and events:
 
 Type in ``http://server/zm/api/monitors.json`` --> you should see a response like:
-```
+```JSONLD
 {
     "monitors": [
         {
             "Monitor": {
-                <lots of additional details>
+                /*lots of additional details*/
             },
-            <more monitor objects if you have more than one>
+            /*more monitor objects if you have more than one*/
         }]
 }
 
@@ -37,8 +37,8 @@ if you find the page empty, your APIs/permissions have a problem. Please post in
 
 Type in ``http://server/zm/api/events.json`` --> you should see a response like: (this list may be an empty set if you don't have events but you will still see the `{"events":[]}` text - if you find the page empty, your APIs have a problem. Please post in the ZM forums (please **DON'T** contact me first, as its not a zmNinja bug)
 
-```
-{"events":[{"Event":{ <many more details> }}]}
+```JSONLD
+{"events":[{"Event":{ /* many more details */ }}]}
 ```
 
 *Top reasons why monitors and events API returns blank while getVersion works:*
