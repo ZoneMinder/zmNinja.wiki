@@ -102,6 +102,7 @@ Possible Workarounds:
  Adam also has this to say about why proxies should be recommended for HTTPS enabled ZoneMinder instances: 
 
 > A proxy server should be on the list of recommendations for Zoneminder.  HTTPS requires processing to encrypt and decrypt.  This takes processor cycles away from Zoneminder's recording.  Since HTTPS is now basically a requirement, there should be a page dedicated to proxy, https, auth, and their nuances.   I just picked up 2-4K cameras and processing suddenly became an issue :).
+>
 > While it's not ideal, the solution below allows zmNinja to operate while failing to allow browsers to authenticate. 
 
 ```
