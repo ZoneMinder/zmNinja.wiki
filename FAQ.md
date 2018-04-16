@@ -93,7 +93,7 @@ How this affects you:
 Then your images won't show. 
 
 Possible Workarounds:
- * Configure your web server to skip basic authentication for `nph-zms` URLs
+ * Configure your web server to skip basic authentication for `nph-zms` URLs (described below in more detail)
  * Disable HTTP Basic auth for now
  * Downgrade Chrome
 
