@@ -105,7 +105,7 @@ Possible Workarounds:
 >
 > While it's not ideal, the solution below allows zmNinja to operate and causes browsers to fail authentication without proper username/password. 
 
-```
+```ApacheConf
 <IfModule mod_ssl.c>
 <VirtualHost *:443>
     #General Server Info
