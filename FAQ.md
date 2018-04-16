@@ -126,7 +126,7 @@ Possible Workarounds:
 
     #Authentication Locations
     #Create htaccess with the following command
-    #sudo htpasswd -c /etc/apache2/passwd-nospecial <MYUSERNAME>; sudo chown www-data:www-data /etc/apache2/passwd-nospecial username;
+    #sudo htpasswd -c /etc/apache2/passwd-nospecial <MYUSERNAME>; sudo chown www-data:www-data /etc/apache2/passwd-nospecial;
     #Password cannot contain special characters as ZMNinja will not encode them properly.
     <Location />
       AuthType Basic
