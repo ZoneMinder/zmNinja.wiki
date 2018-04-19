@@ -70,7 +70,7 @@ To do it manually,simply replace your `EventsController.php` (typically in `/usr
 
 * Your ZoneMinder live view from the web console doesn't work either. If this is the case, fix ZoneMinder first
 * Your `cgi-bin` setting in zmNinja is incorrect. Please run the wizard
-* You are running zmNinja on Android and you are using Basic Authentication. See [here](#i-use-basic-auth-and-i-cannot-see-footage)
+* You are running zmNinja on Android and you are using Basic Authentication. See [here](#i-cant-see-streams-i-use-basic-auth)
 * You have 'multi-server' configuration enabled and you have done it wrong. Go to ZM Web Console->Options->Servers - if you see any entries there and you don't know what multi-server is, or you don't use it, please disable multi-server
 * When trying to view live images, look at your *webserver* error logs - example Apache's `error.log` - see any image/jpg errors? That means you are missing libraries
 * You have set up a multi-server install of ZM without knowing you did See [here](#i-cant-see-streams--multi-server-is-enabled)
