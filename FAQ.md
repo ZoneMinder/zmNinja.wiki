@@ -97,55 +97,30 @@ Possible Workarounds (okay, only the first one is a workaround):
  * Disable HTTP Basic auth for now
  * Downgrade Chrome
 
- For example, [this](https://pastebin.adamoutler.com/zkHR) is what user [Adam Outler](https://github.com/adamoutler) has done to get basic auth working. He uses a Reverse Proxy + Basic Auth. Please don't ask me how to customize it for your needs - I don't know. I don't use Reverse Proxies and/or Basic Auth.
+ For example, [this](https://pastebin.adamoutler.com/zkHR) is what user [Adam Outler](https://github.com/adamoutler) has done to get basic auth working. He uses a Reverse Proxy + Basic Auth. 
 
  Adam also has this to say about why proxies should be recommended for HTTPS enabled ZoneMinder instances: 
 
 > A proxy server should be on the list of recommendations for Zoneminder.  HTTPS requires processing to encrypt and decrypt.  This takes processor cycles away from Zoneminder's recording.  Since HTTPS is now basically a requirement, there should be a page dedicated to proxy, https, auth, and their nuances.   I just picked up 2-4K cameras and processing suddenly became an issue :).
->
-> While it's not ideal, the solution below allows zmNinja to operate and causes browsers to fail authentication without proper username/password. 
 
-```ApacheConf
-<IfModule mod_ssl.c>
-<VirtualHost *:443>
-    #General Server Info
-    ServerName        zoneminder.<SERVER.COM>
-    ServerAdmin       admin@<SERVER.COM>
+Here is what I've used that works with basic-auth. This requires a basic auth portal login and once logged in allows skipping of image URLs.
 
-    #Proxy Info
-    ProxyPass        / http://<MY.SER.VER.IP>/
-    ProxyPassReverse / http://<MY.SER.VER.IP>/
+```
+  <Location /zm>
+       SetEnvIf Request_URI ^/zm/cgi-bin/ noauth=1
+       SetEnvIf Request_URI ^/zm/index.php noauth=1
+       AuthType Basic
+       AuthName "Auth required"
+       AuthUserFile "/etc/apache2/.htpasswd"
+       Require valid-user
+       Order Deny,Allow
+       Satisfy any
+       Deny from all
+       Require valid-user
+       Allow from env=noauth
+   </Location>
 
-    #setup https
-    include /etc/apache2/sites-available/ssl.conf
-    Header always set Strict-Transport-Security "max-age=63072000; includeSubdomains; preload"
-
-    #Zoneinder config
-    RewriteEngine on
-    DirectoryIndex index.php
-
-    #Authentication Locations
-    #Create htaccess with the following command
-    #sudo htpasswd -c /etc/apache2/passwd-nospecial <MYUSERNAME>; sudo chown www-data:www-data /etc/apache2/passwd-nospecial;
-    #Password cannot contain special characters as ZMNinja will not encode them properly.
-    <Location />
-      AuthType Basic
-      AuthName "Authentication Required"
-      AuthUserFile "/etc/apache2/passwd-nospecial"
-      Require valid-user
-      Order allow,deny
-      Allow from all
-    </Location>
-
-    #To work around ZMNinja Limitiations, we must remove auth from /cgi-bin/ subfolder of /.  For some reason this tricks browsers into requiring an auth, but allows ZMNinja
-    <Location /zm/cgi-bin/>
-       Allow from all
-       AuthName "Authentication Required"
-    </Location>
-
-</VirtualHost>
-</IfModule>
-``` 
+```
 
 ###  I can't see streams:  Multi-server is enabled
 The chances are very high that you have enabled ZoneMinder's [Multi-Server](http://zoneminder.readthedocs.io/en/stable/installationguide/multiserver.html) option and you entered something like `localhost` in server settings. **DON'T. You can't enter localhost**. If you are not using multi-server, remove any server settings. If you are using multi-server, you need to put in a valid server IP or hostname, not `localhost`. BTW, if you did put in `localhost` you will note that your ZM web console also won't work if you try to launch your browser on a different machine from where ZM is running.
