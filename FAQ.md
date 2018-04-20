@@ -100,6 +100,9 @@ Possible Workarounds (okay, only the first one is a workaround):
 Here is what I've used that works with basic-auth. This requires a basic auth portal login and once logged in allows skipping of image URLs.
 
 ```
+  # this configuration assumes your server portal is server:port/zm
+  # and cgi-path is /zm/cgi-bin. Please change it to your specific environment
+
   <Location /zm>
        SetEnvIf Request_URI ^/zm/cgi-bin/ noauth=1
        SetEnvIf Request_URI ^/zm/index.php noauth=1
