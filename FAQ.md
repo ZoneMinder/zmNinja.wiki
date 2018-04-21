@@ -119,7 +119,7 @@ Here is what I've used that works with basic-auth. This requires a basic auth po
 
 ```
 
-Here is another example, [this](https://pastebin.adamoutler.com/zkHR) is what user [Adam Outler](https://github.com/adamoutler) has done to get basic auth working. He uses a Reverse Proxy + Basic Auth. 
+Here is another example: [this](https://pastebin.adamoutler.com/zkHR) is what user [Adam Outler](https://github.com/adamoutler) has done to get basic auth working. He uses a Reverse Proxy + Basic Auth. 
 
  Adam also has this to say about why proxies should be recommended for HTTPS enabled ZoneMinder instances: 
 
