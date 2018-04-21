@@ -97,7 +97,7 @@ Possible Workarounds (okay, only the first one is a workaround):
  * Disable HTTP Basic auth for now
  * Downgrade Chrome
 
-Here is what I've used that works with basic-auth. This requires a basic auth portal login and once logged in allows skipping of image URLs.
+Here is what I've used that works with basic-auth. This requires a basic auth portal login and once logged in allows skipping of image URLs (the idea comes from [Adam Outler](https://github.com/adamoutler) - he uses a different approach using reverse proxies, which I link to later)
 
 ```
   # this configuration assumes your server portal is server:port/zm
@@ -119,7 +119,7 @@ Here is what I've used that works with basic-auth. This requires a basic auth po
 
 ```
 
-Another example, [this](https://pastebin.adamoutler.com/zkHR) is what user [Adam Outler](https://github.com/adamoutler) has done to get basic auth working. He uses a Reverse Proxy + Basic Auth. 
+Here is another example, [this](https://pastebin.adamoutler.com/zkHR) is what user [Adam Outler](https://github.com/adamoutler) has done to get basic auth working. He uses a Reverse Proxy + Basic Auth. 
 
  Adam also has this to say about why proxies should be recommended for HTTPS enabled ZoneMinder instances: 
 
