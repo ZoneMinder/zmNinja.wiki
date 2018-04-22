@@ -2,6 +2,7 @@
 <!-- TOC -->
 
 - [zmNinja doesn't work. Actually, even ZoneMinder web console doesn't work. You should fix this!](#zmninja-doesnt-work-actually-even-zoneminder-web-console-doesnt-work-you-should-fix-this)
+- [zmNinja doesn't work. Zoneminder works, but I have no idea why APIs don't work. You should fix this!](#zmninja-doesnt-work-zoneminder-works-but-i-have-no-idea-why-apis-dont-work-you-should-fix-this)
 - [I can't compile zmNinja, help me!](#i-cant-compile-zmninja-help-me)
 - [Connection/Authentication Issues](#connectionauthentication-issues)
 - [zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?](#zmninja-12515-and-beyond-says-need-api-upgrade-for-the-24hr-review-feature-what-does-that-mean)
@@ -43,6 +44,11 @@
 Yeah, look - I understand zmNinja won't work if ZoneMinder web console doesn't work. That being said, I really don't have time to help you debug  ZoneMinder issues. I only develop the app (zmNinja). If you can't set up ZoneMinder properly, please post your questions in the [ZM forum](https://forums.zoneminder.com). You'll find more qualified people to help you. I don't develop nor control ZoneMinder. It's a different set of folks. Now, I'll help you, but only after you have spent sufficient time trying your best and provide sufficient logs of what you have done. Also remember, if you buy zmNinja, **I'm happy to refund it anytime - just send me an email.**
 
 In short, I don't have the time to support ZoneMinder install issues - sorry about that
+
+## zmNinja doesn't work. Zoneminder works, but I have no idea why APIs don't work. You should fix this!
+
+*Sigh*. I don't maintain ZoneMinder. I only develop the app. *You* need to make sure ZoneMinder APIs work. ZoneMinder web console doesn't use APIs. Neither does zmView. zmNinja does. It says so in the description of the app in the store. So feel free to fix your APIs, or ask me for a refund. Just don't whine to me, please, if your APIs are broken. I'm _not_ going to fix them for you, especially if you act like a jerk. [I'm perfectly fine if you choose not to use my app](https://medium.com/zmninja/no-soup-for-you-42ac0927952), which is why I refund, anytime.
+
 
 ## I can't compile zmNinja, help me!
 
