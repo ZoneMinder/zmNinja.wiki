@@ -1,9 +1,12 @@
 
 <!-- TOC -->
 
-- [zmNinja doesn't work. Actually, even ZoneMinder web console doesn't work. You should fix this!](#zmninja-doesnt-work-actually-even-zoneminder-web-console-doesnt-work-you-should-fix-this)
-- [zmNinja doesn't work. Zoneminder works, but I have no idea why APIs don't work. You should fix this!](#zmninja-doesnt-work-zoneminder-works-but-i-have-no-idea-why-apis-dont-work-you-should-fix-this)
-- [I can't compile zmNinja, help me!](#i-cant-compile-zmninja-help-me)
+- [Things you should own up to](#things-you-should-own-up-to)
+    - [Read the app description](#read-the-app-description)
+    - [zmNinja doesn't work. Actually, even ZoneMinder web console doesn't work. You should fix this!](#zmninja-doesnt-work-actually-even-zoneminder-web-console-doesnt-work-you-should-fix-this)
+    - [zmNinja doesn't work. Zoneminder works, but I have no idea why APIs don't work. You should fix this!](#zmninja-doesnt-work-zoneminder-works-but-i-have-no-idea-why-apis-dont-work-you-should-fix-this)
+    - [I can't compile zmNinja, help me!](#i-cant-compile-zmninja-help-me)
+    - [How to report errors](#how-to-report-errors)
 - [Connection/Authentication Issues](#connectionauthentication-issues)
 - [zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?](#zmninja-12515-and-beyond-says-need-api-upgrade-for-the-24hr-review-feature-what-does-that-mean)
 - [Live Streaming  issues](#live-streaming--issues)
@@ -35,24 +38,38 @@
 - [Is zmNinja an official ZoneMinder product?](#is-zmninja-an-official-zoneminder-product)
 - [I want to donate money](#i-want-to-donate-money)
 - [I want to donate time/expertise/code](#i-want-to-donate-timeexpertisecode)
-- [How to report errors](#how-to-report-errors)
 
 <!-- /TOC -->
 
-## zmNinja doesn't work. Actually, even ZoneMinder web console doesn't work. You should fix this!
+## Things you should own up to
+
+### Read the app description
+
+Both the Apple and Android stores have a clearly visible note on the app description that it requires a working API for ZoneMinder. If you are not willing to ensure the API works, please save yourself and me time. I'm sorry this is the first post, but I get emails from too many entitled/rude folks about APIs not working. Not my problem. Read below. Breathe.
+
+### zmNinja doesn't work. Actually, even ZoneMinder web console doesn't work. You should fix this!
 
 Yeah, look - I understand zmNinja won't work if ZoneMinder web console doesn't work. That being said, I really don't have time to help you debug  ZoneMinder issues. I only develop the app (zmNinja). If you can't set up ZoneMinder properly, please post your questions in the [ZM forum](https://forums.zoneminder.com). You'll find more qualified people to help you. I don't develop nor control ZoneMinder. It's a different set of folks. Now, I'll help you, but only after you have spent sufficient time trying your best and provide sufficient logs of what you have done. Also remember, if you buy zmNinja, **I'm happy to refund it anytime - just send me an email.**
 
 In short, I don't have the time to support ZoneMinder install issues - sorry about that
 
-## zmNinja doesn't work. Zoneminder works, but I have no idea why APIs don't work. You should fix this!
+### zmNinja doesn't work. Zoneminder works, but I have no idea why APIs don't work. You should fix this!
 
 *Sigh*. I don't maintain ZoneMinder. I only develop the app. *You* need to make sure ZoneMinder APIs work. ZoneMinder web console doesn't use APIs. Neither does zmView. zmNinja does. It says so in the description of the app in the store. So feel free to fix your APIs, or ask me for a refund. Just don't whine to me, please, if your APIs are broken. I'm _not_ going to fix them for you, especially if you act like a jerk. [I'm perfectly fine if you choose not to use my app](https://medium.com/zmninja/no-soup-for-you-42ac0927952), which is why I refund, anytime.
 
 
-## I can't compile zmNinja, help me!
+### I can't compile zmNinja, help me!
 
 I put out the source code, so people who know how to compile are able to do it themselves. I also hope this will encourage folks to PR changes (though this has rarely happened). The problem however, is that dependencies/libraries keep changing. I just don't have the time to help debug. If it happens to me, I'll fix it. If it doesn't I have very limited time to remotely debug your setup issues. I'd much appreciate if you figured it out on your own. Feel free to create an issue after you've tried enough, but I can't guarantee I'll spend a lot of time on source code compile issues.
+
+### How to report errors
+
+* I'm not a magician. I don't know why something is not working if you don't provide sufficient inputs. Enable debug logs in zmNinja Developer options and then email me the logs. Thats a good start. 
+* Its often hard to infer a problem especially when its due to some unique apache/nginx mungling you might have done but haven't told me about it. In such cases, try and give me remote access to your ZM for a day. Configure a limited user with just one monitor. It will save hours of frustration (mostly on my side). Thanks
+* I have released the desktop version free - download it [here](https://github.com/pliablepixels/zmNinja/releases). Its always easier to debug on the desktop version - give it a try. If you hit Ctrl+Alt+D (or Cmd+Alt+D) it brings up a debug window - it helps debugging
+* Always tell me what your ZoneMinder version is
+
+
 
 ## Connection/Authentication Issues
 
@@ -277,8 +294,3 @@ You could either [donate to  to Zoneminder](https://www.bountysource.com/teams/z
 ## I want to donate time/expertise/code 
 
 Great. Make sure you read the [license](https://github.com/pliablepixels/zmNinja/blob/master/LICENSE) , read the [contributing guidelines](https://github.com/pliablepixels/zmNinja/blob/master/CONTRIBUTING.md) and if it works for you, happy to see what you'd like to do.
-
-##  How to report errors
-
-* I'm not a magician. I don't know why something is not working if you don't provide sufficient inputs. Enable debug logs in zmNinja Developer options and then email me the logs. Thats a good start. 
-* Its often hard to infer a problem especially when its due to some unique apache/nginx mungling you might have done but haven't told me about it. In such cases, try and give me remote access to your ZM for a day. Configure a limited user with just one monitor. It will save hours of frustration (mostly on my side). Thanks
