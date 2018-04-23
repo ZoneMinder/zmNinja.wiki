@@ -125,6 +125,7 @@ Here is what I've used that works with basic-auth. This requires a basic auth po
 ```
   # this configuration assumes your server portal is server:port/zm
   # and cgi-path is /zm/cgi-bin. Please change it to your specific environment
+  # Also requires Apache 2.4 or above
 
 <Location />
       SetEnvIf Request_URI ^/zm/cgi-bin/ noauth=1
