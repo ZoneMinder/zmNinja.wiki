@@ -126,20 +126,17 @@ Here is what I've used that works with basic-auth. This requires a basic auth po
   # this configuration assumes your server portal is server:port/zm
   # and cgi-path is /zm/cgi-bin. Please change it to your specific environment
 
-  <Location /zm>
-       SetEnvIf Request_URI ^/zm/cgi-bin/ noauth=1
-       SetEnvIf Request_URI ^/zm/index.php noauth=1
-       AuthType Basic
-       AuthName "Auth required"
-       AuthUserFile "/etc/apache2/.htpasswd"
-       Require valid-user
-       Order Deny,Allow
-       Satisfy any
-       Deny from all
-       Require valid-user
-       Allow from env=noauth
-   </Location>
-
+<Location />
+      SetEnvIf Request_URI ^/zm/cgi-bin/ noauth=1
+      SetEnvIf Request_URI ^/zm/index.php noauth=1
+      AuthType Basic
+      AuthName "Auth Required"
+      AuthUserFile "/etc/apache2/.htpasswd"
+      <RequireAny>
+          Require valid-user
+          Require env noauth
+      </RequireAny>
+</Location>
 ```
 
 Here is another example: [this](https://pastebin.adamoutler.com/zkHR) is what user [Adam Outler](https://github.com/adamoutler) has done to get basic auth working. He uses a Reverse Proxy + Basic Auth. 
