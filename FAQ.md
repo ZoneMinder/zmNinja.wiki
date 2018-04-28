@@ -55,8 +55,8 @@ In short, I don't have the time to support ZoneMinder install issues - sorry abo
 
 ### zmNinja doesn't work. Zoneminder works, but I have no idea why APIs don't work. You should fix this!
 
-*Sigh*. I don't maintain ZoneMinder. I only develop the app. *You* need to make sure ZoneMinder APIs work. ZoneMinder web console doesn't use APIs. Neither does zmView. zmNinja does. It says so in the description of the app in the store. So feel free to fix your APIs, or ask me for a refund. Just don't whine to me, please, if your APIs are broken. I'm _not_ going to fix them for you, especially if you act like a jerk. [I'm perfectly fine if you choose not to use my app](https://medium.com/zmninja/no-soup-for-you-42ac0927952), which is why I refund, anytime.
-(For the general reader who might have landed up here - I understand its a bit of a rant above. Not directed at you, but for those users who insist its my problem to fix :-D )
+*Sigh*. I don't maintain ZoneMinder. I only develop the app. *You* need to make sure ZoneMinder APIs work. ZoneMinder web console doesn't use APIs. Neither does zmView. zmNinja does. It says so in the description of the app in the store. So feel free to fix your APIs, or ask me for a refund. Just don't whine to me, please, if your APIs are broken. I'm _not_ going to fix them for you, especially if you act like its not your problem. [I'm perfectly fine if you choose not to use my app](https://medium.com/zmninja/no-soup-for-you-42ac0927952), which is why I refund, anytime.
+
 
 
 ### I can't compile zmNinja, help me!
