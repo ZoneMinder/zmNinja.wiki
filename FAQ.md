@@ -13,6 +13,8 @@
     - [Summary of "Everything works, but I can't see live feed"](#summary-of-everything-works-but-i-cant-see-live-feed)
     - [I can't see stream: And I can't see streams in ZoneMinder webconsole either](#i-cant-see-stream-and-i-cant-see-streams-in-zoneminder-webconsole-either)
     - [I can't see streams: I use basic auth](#i-cant-see-streams-i-use-basic-auth)
+        - [Skipping auth for `nph-zms` URLs](#skipping-auth-for-nph-zms-urls)
+        - [Authorization with a ReverseProxy](#authorization-with-a-reverseproxy)
     - [I can't see streams:  Multi-server is enabled](#i-cant-see-streams--multi-server-is-enabled)
     - [I can't see streams: you have cgi-bin issues](#i-cant-see-streams-you-have-cgi-bin-issues)
 - [zmNinja montage does not seem smooth - feeds seem a little delayed compared to ZM console](#zmninja-montage-does-not-seem-smooth---feeds-seem-a-little-delayed-compared-to-zm-console)
@@ -116,11 +118,13 @@ How this affects you:
 
 Then your images won't show. 
 
-Possible Workarounds (okay, only the first one is a workaround):
- * Configure your web server to skip basic authentication for `nph-zms` URLs (described below in more detail)
+Possible Workarounds:
+ * Configure your web server to skip basic authentication for `nph-zms` URLs 
+ * If you are using a ReverseProxy, you can insert the authorization header inside the apache proxy
  * Disable HTTP Basic auth for now
  * Downgrade Chrome
 
+#### Skipping auth for `nph-zms` URLs
 Here is what I've used that works with basic-auth. This requires a basic auth portal login and once logged in allows skipping of image URLs (the idea comes from [Adam Outler](https://github.com/adamoutler) - he uses a different approach using reverse proxies, which I link to later)
 
 ```
@@ -139,6 +143,18 @@ Here is what I've used that works with basic-auth. This requires a basic auth po
           Require env noauth
       </RequireAny>
 </Location>
+```
+####  Authorization with a ReverseProxy
+
+**STEP 1**: Enable "Append basic auth tokens in images" option in zmNinja->Developer Settings and save. What this does is that image URLs will append a "basicauth" token parameter with your basic authentication credentials. This token can then be parsed by Apache and inserted as a valid Authorization header. Don't enable this option if you are not using HTTPS because the request-URI will be transmitted without encryption and it will contain your basic auth credentials, encoded in base64, which is trivial to decode.
+
+**STEP 2**: Use mod_rewrite and mod_header to convert the token into an authorization in your Apache config. Add this to the relevant section (`VirtualHost` or others)
+
+```apache
+#       RewriteEngine on
+#       RewriteCond %{QUERY_STRING} (?:^|&)basicauth=([^&]+)
+#       RewriteRule (.*) - [E=QS_TOKEN:%1]
+#       RequestHeader set Authorization "Basic %{QS_TOKEN}e" env=QS_TOKEN
 ```
 
 Here is another example: [this](https://pastebin.adamoutler.com/zkHR) is what user [Adam Outler](https://github.com/adamoutler) has done to get basic auth working. He uses a Reverse Proxy + Basic Auth. 
