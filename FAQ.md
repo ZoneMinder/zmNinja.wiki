@@ -127,7 +127,7 @@ Possible Workarounds:
 #### Skipping auth for `nph-zms` URLs
 Here is what I've used that works with basic-auth. This requires a basic auth portal login and once logged in allows skipping of image URLs (the idea comes from [Adam Outler](https://github.com/adamoutler) - he uses a different approach using reverse proxies, which I link to later)
 
-```
+```apache
   # this configuration assumes your server portal is server:port/zm
   # and cgi-path is /zm/cgi-bin. Please change it to your specific environment
   # Also requires Apache 2.4 or above
@@ -151,10 +151,10 @@ Here is what I've used that works with basic-auth. This requires a basic auth po
 **STEP 2**: Use mod_rewrite and mod_header to convert the token into an authorization in your Apache config. Add this to the relevant section (`VirtualHost` or others)
 
 ```apache
-#       RewriteEngine on
-#       RewriteCond %{QUERY_STRING} (?:^|&)basicauth=([^&]+)
-#       RewriteRule (.*) - [E=QS_TOKEN:%1]
-#       RequestHeader set Authorization "Basic %{QS_TOKEN}e" env=QS_TOKEN
+     RewriteEngine on
+     RewriteCond %{QUERY_STRING} (?:^|&)basicauth=([^&]+)
+     RewriteRule (.*) - [E=QS_TOKEN:%1]
+     RequestHeader set Authorization "Basic %{QS_TOKEN}e" env=QS_TOKEN
 ```
 
 Here is another example: [this](https://pastebin.adamoutler.com/zkHR) is what user [Adam Outler](https://github.com/adamoutler) has done to get basic auth working. He uses a Reverse Proxy + Basic Auth. 
