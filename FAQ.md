@@ -30,6 +30,7 @@
 - [zmNinja montage screen shows all my monitors, but in Event Montage, I only see 5?](#zmninja-montage-screen-shows-all-my-monitors-but-in-event-montage-i-only-see-5)
 - [It doesn't work](#it-doesnt-work)
 - [I'm using mocord/record and I don't see events without alarms](#im-using-mocordrecord-and-i-dont-see-events-without-alarms)
+- [Downloading videos (if enable GIP/MP4 is on in dev settings) doesn't work in Android](#downloading-videos-if-enable-gipmp4-is-on-in-dev-settings-doesnt-work-in-android)
 - [Pan/Tilt/Zoom doesn't work](#pantiltzoom-doesnt-work)
 - [What is this Event Server](#what-is-this-event-server)
     - [I am using your event server. I get push notifications to my desktop apps, but not my iPhone/Android phone](#i-am-using-your-event-server-i-get-push-notifications-to-my-desktop-apps-but-not-my-iphoneandroid-phone)
@@ -263,6 +264,10 @@ If you need more help, please enable Debug Logs (Developer Settings) then please
 ## I'm using mocord/record and I don't see events without alarms 
 
 Tap on the "..." menu option and toggle "Show all events". By default, it shows events with at least one alarm frame
+
+## Downloading videos (if enable GIP/MP4 is on in dev settings) doesn't work in Android
+
+If you are using self-signed certificates, you need to install the certificate on your phone. Installing is as easy as emailing yourself the ".crt" file and tapping on it from your device to install it.
 
 ## Pan/Tilt/Zoom doesn't work
 
