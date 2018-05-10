@@ -28,26 +28,31 @@ The basic flow is as follows
 
 
 ## Password File
-To set up a password file with apache, utilize the following command as root
+To set up a password file with apache, issue the following commands as root
 
-`export HISTCONTROL=ignorespace`
-
-` htpasswd -c /etc/apache2/passwd-nospecial "USERNAME" "PASSWORD"`
+```
+export HISTCONTROL=ignore-space
+htpasswd -c /etc/apache2/passwd-nospecial "USERNAME" "PASSWORD"
+```
 
 The export command above prevents commands prefixed with a space from being recorde in bash history.  The htpasswd command will create a passwd file at /etc/apache2/passwd-nospecial.  The password should contain no special characters as zmNinja does not process them with hypertext-safe characters. 
 
 ## HTTPS to AUTH server host
 To redirect from the HTTPS Query String v-host to Basic Authenticaion v-host, an entry must be added to the hosts file.  Execute the following as root, only once. 
 
-`echo '127.0.0.1       zmAuthenticationServer'>>/etc/hosts`
+```
+echo '127.0.0.1       zmAuthenticationServer'>>/etc/hosts
+```
 
 ## HTTPS Configuration file
 In order to make setup of https easy, I keep my keys, cert-chain and configuration file in a certain directory on my server.  This way root can update the certificates and Apache can access them properly.  Adding all of the lines required to establish https on each v-host only happens once and becomes a single include statement per v-host.  I recommend /etc/apache2/certs, but this is up to you. It's probably better that you pick some obscure folder rather than follow a guide from some guy on the internet and cookie-cutter your installation so hacking can be automated.
 
 This is the contents of my /etc/apache2/certs/https.conf
 
+```apache
     SSLCertificateFile /etc/apache2/certs/fullchain.cer
     SSLCertificateKeyFile /etc/apache2/certs/MYEXTERNALSERVERDOTCOM.key
+```
 
 ## Virtual Hosts
 The typical method of setting up an Apache Virtual Host Server is to place one Virtual Host per file so that you can enable/disable the v-hosts individually.  I am separating these here as such.  However, a more practical solution will be to copy all VirtualHosts into a single file.  I say more practical, because in the configuration I am using, these servers rely upon each other in a chain. If one goes down, they may as well all go down. Also, it makes it easier to take them all down with a single command instead of several.
@@ -62,6 +67,7 @@ This v-host rewrites the user's request to utilize https and forces all future c
 
 copy and change this http vhost:
 
+```apache
     <VirtualHost *:80>
     #Welcome to my HTTP to HTTPS redirect server!
     ServerName        MYEXTERNALSERVERDOTCOM
@@ -71,7 +77,7 @@ copy and change this http vhost:
     RewriteEngine on
     RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [L,QSA,R=permanent]
     </VirtualHost>
-
+```
 ### HTTPS Query String Rewrite v-Host
 This v-host applies HTTPS so the transferred values are encrypted and free from coffee-shop Joe's peering eyes.  If zmNinja sends a Query String with "basicauth=token", the token portion is placed into the "Authentication:" header of the request to the authentication v-host. 
 
@@ -81,6 +87,7 @@ You will need to change
 
 Copy and change this https vhost:
 
+```apache
     <VirtualHost *:443>
     #Welcome to my HTTPS server, all internet traffic is encrypted to here.
     ServerName        MYEXTERNALSERVERDOTCOM
@@ -102,6 +109,7 @@ Copy and change this https vhost:
     include /etc/apache2/certs/https.conf
     Header always set Strict-Transport-Security "max-age=63072000; includeSubdomains; preload"
     </VirtualHost>
+```
 
 ### Authentication V-Host
 
@@ -111,6 +119,8 @@ You will need to change
 * LOCALZONEMINDERIPADDRESS to your zoneminder IP. 
 
 Copy and change this authentication v-host
+
+```apache
     <VirtualHost 127.0.0.1:80>
     #Welcome to my authentication server. You will be authorized and zoneminder will be accessed here.
     #In order to make this setup work, the server needs to recognize itself as "zmAuthenticationServer".
@@ -135,31 +145,40 @@ Copy and change this authentication v-host
       Allow from all
     </Location>
     </VirtualHost>
+```
 
 # Testing
 From any machine which is not the proxy server, perform the following tests to ensure everything is operating properly. You must know your proxy server IP, and it will be identified below as PROXYSERVERIP
 
 **Test overall operations**
 
-`curl -u USERNAME:PASSWORD https://MYEXTERNALSERVERDOTCOM 2>&1 |grep ZoneMinder`
+```
+curl -u USERNAME:PASSWORD https://MYEXTERNALSERVERDOTCOM 2>&1 |grep ZoneMinder
+```
 
 Result should contain "ZoneMinder Login"
 
 **Test the http redirect server**
 
-`curl http://MYEXTERNALSERVERDOTCOM`
+```
+curl http://MYEXTERNALSERVERDOTCOM
+```
 
 Result should include a 301 "moved permanently" message.
 
 **Test the https server**
 
-`curl https://MYEXTERNALSERVERDOTCOM`
+```
+curl https://MYEXTERNALSERVERDOTCOM
+```
 
 Result should include a "Unauthorized" message
 
 **Test the basic auth proxy external access rejection**
 
-`curl -kH 'Host: zmAuthenticationServer' http://PROXYSERVERIP`
+```
+curl -kH 'Host: zmAuthenticationServer' http://PROXYSERVERIP
+```
 
 Result should not include the words "zoneminder".  If you are viewing the HTML of the zoneminder page, something is wrong.
 
