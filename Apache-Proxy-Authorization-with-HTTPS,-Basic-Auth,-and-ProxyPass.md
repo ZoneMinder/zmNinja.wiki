@@ -189,4 +189,4 @@ Enable "Append basic auth tokens in images" option in zmNinja->Developer Setting
 
 # Conclusion
 
-Please ask for help in a forum.  If this page requires work, please come back and update it. it is my hope that this will be helpful and make zmNinja more accessible for everyone. 
+Please ask for help in the ZM forum.  If this page requires work, please come back and update it. it is my hope that this will be helpful and make zmNinja more accessible for everyone. 
