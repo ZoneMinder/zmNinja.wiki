@@ -1,7 +1,5 @@
 Author: [Adam Outler](https://github.com/adamoutler)
 
-(minor editorial nits by pliablepixels)
-
 In order to provide the highest levels of security while working around software limitations with project frameworks, a few steps are required.  This guide will provide a reference for establishing all common security mechanisms to operate with zmNinja.
 
 # Overview
