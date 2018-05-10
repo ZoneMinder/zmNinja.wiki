@@ -155,7 +155,7 @@ Result should include a "Unauthorized" message
 
 **Test the basic auth proxy external access rejection**
 
-`curl -kH 'Host: zmAuthenticationServer' https://PROXYSERVERIP`
+`curl -kH 'Host: zmAuthenticationServer' http://PROXYSERVERIP`
 
 Result should not include the words "zoneminder".  If you are viewing the HTML of the zoneminder page, something is wrong.
 
