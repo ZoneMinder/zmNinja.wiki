@@ -29,12 +29,16 @@ The basic flow is as follows
 
 ## Password File
 To set up a password file with apache, utilize the following command as root
+
 `export HISTCONTROL=ignorespace`
+
 ` htpasswd -c /etc/apache2/passwd-nospecial "USERNAME" "PASSWORD"`
+
 The export command above prevents commands prefixed with a space from being recorde in bash history.  The htpasswd command will create a passwd file at /etc/apache2/passwd-nospecial.  The password should contain no special characters as zmNinja does not process them with hypertext-safe characters. 
 
 ## HTTPS to AUTH server host
 To redirect from the HTTPS Query String v-host to Basic Authenticaion v-host, an entry must be added to the hosts file.  Execute the following as root, only once. 
+
 `echo '127.0.0.1       zmAuthenticationServer'>>/etc/hosts`
 
 ## HTTPS Configuration file
