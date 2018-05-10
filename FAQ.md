@@ -160,7 +160,8 @@ Here is what I've used that works with basic-auth. This requires a basic auth po
 ```
 
 ##### A more complete and more secure option
-User [Adam Outler](https://github.com/adamoutler) has contributed the following process: see [HERE](https://github.com/pliablepixels/zmNinja/wiki/Apache-Proxy-Authorization-with-HTTPS,-Basic-Auth,-and-ProxyPass)
+
+User [Adam Outler](https://github.com/adamoutler) has contributed the following process: see [HERE](https://github.com/pliablepixels/zmNinja/wiki/Apache-Proxy-Authorization-with-HTTPS,-Basic-Auth,-and-ProxyPass).
  Adam also has this to say about why proxies should be recommended for HTTPS enabled ZoneMinder instances: 
 
 > A proxy server should be on the list of recommendations for Zoneminder.  HTTPS requires processing to encrypt and decrypt.  This takes processor cycles away from Zoneminder's recording.  Since HTTPS is now basically a requirement, there should be a page dedicated to proxy, https, auth, and their nuances.   I just picked up 2-4K cameras and processing suddenly became an issue :).
