@@ -160,10 +160,10 @@ Result should include a "Unauthorized" message
 Result should not include the words "zoneminder".  If you are viewing the HTML of the zoneminder page, something is wrong.
 
 
-#zmNinja Configuration
+# zmNinja Configuration
 
 Enable "Append basic auth tokens in images" option in zmNinja->Developer Settings and save. What this does is that image URLs will append a "basicauth" token parameter with your basic authentication credentials. This token can then be parsed by Apache and inserted as a valid Authorization header. Don't enable this option if you are not using HTTPS because the request-URI will be transmitted without encryption and it will contain your basic auth credentials, encoded in base64, which is trivial to decode.
 
-#Conclusion
+# Conclusion
 
 Please ask for help in a forum.  If this page requires work, please come back and update it. it is my hope that this will be helpful and make zmNinja more accessible for everyone. 
