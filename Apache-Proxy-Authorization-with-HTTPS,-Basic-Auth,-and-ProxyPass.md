@@ -30,7 +30,7 @@ The basic flow is as follows
 ## Password File
 To set up a password file with apache, issue the following commands as root
 
-```
+```bash
 export HISTCONTROL=ignore-space
 htpasswd -c /etc/apache2/passwd-nospecial "USERNAME" "PASSWORD"
 ```
@@ -40,7 +40,7 @@ The export command above prevents commands prefixed with a space from being reco
 ## HTTPS to AUTH server host
 To redirect from the HTTPS Query String v-host to Basic Authenticaion v-host, an entry must be added to the hosts file.  Execute the following as root, only once. 
 
-```
+```bash
 echo '127.0.0.1       zmAuthenticationServer'>>/etc/hosts
 ```
 
@@ -152,7 +152,7 @@ From any machine which is not the proxy server, perform the following tests to e
 
 **Test overall operations**
 
-```
+```bash
 curl -u USERNAME:PASSWORD https://MYEXTERNALSERVERDOTCOM 2>&1 |grep ZoneMinder
 ```
 
@@ -160,7 +160,7 @@ Result should contain "ZoneMinder Login"
 
 **Test the http redirect server**
 
-```
+```bash
 curl http://MYEXTERNALSERVERDOTCOM
 ```
 
@@ -168,7 +168,7 @@ Result should include a 301 "moved permanently" message.
 
 **Test the https server**
 
-```
+```bash
 curl https://MYEXTERNALSERVERDOTCOM
 ```
 
@@ -176,7 +176,7 @@ Result should include a "Unauthorized" message
 
 **Test the basic auth proxy external access rejection**
 
-```
+```bash
 curl -kH 'Host: zmAuthenticationServer' http://PROXYSERVERIP
 ```
 
