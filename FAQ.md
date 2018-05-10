@@ -147,6 +147,7 @@ Here is what I've used that works with basic-auth. This requires a basic auth po
 ```
 ####  Authorization with a ReverseProxy
 
+##### Simple Starter
 **STEP 1**: Enable "Append basic auth tokens in images" option in zmNinja->Developer Settings and save. What this does is that image URLs will append a "basicauth" token parameter with your basic authentication credentials. This token can then be parsed by Apache and inserted as a valid Authorization header. Don't enable this option if you are not using HTTPS because the request-URI will be transmitted without encryption and it will contain your basic auth credentials, encoded in base64, which is trivial to decode.
 
 **STEP 2**: Use mod_rewrite and mod_header to convert the token into an authorization in your Apache config. Add this to the relevant section (`VirtualHost` or others)
@@ -158,8 +159,8 @@ Here is what I've used that works with basic-auth. This requires a basic auth po
      RequestHeader set Authorization "Basic %{QS_TOKEN}e" env=QS_TOKEN
 ```
 
-Here is another example: [this](https://pastebin.adamoutler.com/zkHR) is what user [Adam Outler](https://github.com/adamoutler) has done to get basic auth working. He uses a Reverse Proxy + Basic Auth. 
-
+##### A more complete and more secure option
+User [Adam Outler](https://github.com/adamoutler) has contributed the following process: see [HERE](https://github.com/pliablepixels/zmNinja/wiki/Apache-Proxy-Authorization-with-HTTPS,-Basic-Auth,-and-ProxyPass)
  Adam also has this to say about why proxies should be recommended for HTTPS enabled ZoneMinder instances: 
 
 > A proxy server should be on the list of recommendations for Zoneminder.  HTTPS requires processing to encrypt and decrypt.  This takes processor cycles away from Zoneminder's recording.  Since HTTPS is now basically a requirement, there should be a page dedicated to proxy, https, auth, and their nuances.   I just picked up 2-4K cameras and processing suddenly became an issue :).
