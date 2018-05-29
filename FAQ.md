@@ -7,6 +7,7 @@
     - [zmNinja doesn't work. Zoneminder works, but I have no idea why APIs don't work. You should fix this!](#zmninja-doesnt-work-zoneminder-works-but-i-have-no-idea-why-apis-dont-work-you-should-fix-this)
     - [I can't compile zmNinja, help me!](#i-cant-compile-zmninja-help-me)
     - [How to report errors](#how-to-report-errors)
+- [zmNinja is not saving my information. It keeps asking me to re-enter all my data](#zmninja-is-not-saving-my-information-it-keeps-asking-me-to-re-enter-all-my-data)
 - [Connection/Authentication Issues](#connectionauthentication-issues)
 - [zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?](#zmninja-12515-and-beyond-says-need-api-upgrade-for-the-24hr-review-feature-what-does-that-mean)
 - [Live Streaming  issues](#live-streaming--issues)
@@ -15,6 +16,8 @@
     - [I can't see streams: I use basic auth](#i-cant-see-streams-i-use-basic-auth)
         - [Skipping auth for `nph-zms` URLs](#skipping-auth-for-nph-zms-urls)
         - [Authorization with a ReverseProxy](#authorization-with-a-reverseproxy)
+            - [Simple Starter](#simple-starter)
+            - [A more complete and more secure option](#a-more-complete-and-more-secure-option)
     - [I can't see streams:  Multi-server is enabled](#i-cant-see-streams--multi-server-is-enabled)
     - [I can't see streams: you have cgi-bin issues](#i-cant-see-streams-you-have-cgi-bin-issues)
 - [zmNinja montage does not seem smooth - feeds seem a little delayed compared to ZM console](#zmninja-montage-does-not-seem-smooth---feeds-seem-a-little-delayed-compared-to-zm-console)
@@ -74,6 +77,11 @@ I put out the source code, so people who know how to compile are able to do it t
 * Always tell me what your ZoneMinder version is
 
 
+## zmNinja is not saving my information. It keeps asking me to re-enter all my data
+
+I've seen this happen in two cases:
+* You are running out of space. Clean up some space and try again
+* On specific Android devices, typically running Android OS less than 6.0, some (2-3) users have reported this issue. I still don't have a good answer. Please update to the latest app version and send me debug logs, please
 
 ## Connection/Authentication Issues
 
@@ -276,6 +284,7 @@ If you are using self-signed certificates, you need to install the certificate o
 Tilt/Zoom/Presets support has not been added.
 But for this to work, PTZ needs to work in ZM first. Once it works in ZM, try it in ZMNinja. 
 Also note that you may need to disable CSRF in your Options in ZoneMinder - it seems to cause all sorts of issues.
+
 
 ## What is this Event Server 
 
