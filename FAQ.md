@@ -75,6 +75,11 @@ I put out the source code, so people who know how to compile are able to do it t
 * Its often hard to infer a problem especially when its due to some unique apache/nginx mungling you might have done but haven't told me about it. In such cases, try and give me remote access to your ZM for a day. Configure a limited user with just one monitor. It will save hours of frustration (mostly on my side). Thanks
 * I have released the desktop version free - download it [here](https://github.com/pliablepixels/zmNinja/releases). Its always easier to debug on the desktop version - give it a try. If you hit Ctrl+Alt+D (or Cmd+Alt+D) it brings up a debug window - it helps debugging
 * Always tell me what your ZoneMinder version is
+* If your app suddenly stopped working:
+    * Send me DEBUG logs of the app
+    * tell me what changed (got to be something. You updated the app, you upgraded ZM)
+    * What exactly is not working?
+    
 
 
 ## zmNinja is not saving my information. It keeps asking me to re-enter all my data
