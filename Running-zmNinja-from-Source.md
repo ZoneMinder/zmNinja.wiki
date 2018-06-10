@@ -98,20 +98,21 @@ bower install
 cordova prepare
 ```
 
-You may see an error related to `org.devgeeks.Canvas2ImagePlugin`. To fix that:
-
-```
-cordova plugin add https://github.com/flache/Canvas2ImagePlugin --nofetch
-```
-
 
 
 ## Making an iOS build
+
 Note: You need to be doing this on a mac, with Xcode and the SDK installed
 
-To compile a debug build for iOS:
+There are a few steps you need to take to get the iOS build working for the first time. If you don't do this, you may get a compilation error that says `ld: library not found for -lGoogleToolboxForMac`
+
+```
+cd platforms/ios
+pod install
+```
+
+To compile a debug build for iOS, from zmNinja project root:
 ```bash
- ionic cordova platform add ios # if not added already
  ionic cordova build ios
 ```
 If this results in a missing provisioning profile error, load up `platforms/ios/zmNinja.xcworkspace` and assign it a code signing profile. I'm going light on details, because I assume you are a developer. 
@@ -123,8 +124,8 @@ in Xcode, and run (after making sure your options are ok - orientation/push noti
 
 Note that you need the [Android SDK](http://developer.android.com/sdk/index.html) installed and configured properly for this to work.
 
+From the zmNinja project root:
 ```bash
- ionic cordova platform add android # if not added already
  ionic cordova build android
 ```
 
