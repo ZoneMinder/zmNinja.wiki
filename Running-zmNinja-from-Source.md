@@ -111,14 +111,17 @@ cd platforms/ios
 pod install
 ```
 
+You also need to ensure a provisioning profile is attached and the push notification plugin capability is properly configured. Load up `platforms/ios/zmNinja.xcworkspace` and assign it a code signing profile.Make sure the "Capabilities" tab shows a correctly configured "remote notification" capability.  I'm going light on details, because I assume you are a developer.  
+
+This does not produce an iOS ready ipa. What you need to do then is to open `platforms/ios/zmNinja.xcworkspace`
+in Xcode, and run.
+
+
 To compile a debug build for iOS, from zmNinja project root:
 ```bash
  ionic cordova build ios
 ```
-If this results in a missing provisioning profile error, load up `platforms/ios/zmNinja.xcworkspace` and assign it a code signing profile. I'm going light on details, because I assume you are a developer. 
-
-This does not produce an iOS ready ipa. What you need to do then is to open `platforms/ios/zmNinja.xcworkspace`
-in Xcode, and run (after making sure your options are ok - orientation/push notifications in capabilities)
+If this results in a missing provisioning profile error, 
 
 ## Making an Android build
 
