@@ -46,9 +46,9 @@ System:
     Android SDK Tools : 26.1.1
     ios-deploy        : 1.9.2 
     Node              : v6.11.2
-    npm               : 5.8.0 
+    npm               : 3.10.10
     OS                : macOS High Sierra
-    Xcode             : Xcode 9.3 Build version 9E145 
+    Xcode             : Xcode 9.4 Build version 9F1027a 
 
 Environment Variables:
 
