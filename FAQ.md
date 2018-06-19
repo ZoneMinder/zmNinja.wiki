@@ -43,6 +43,7 @@
 - [Who are the developers behind this?](#who-are-the-developers-behind-this)
 - [Is zmNinja an official ZoneMinder product?](#is-zmninja-an-official-zoneminder-product)
 - [I want to donate money](#i-want-to-donate-money)
+- [How does zmNinja use my personal data?](#how-does-zmninja-use-my-personal-data)
 - [I want to donate time/expertise/code](#i-want-to-donate-timeexpertisecode)
 
 <!-- /TOC -->
@@ -279,8 +280,8 @@ If you need more help, please enable Debug Logs (Developer Settings) then please
 ## I'm using mocord/record and I don't see events without alarms 
 
 Tap on the "..." menu option and toggle "Show all events". By default, it shows events with at least one alarm frame
-
 ## Downloading videos (if enable GIP/MP4 is on in dev settings) doesn't work in Android
+
 
 If you are using self-signed certificates, you need to install the certificate on your phone. Installing is as easy as emailing yourself the ".crt" file and tapping on it from your device to install it.
 
@@ -326,6 +327,10 @@ No. But the ZM developers are amazing people who have been very helpful.
 ## I want to donate money 
 
 You could either [donate to  to Zoneminder](https://www.bountysource.com/teams/zoneminder) or [donate to zmNinja](https://salt.bountysource.com/teams/zmninja). Donations to ZoneMinder don't contribute to zmNinja, but the ZoneMinder devs will benefit from it, which is fine too.
+
+## How does zmNinja use my personal data?
+
+Please read [this](https://medium.com/zmninja/zmninja-privacy-and-your-data-5489a5974baf)
 
 ## I want to donate time/expertise/code 
 
