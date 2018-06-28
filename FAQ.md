@@ -1,6 +1,7 @@
 
 <!-- TOC -->
 
+- [Validating if your ZM APIs are working](https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM)
 - [Things you should own up to](#things-you-should-own-up-to)
     - [Read the app description](#read-the-app-description)
     - [zmNinja doesn't work. Actually, even ZoneMinder web console doesn't work. You should fix this!](#zmninja-doesnt-work-actually-even-zoneminder-web-console-doesnt-work-you-should-fix-this)
