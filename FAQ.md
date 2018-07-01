@@ -165,13 +165,21 @@ Here is what I've used that works with basic-auth. This requires a basic auth po
 ##### Simple Starter
 **STEP 1**: Enable "Append basic auth tokens in images" option in zmNinja->Developer Settings and save. What this does is that image URLs will append a "basicauth" token parameter with your basic authentication credentials. This token can then be parsed by Apache and inserted as a valid Authorization header. Don't enable this option if you are not using HTTPS because the request-URI will be transmitted without encryption and it will contain your basic auth credentials, encoded in base64, which is trivial to decode.
 
-**STEP 2**: Use mod_rewrite and mod_header to convert the token into an authorization in your Apache config. Add this to the relevant section (`VirtualHost` or others)
+**STEP 2 (Apache)**: Use mod_rewrite and mod_header to convert the token into an authorization in your Apache config. Add this to the relevant section (`VirtualHost` or others)
 
 ```apache
      RewriteEngine on
      RewriteCond %{QUERY_STRING} (?:^|&)basicauth=([^&]+)
      RewriteRule (.*) - [E=QS_TOKEN:%1]
      RequestHeader set Authorization "Basic %{QS_TOKEN}e" env=QS_TOKEN
+```
+
+**STEP 2 (Nginx)**:  Thanks to user [@ysammy](https://github.com/ysammy)
+```nginx
+ location /zm/cgi-bin/nph-zms {
+    proxy_pass http://<IP>:<PORT>/zm/cgi-bin/nph-zms;
+    proxy_set_header Authorization "Basic $arg_basicauth";
+  }
 ```
 
 ##### A more complete and more secure option
