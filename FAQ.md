@@ -4,6 +4,7 @@
 - [Asking for refunds](#asking-for-refunds)
 - [Things you should own up to](#things-you-should-own-up-to)
     - [Read the app description](#read-the-app-description)
+    - [Try before buy](#try-before-buy)
     - [zmNinja doesn't work. Actually, even ZoneMinder web console doesn't work. You should fix this!](#zmninja-doesnt-work-actually-even-zoneminder-web-console-doesnt-work-you-should-fix-this)
     - [zmNinja doesn't work. Zoneminder works, but I have no idea why APIs don't work. You should fix this!](#zmninja-doesnt-work-zoneminder-works-but-i-have-no-idea-why-apis-dont-work-you-should-fix-this)
     - [I can't compile zmNinja, help me!](#i-cant-compile-zmninja-help-me)
@@ -63,6 +64,12 @@ Also, please read [Things you should own up to](#things-you-should-own-up-to)
 ### Read the app description
 
 Both the Apple and Android stores have a clearly visible note on the app description that it requires a working API for ZoneMinder. If you are not willing to ensure the API works, please save yourself and me time. I'm sorry this is the first post, but I get emails from too many entitled/rude folks about APIs not working. Not my problem. Read below. Breathe.
+
+### Try before buy
+
+Some users legitimately look around for an option to try before they buy and they are not savvy enough to [download the code](https://github.com/pliablepixels/zmNinja) and [compile](https://github.com/pliablepixels/zmNinja/wiki/Running-zmNinja-from-Source) themselves. Fair enough. In that case, [download the Desktop version](https://github.com/pliablepixels/zmNinja/releases) of zmNinja. It's free and is the same code as mobile. Make sure the desktop version works before you buy the mobile version.
+
+The reason I don't have a "trial mobile version" is that I find the process too complex using in-app-purchases and chose not to do it to make life simpler for me. As a substitute, I do make the full code available for free and offer a desktop binary version free too. 
 
 ### zmNinja doesn't work. Actually, even ZoneMinder web console doesn't work. You should fix this!
 
