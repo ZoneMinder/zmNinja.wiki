@@ -1,7 +1,7 @@
 
 <!-- TOC -->
 
-- [Validating if your ZM APIs are working](https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM)
+- [Asking for refunds](#asking-for-refunds)
 - [Things you should own up to](#things-you-should-own-up-to)
     - [Read the app description](#read-the-app-description)
     - [zmNinja doesn't work. Actually, even ZoneMinder web console doesn't work. You should fix this!](#zmninja-doesnt-work-actually-even-zoneminder-web-console-doesnt-work-you-should-fix-this)
@@ -48,6 +48,15 @@
 - [I want to donate time/expertise/code](#i-want-to-donate-timeexpertisecode)
 
 <!-- /TOC -->
+
+
+## Asking for refunds
+
+If you're not happy with zmNinja and have bought the app, please send me an email **with your order id**.
+
+Note that depending on how long ago you made the order, I may not be able to refund. Its not my policy - The app/play stores disable the refund option. For example, I could not refund an app a user purchased 2 years ago. 
+
+Also, please read [Things you should own up to](#things-you-should-own-up-to)
 
 ## Things you should own up to
 
