@@ -118,7 +118,7 @@ I've seen this happen in two cases:
 ## zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?
 
 You need to update an API file in Zoneminder server. ZoneMinder folks haven't yet (as of Apr 2018) made a release with that API change.
-To do it manually,simply replace your `EventsController.php` (typically in `/usr/share/zoneminder/www/api/app/Controller`) with the [latest one from Zoneminder master](https://raw.githubusercontent.com/ZoneMinder/ZoneMinder/master/web/api/app/Controller/EventsController.php).
+To do it manually,simply replace your `EventsController.php` (typically in `/usr/share/zoneminder/www/api/app/Controller`) with [this one](https://raw.githubusercontent.com/ZoneMinder/zoneminder/85b7baa13178a838fe9fae94405c99fe7d2c669c/web/api/app/Controller/EventsController.php).
 
 ## Live Streaming  issues
 
