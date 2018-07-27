@@ -1,4 +1,4 @@
-_(Note from PliablePixels: This page has been created by another user, and looks to be work in progress. This notice will be removed when the page is complete)_
+_(Note from PliablePixels: This page has been created by another user, and looks to be work in progress. This notice will be removed when the page is complete. I am assuming the author will complete this page soon on their own with information that is sufficiently different from https://github.com/pliablepixels/zmNinja/wiki/Running-zmNinja-from-Source)_
 
 ### This information should give you a understanding for the project internals and is build from my discoverings.
 
