@@ -12,6 +12,6 @@
 |[![Logs Screen](https://img.youtube.com/vi/bwzSHu4h-Ts/0.jpg)](https://youtu.be/bwzSHu4h-Ts)click [here](https://youtu.be/bwzSHu4h-Ts) if the thumbnail doesn't show|[![Events Screen](https://img.youtube.com/vi/wIS5RJo1GXQ/0.jpg)](https://youtu.be/wIS5RJo1GXQ)click [here](https://youtu.be/2k1uANMLvUc) if the thumbnail doesn't show
 
 
-| Event History | TBD |
+| Event History | Settings |
 | --- | --- |
-|[![Event History](https://img.youtube.com/vi/eMhGWtRmiCo/0.jpg)](https://youtu.be/eMhGWtRmiCo)click [here](https://youtu.be/eMhGWtRmiCo) if the thumbnail doesn't show|[![TBD](https://img.youtube.com/vi/wIS5RJo1GXQ/0.jpg)](https://youtu.be/wIS5RJo1GXQ)click [here](https://youtu.be/2k1uANMLvUc) if the thumbnail doesn't show
+|[![Event History](https://img.youtube.com/vi/eMhGWtRmiCo/0.jpg)](https://youtu.be/eMhGWtRmiCo)click [here](https://youtu.be/eMhGWtRmiCo) if the thumbnail doesn't show|[![Settings](https://img.youtube.com/vi/FgdJ805pbxY/0.jpg)](https://youtu.be/FgdJ805pbxY)click [here](https://youtu.be/FgdJ805pbxY) if the thumbnail doesn't show
