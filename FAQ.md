@@ -1,6 +1,7 @@
 
 <!-- TOC -->
 
+- [Do you have instructions on how to use the different zmNinja screens?](#zmninja-help)
 - [Asking for refunds](#asking-for-refunds)
 - [Things you should own up to](#things-you-should-own-up-to)
     - [Read the app description](#read-the-app-description)
@@ -50,6 +51,9 @@
 
 <!-- /TOC -->
 
+## zmNinja Help
+
+I've just started uploading instructional videos for zmNinja. I'll add more over time. See them [here](https://github.com/pliablepixels/zmNinja/wiki/Help-Videos-for-zmNinja)
 
 ## Asking for refunds
 
