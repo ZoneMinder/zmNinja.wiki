@@ -7,3 +7,6 @@
 | --- | --- |
 |[![Developer Settings Screen](https://img.youtube.com/vi/qg-Yt7ZLMOM/0.jpg)](https://www.youtube.com/watch?v=qg-Yt7ZLMOM)click [here](https://youtu.be/qg-Yt7ZLMOM) if the thumbnail doesn't show|[![Developer Settings Screen](https://img.youtube.com/vi/2k1uANMLvUc/0.jpg)](https://www.youtube.com/watch?v=2k1uANMLvUc)click [here](https://youtu.be/2k1uANMLvUc) if the thumbnail doesn't show
 
+| Logs | Events |
+| --- | --- |
+|[![Logs Screen](https://img.youtube.com/vi/bwzSHu4h-Ts/0.jpg)](https://youtu.be/bwzSHu4h-Ts)click [here](https://youtu.be/bwzSHu4h-Ts) if the thumbnail doesn't show|[![Events Screen](https://img.youtube.com/vi/wIS5RJo1GXQ/0.jpg)](https://youtu.be/wIS5RJo1GXQ)click [here](https://youtu.be/2k1uANMLvUc) if the thumbnail doesn't show
