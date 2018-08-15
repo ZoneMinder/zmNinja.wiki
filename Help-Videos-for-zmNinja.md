@@ -9,7 +9,7 @@
 
 | Logs | Events |
 | --- | --- |
-|[![Logs Screen](https://img.youtube.com/vi/bwzSHu4h-Ts/0.jpg)](https://youtu.be/bwzSHu4h-Ts)click [here](https://youtu.be/bwzSHu4h-Ts) if the thumbnail doesn't show|[![Events Screen](https://img.youtube.com/vi/wIS5RJo1GXQ/0.jpg)](https://youtu.be/wIS5RJo1GXQ)click [here](https://youtu.be/2k1uANMLvUc) if the thumbnail doesn't show
+|[![Logs Screen](https://img.youtube.com/vi/bwzSHu4h-Ts/0.jpg)](https://youtu.be/bwzSHu4h-Ts)click [here](https://youtu.be/bwzSHu4h-Ts) if the thumbnail doesn't show|[![Events Screen](https://img.youtube.com/vi/wIS5RJo1GXQ/0.jpg)](https://youtu.be/wIS5RJo1GXQ)click [here](https://youtu.be/wIS5RJo1GXQ) if the thumbnail doesn't show
 
 
 | Event History | Settings |
