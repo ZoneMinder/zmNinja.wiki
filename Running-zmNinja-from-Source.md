@@ -144,6 +144,12 @@ adb install -r platforms/android/build/outputs/apk/android-armv7-debug.apk
 
 I use [electron](https://electron.atom.io) to build the desktop app. 
 
+### For versions 1.3.018  and beyond 
+
+
+### For versions older than 1.3.018 (will not work in 1.3.018 and beyond)
+<details>
+<summary> Summary <summary>
 ### Set up desktop dependencies
 
 ```bash
@@ -175,6 +181,7 @@ Once you are done with `prepare_desktop.sh`, you can do a `./make_desktop.sh`. T
 ### Subsequent builds
 You need to `./make_desktop.sh` each time you make changes.
 
+</details>
 ## Troubleshooting
 Lots of things can go wrong.
 * Please make sure you don't post issues about why your own build is not working - please figure it out
