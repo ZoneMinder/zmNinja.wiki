@@ -149,7 +149,7 @@ I use [electron](https://electron.atom.io) to build the desktop app.
 
 ### For versions older than 1.3.018 (will not work in 1.3.018 and beyond)
 <details>
-<summary> Summary <summary>
+<summary>Click to see details</summary>
 ### Set up desktop dependencies
 
 ```bash
