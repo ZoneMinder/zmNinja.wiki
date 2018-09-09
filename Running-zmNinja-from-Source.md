@@ -149,7 +149,9 @@ I use [electron](https://electron.atom.io) to build the desktop app.
 
 ### For versions older than 1.3.018 (will not work in 1.3.018 and beyond)
 <details>
+
 <summary>Click to see details</summary>
+
 ### Set up desktop dependencies
 
 ```bash
@@ -182,6 +184,7 @@ Once you are done with `prepare_desktop.sh`, you can do a `./make_desktop.sh`. T
 You need to `./make_desktop.sh` each time you make changes.
 
 </details>
+
 ## Troubleshooting
 Lots of things can go wrong.
 * Please make sure you don't post issues about why your own build is not working - please figure it out
