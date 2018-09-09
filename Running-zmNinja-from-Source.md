@@ -145,7 +145,26 @@ adb install -r platforms/android/build/outputs/apk/android-armv7-debug.apk
 I use [electron](https://electron.atom.io) to build the desktop app. 
 
 ### For versions 1.3.018  and beyond 
+I've migrated to using [electron-builder](https://github.com/electron-userland/electron-builder) to automate the build process better. 
 
+#### Make sure you have all the dependencies
+Typically, just running
+```
+npm install
+```
+Should have installed everything. Validate by checking you have `electron` installed by invoking it on the command line
+
+You now have the following options:
+
+```
+npm run dist-all # builds linux, mac and windows packages
+npm run dist-mac # only builds mac packages
+npm run dist-lin # only builds linux packages (32bit, 64bit, arm)
+npm run dist-win # only builds win packages (32bit, 64bit)
+
+```
+
+Your packages will be created in the `dist` folder
 
 ### For versions older than 1.3.018 (will not work in 1.3.018 and beyond)
 <details>
