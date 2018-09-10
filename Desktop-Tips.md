@@ -50,3 +50,13 @@ The following command line parameters are supported:
 
 --fs          - starts zmNinja in full screen mode
 ```
+
+## Hotkeys
+
+The following hotkeys are supported while the app is running:
+
+```
+[Cmd/Ctrl] + Alt + F -> toggle between full screen and windowed mode
+[Cmd/Ctrl] + Alt + D -> opens the debug window. Super useful to see what is going on, especially when things don't work
+
+```
