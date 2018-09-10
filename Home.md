@@ -11,6 +11,8 @@ Check out the table of contents on the right for direct access to sub-topics
 
 [Configuring nginx for APIs](https://github.com/pliablepixels/zmNinja/wiki/How-to-configure-APIs-with-nginx)
 
+[Desktop tips]
+
 [The Ninja loves RaspberryPi](https://github.com/pliablepixels/zmNinja/wiki/Running-zmNinja-on-ARM-systems-like-raspberry-pi)
 
 ### How to report errors
