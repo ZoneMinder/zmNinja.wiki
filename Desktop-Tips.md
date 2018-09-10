@@ -45,8 +45,8 @@ D           -> Next Day
 ## Command Line parameters
 The following command line parameters are supported:
 ```
---path=<dir>  - starts zmNinja and stores user profile information to that directory. This allows you to switch between
-                different user settings.
+--path=<dir>  - starts zmNinja and stores user profile information to that directory. 
+                This allows you to switch between different user settings.
 
 --fs          - starts zmNinja in full screen mode
 ```
@@ -57,6 +57,8 @@ The following hotkeys are supported while the app is running:
 
 ```
 [Cmd/Ctrl] + Alt + F -> toggle between full screen and windowed mode
-[Cmd/Ctrl] + Alt + D -> opens the debug window. Super useful to see what is going on, especially when things don't work
+[Cmd/Ctrl] + Alt + D -> opens the debug window. 
+                        Super useful to see what is going on, 
+                        especially when things don't work
 
 ```
