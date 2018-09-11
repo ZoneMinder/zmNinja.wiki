@@ -4,6 +4,8 @@ Check out the table of contents on the right for direct access to sub-topics
 
 [Desktop tips](https://github.com/pliablepixels/zmNinja/wiki/Desktop-Tips)
 
+[Video Tutorials](https://github.com/pliablepixels/zmNinja/wiki/Help-Videos-for-zmNinja)
+
 [How to make sure your APIs are working in ZM](https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM)
 
 [Contributing a new language](https://github.com/pliablepixels/zmNinja/blob/master/www/lang/README.md)
