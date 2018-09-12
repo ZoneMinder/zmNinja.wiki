@@ -1,7 +1,8 @@
 
 <!-- TOC -->
 
-- [Do you have instructions on how to use the different zmNinja screens?](#zmninja-help)
+- [What is the minimum supported version of ZoneMinder?](#what-is-the-minimum-supported-version-of-zoneminder)
+- [zmNinja Help](#zmninja-help)
 - [Asking for refunds](#asking-for-refunds)
 - [Things you should own up to](#things-you-should-own-up-to)
     - [Read the app description](#read-the-app-description)
@@ -50,6 +51,11 @@
 - [I want to donate time/expertise/code](#i-want-to-donate-timeexpertisecode)
 
 <!-- /TOC -->
+
+## What is the minimum supported version of ZoneMinder?
+
+You need a minimum of ZM 1.30.4 with APIs working. You may get it to run in previous versions, but I don't support
+them, so you are on your own. 
 
 ## zmNinja Help
 
