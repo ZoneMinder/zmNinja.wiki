@@ -123,6 +123,8 @@ I've seen this happen in two cases:
 * If you are using SSL, make sure you read the [SSL section](#everything-works-when-i-use-lan-ip-but-i-get-not-authenticated-when-i-use-wan-ip)
 * Don't use funky/special characters in passwords - try changing it to a complex password without funky characters and try
 * Use the wizard - I've seen many examples of typos when the user thinks they don't have a typo 
+* If you are using basic authentication, make sure your credentials are correct. A good way to test is to first disable basic auth and enable it after you are sure things work without basic auth.
+* Please note zmNinja does NOT support Digest authentication. So please don't put in digest auth info when zmNinja asks for basic authentication
 * Look at your ZM logs and zmNinja logs - they help isolate the problem 
 
 ## zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?
