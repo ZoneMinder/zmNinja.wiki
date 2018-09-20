@@ -1,7 +1,23 @@
+## Table of Contents
+- [Command line parameters](#command-line-parameters)
+- [Multiple instances](#multiple-instances)
+- [Hotkeys](#hotkeys)
+- [Keyboard bindings](#keyboard-bindings)
+
+
 ## Scope
 This page is dedicated to the Desktop version of zmNinja and tips & tricks
 
-### Multiple instances
+## Command Line parameters
+The following command line parameters are supported:
+```
+--path=<dir>  - starts zmNinja and stores user profile information to that directory. 
+                This allows you to switch between different user settings.
+
+--fs          - starts zmNinja in full screen mode
+```
+
+## Multiple instances
 
 It is actually possible to launch multiple instances of the same desktop app from command line. This allows you to watch different servers at the same time as well as use multiple monitors. I strongly recommend you use unique `--path` arguments with each instance because otherwise one instance will conflict with another. 
 
@@ -23,7 +39,19 @@ open -n ./zmninjapro.app --args --path=/path/to/instance2 &
 
 ```
 
-### Keyboard bindings
+## Hotkeys
+
+The following hotkeys are supported while the app is running:
+
+```
+[Cmd/Ctrl] + Alt + F -> toggle between full screen and windowed mode
+[Cmd/Ctrl] + Alt + D -> opens the debug window. 
+                        Super useful to see what is going on, 
+                        especially when things don't work
+
+```
+
+## Keyboard bindings
 
 The desktop version supports keyboard bindings as follows:
 **Global:**
@@ -62,25 +90,4 @@ Arrow Right -> Pan Right
 Esc         -> Fit timeline back to view (reset)
 A           -> Previous Day
 D           -> Next Day
-```
-
-## Command Line parameters
-The following command line parameters are supported:
-```
---path=<dir>  - starts zmNinja and stores user profile information to that directory. 
-                This allows you to switch between different user settings.
-
---fs          - starts zmNinja in full screen mode
-```
-
-## Hotkeys
-
-The following hotkeys are supported while the app is running:
-
-```
-[Cmd/Ctrl] + Alt + F -> toggle between full screen and windowed mode
-[Cmd/Ctrl] + Alt + D -> opens the debug window. 
-                        Super useful to see what is going on, 
-                        especially when things don't work
-
 ```
