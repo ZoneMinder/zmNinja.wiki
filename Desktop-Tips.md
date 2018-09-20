@@ -1,6 +1,28 @@
 ## Scope
 This page is dedicated to the Desktop version of zmNinja and tips & tricks
 
+### Multiple instances
+
+It is actually possible to launch multiple instances of the same desktop app from command line. This allows you to watch different servers at the same time as well as use multiple monitors. I strongly recommend you use unique `--path` arguments with each instance because otherwise one instance will conflict with another. 
+
+So lets say you want to run 2 copies of zmNinja at the same time:
+```
+mkdir -p /path/to/instance1
+mkdir -p /path/to/instance2
+```
+
+And then:
+```
+# for linux
+zmninjapro-1.3.22-x86_64.AppImage  --path=/path/to/instance1
+zmninjapro-1.3.22-x86_64.AppImage  --path=/path/to/instance2
+
+#for OSX. Note the -n is critical to launch a new instance
+open -n ./zmninjapro.app --args --path=/path/to/instance1 &
+open -n ./zmninjapro.app --args --path=/path/to/instance2 &
+
+```
+
 ### Keyboard bindings
 
 The desktop version supports keyboard bindings as follows:
