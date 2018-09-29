@@ -14,17 +14,17 @@
 - [Profile information storage related](#profile-information-storage-related)
     - [zmNinja is not saving my information. It keeps asking me to re-enter all my data](#zmninja-is-not-saving-my-information-it-keeps-asking-me-to-re-enter-all-my-data)
     - [I updated my zmNinja app and all my server settings were cleared. Why?](#i-updated-my-zmninja-app-and-all-my-server-settings-were-cleared-why)
-- [Connection/Authentication Issues](#connectionauthentication-issues)
-    - [General Tips](#general-tips)
+- [Connection/Authentication issues](#connectionauthentication-issues)
+    - [General tips](#general-tips)
     - [Self signed certs](#self-signed-certs)
     - [Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP](#everything-works-when-i-use-lan-ip-but-i-get-not-authenticated-when-i-use-wan-ip)
-- [Live Streaming  issues](#live-streaming--issues)
+- [Live streaming issues](#live-streaming-issues)
     - [Summary of "Everything works, but I can't see live feed"](#summary-of-everything-works-but-i-cant-see-live-feed)
     - [I can't see stream: And I can't see streams in ZoneMinder webconsole either](#i-cant-see-stream-and-i-cant-see-streams-in-zoneminder-webconsole-either)
     - [I can't see streams: I use basic auth](#i-cant-see-streams-i-use-basic-auth)
         - [Skipping auth for `nph-zms` URLs](#skipping-auth-for-nph-zms-urls)
         - [Authorization with a ReverseProxy](#authorization-with-a-reverseproxy)
-            - [Simple Starter](#simple-starter)
+            - [Simple starter](#simple-starter)
             - [A more complete and more secure option](#a-more-complete-and-more-secure-option)
     - [I can't see streams:  Multi-server is enabled](#i-cant-see-streams--multi-server-is-enabled)
     - [I can't see streams: you have cgi-bin issues](#i-cant-see-streams-you-have-cgi-bin-issues)
@@ -45,10 +45,10 @@
     - [Taking snapshots or downloading videos don't work in Android](#taking-snapshots-or-downloading-videos-dont-work-in-android)
     - [Pan/Tilt/Zoom doesn't work](#pantiltzoom-doesnt-work)
 - [What is this Event Server?](#what-is-this-event-server)
-    - [I am using your event server. I get push notifications to my desktop apps, but not my iPhone/Android phone](#i-am-using-your-event-server-i-get-push-notifications-to-my-desktop-apps-but-not-my-iphoneandroid-phone)
     - [It looks like you allow me to modify the frequency of push notifications. Very cool - will it send me all events that I missed if I make the frequency of a monitor event push to say, 600 seconds?](#it-looks-like-you-allow-me-to-modify-the-frequency-of-push-notifications-very-cool---will-it-send-me-all-events-that-i-missed-if-i-make-the-frequency-of-a-monitor-event-push-to-say-600-seconds)
-- [Is this free?](#is-this-free)
+- [Is zmNinja free?](#is-zmninja-free)
 - [Who are the developers behind this?](#who-are-the-developers-behind-this)
+- [The code needs improvement](#the-code-needs-improvement)
 - [Is zmNinja an official ZoneMinder product?](#is-zmninja-an-official-zoneminder-product)
 - [I want to donate money](#i-want-to-donate-money)
 - [How does zmNinja use my personal data?](#how-does-zmninja-use-my-personal-data)
@@ -127,9 +127,9 @@ Sorry. I've made several releases where due to programming errors, settings got 
 
 Do also note that 1.3.027 and beyond use a new WebView called WKWebView (because iOS deprecated the old webview). If you disabled iCloud you will have to re-enter your settings again (only once). This may not affect Android, but I don't know for sure.
 
-## Connection/Authentication Issues
+## Connection/Authentication issues
 
-### General Tips
+### General tips
 
 * Most of the issues I've seen so far are because zmNinja cannot reach ZoneMinder
 * To make sure there are no connection issues, launch your **phone browser** and try to reach ZoneMinder. If that doesn't work, neither with zmNinja. Many users try to access ZoneMinder from a desktop browser and/or on the same server it is running and forget the phone is a different device!
@@ -176,7 +176,7 @@ sudo service apache2 restart
 ```
 
 
-## Live Streaming  issues
+## Live streaming issues
 
 ### Summary of "Everything works, but I can't see live feed"
 
@@ -196,7 +196,6 @@ sudo service apache2 restart
 Check if streaming works in the web interface. If it does not work, zmNinja won't work either. Fix ZM first
 
 ### I can't see streams: I use basic auth
-
 Starting Chrome v59, the browser changed basic credential behavior. The issue report is [here](https://bugs.chromium.org/p/chromium/issues/detail?id=435547#c33). Here is the core issue: zmNinja constructs URLs as `http://user:password@server` when you have basic auth (and starting v1.3 uses the `Authorization` header). However, since images are rendered using `<img src>` there is no option but to put in a `user:password` in the URL. Chrome allows this format for direct requests (such as API calls) but will strip out the `user:password` part for _embedded_ requests (like `<img src="">` tags inside a page). So what happens is your APIs work, but you won't see images. There is a reason why Chrome does this - its bad to pass on a user :password in a URL as its clear text (even if you are on HTTPS, as its in the URL). As I said earlier, The _right_ way to do this is to replace the `user:pass` with an `Authorization` header but there is no way to do that with images that are rendered with `<img src>` (There are several plugins that attempt to do this, but don't work with streaming MJPEG images). Bottom line, this is a problem for apps like zmNinja and it affects you.
 
 How this affects you: 
@@ -232,7 +231,7 @@ Here is what I've used that works with basic-auth. This requires a basic auth po
 ```
 ####  Authorization with a ReverseProxy
 
-##### Simple Starter
+##### Simple starter
 **STEP 1**: Enable "Append basic auth tokens in images" option in zmNinja->Developer Settings and save. What this does is that image URLs will append a "basicauth" token parameter with your basic authentication credentials. This token can then be parsed by Apache and inserted as a valid Authorization header. Don't enable this option if you are not using HTTPS because the request-URI will be transmitted without encryption and it will contain your basic auth credentials, encoded in base64, which is trivial to decode.
 
 **STEP 2 (Apache)**: Use mod_rewrite and mod_header to convert the token into an authorization in your Apache config. Add this to the relevant section (`VirtualHost` or others)
@@ -253,7 +252,6 @@ Here is what I've used that works with basic-auth. This requires a basic auth po
 ```
 
 ##### A more complete and more secure option
-
 User [Adam Outler](https://github.com/adamoutler) has contributed the following process: see [HERE](https://github.com/pliablepixels/zmNinja/wiki/Apache-Proxy-Authorization-with-HTTPS,-Basic-Auth,-and-ProxyPass).
  Adam also has this to say about why proxies should be recommended for HTTPS enabled ZoneMinder instances: 
 
@@ -268,7 +266,6 @@ The chances are very high that you have enabled ZoneMinder's [Multi-Server](http
 * Go to zmNinja settings and fix your cgi-bin path. the automatic path that is filled in won't work. Here is a hint, go to zoneminder->options->paths and check the value of the cgi-bin path - your zmNinja path will be "base path of your server" + cgi-bin path. 
 
 ### zmNinja montage does not seem smooth - feeds seem a little delayed compared to ZM console
-
 zmNinja does not use `nph-zms` to display live feeds in montage. This is because Chrome only allows a maximum of 6 connections per (sub)domain which means you can't have more than 6 active TCP connections to a single domain at the same time. This also means that you can't display more than 6 monitors together. To avoid this, I use the zoneminder "snapshot" feature that displays a still from the monitor and then refresh it every X seconds (by default X=2 unless you switch to low bandwidth mode. You can change X in developer settings)
 
 That being said, starting v1.3.0 of zmNinja onwards, I now support multi-port that lets you stream as many monitors as you need. As of April 2018, multiport is only available from Isaac Connor's Storage Area fork and is not part of mainstream Zoneminder, unfortunately. Read [this](https://medium.com/zmninja/multi-port-storage-areas-and-more-d5836a336c93) post for more details. Note that thanks to a [webkit bug](https://bugs.webkit.org/show_bug.cgi?id=35377), this feature won't be enabled for iOS devices.
@@ -277,32 +274,25 @@ That being said, starting v1.3.0 of zmNinja onwards, I now support multi-port th
 ## Event images/streaming related
 
 ### Event stream viewing does not work 
-
 * Look at apache error logs - it often gives you hints
 * You may not have php5-gd installed (or php-gd, or libgd). You need this package. For ubuntu it's ``sudo apt-get install php5-gd``. **Make sure you restart apache**.
 
 ### Event thumbnails/images don't show
-
 starting zmNinja 1.3.26 and beyond, if you are using OPT_AUTH you need to enable AUTH_HASH_LOGINS or you won't be able to see image snapshots and thumbnails. Only applicable for mobiles.
 
 ###  zmNinja montage screen shows all my monitors, but in Event Montage, I only see 5? 
-
 You are likely using Chrome (Android or desktop version). Chrome allows a total of 6 simultaneous connections to a domain/sub-domain. ZoneMinder uses a long running TCP stream for each monitor display (keeps sending jpeg images). This means you can only display 6 streams at a time in Chrome. I work around this problem by _not_ asking for live streams in montages - I ask for 'snapshots' and keep refreshing snapshots every 2 seconds. This makes montage display non-realtime, but scales to as many monitors you have. In Event Montage however, I am using zms to display long running streams - trying to do snapshots in event montage is a lot of work and I need to keep track of when the event ends, move to next image etc. I limit this to 5 because I need 1 for control messages.  
 
 ## Other misc. issues
 
 ### I suddently see an error message saying I need to enable ZM_AUTH_HASH_LOGINS. This wasn't there before
-
 Yes. Starting 1.3.027 onwards, due to a new UI web rendering engine that enforces CORS, I've had to change my strategy on how network calls are made. Briefly, on mobile devices, I now use a native HTTP stack and not the browser HTTP stack. However, images are rendered using the browser HTTP stack which causes this message. In short, you need to enable it, and restart ZM.
 
 ### zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?
-
 You need to update an API file in Zoneminder server. ZoneMinder folks haven't yet (as of Apr 2018) made a release with that API change.
 To do it manually,simply replace your `EventsController.php` (typically in `/usr/share/zoneminder/www/api/app/Controller`) with [this one](https://raw.githubusercontent.com/ZoneMinder/zoneminder/85b7baa13178a838fe9fae94405c99fe7d2c669c/web/api/app/Controller/EventsController.php).
 
-
 ### I upgraded ZoneMinder to 1.30.2 or above and zmNinja stopped working!
-
 ZoneMinder changed API packaging with ZM 1.30.2 and above. You will have to read your distro notes on how to **properly** update. Read [this](https://forums.zoneminder.com/viewtopic.php?f=36&t=26002&start=30&hilit=api+broken) thread. Before you think zmNinja is the problem, make sure your [APIs are working](https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM). Summary of reasons why zmNinja might have stopped working:
 - You did not check if your APIs are working after the upgrade 
 - You did not upgrade properly (just updating the ZM package without following distro instructions with ZM is not sufficient)
@@ -311,75 +301,57 @@ ZoneMinder changed API packaging with ZM 1.30.2 and above. You will have to read
 
 
 ### I am running ZM on a custom port. zmNinja is unable to reach my ZoneMinder server but I tried on a regular browser (Firefox/Opera/IE) and it I can reach it 
-
 zmNinja on Android and Desktops uses an embedded chrome browser. Chrome marks certain ports as "unsafe" and won't allow connections to go out. The list of ports to avoid are [here](http://tech-stuff.org/which-ports-are-considered-unsafe-in-browsers/)
 
 ### The Montage screen is causing issues with my ZM server - I get connection timeout issues or MySQL connection problems 
-
 * zmNinja uses a different approach to display montage than ZoneMinder. In zmNinja montage screen, I display a snapshot of each monitor and refresh it every few seconds. This results in many short TCP connections constantly being opened and closed. The reason I have to do this is Chrome only allows 6 connections to a domain, which means if I don't keep terminating TCP connections, I won't be able to show more than 6 monitors. Each time I open a new TCP connection for a snapshot, the ZM backend invokes mySQL to authenticate the request. You will need to increase mySQL `max_connections` in `my.cnf` if you are facing time_wait/timeout issues.
 
 
 ### The app works great - except it doesn't work on ONE Android phone - works in others!
-
 zmNinja uses an embedded chrome browser in its app. If you have safe browsing enabled, it may affect zmNinja. However, if you are facing this problem, its likely you can't access ZM from a mobile web browser either.  The problem that might be occurring is that zmNinja is trying to reach your ZM server and your settings prohibit it from reaching ZM, so it fails. See [this](https://forums.zoneminder.com/viewtopic.php?f=33&t=25946) discussion 
 
 ### APIs are not working ! ZM console works fine.
-
 Read [this](https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM)
 
 
 ### I'm using mocord/record and I don't see events without alarms 
-
 Tap on the "..." menu option and toggle "Show all events". By default, it shows events with at least one alarm frame
 
 ### Taking snapshots or downloading videos don't work in Android
-
 If you are using self-signed certificates, you need to install the certificate on your phone. Installing is as easy as emailing yourself the ".crt" file and tapping on it from your device to install it.
 
 ### Pan/Tilt/Zoom doesn't work
-
 Tilt/Zoom/Presets support has not been added.
 But for this to work, PTZ needs to work in ZM first. Once it works in ZM, try it in ZMNinja. 
 Also note that you may need to disable CSRF in your Options in ZoneMinder - it seems to cause all sorts of issues.
 
 
 ## What is this Event Server?
-
 The Event Server is a contribution I made to ZoneMinder that adds a daemon to the existing list. It listens for new events using shared memory (aka very efficient) and then sends notifications of events to listeners (you can write your own app that listen as well as use zmNinja). This is a chapter on its own, and I have a dedicated page/project for this [here](https://github.com/pliablepixels/zmeventserver). I'd encourage you to install and use it - its very nice.
 
-### I am using your event server. I get push notifications to my desktop apps, but not my iPhone/Android phone 
-
-Both Apple and Android require that only trusted "servers" can push notifications to your phone. By "trusted", they mean the server needs to use the same SSL certificates that zmNinja uses. That way they can make sure only the author of the app can send the app messages. This makes a lot of sense, because otherwise anyone could spam your phone.
-
-What this means is that you need to enable "usePushProxy" in the event server and have it point to my public push server. If you install the event server, this is enabled by default. If it is not working, check your ZM logs (not ZMNinja) to see if zmeventserver is complaining about anything
 
 ### It looks like you allow me to modify the frequency of push notifications. Very cool - will it send me all events that I missed if I make the frequency of a monitor event push to say, 600 seconds? 
-
 Nope. It only sends the latest events. What it does is before sending push notifications, it checks if the last time a push was sent for this monitor is < the time you specified. If it is, it does not send. That's all.
 
-
-## Is this free? 
-
+## Is zmNinja free? 
 The source code is free, grab it, compile it, use it.
 The desktop ports are free as of today. I may charge for it some day.
 The mobile ports are in Appstore/Playstore for a fee.
 
 ## Who are the developers behind this? 
-
 Me.
 
-## Is zmNinja an official ZoneMinder product? 
+## The code needs improvement
+You are being nice. I know the code is terrible. I'm not a coder by profession. This was my first project to learn how to write a mobile app. So the app evolved from no knowledge to some knowledge. It comprises of terrible to passable to reasonable code. There is a reason why my [profile](https://github.com/pliablepixels) says what it says. But hey, if you can improve it, please PR!
 
+## Is zmNinja an official ZoneMinder product? 
 No. But the ZM developers are amazing people who have been very helpful.
 
 ## I want to donate money 
-
 You could either [donate to  to Zoneminder](https://www.bountysource.com/teams/zoneminder) or [donate to zmNinja](https://salt.bountysource.com/teams/zmninja). Donations to ZoneMinder don't contribute to zmNinja, but the ZoneMinder devs will benefit from it, which is fine too.
 
 ## How does zmNinja use my personal data?
-
 Please read [this](https://medium.com/zmninja/zmninja-privacy-and-your-data-5489a5974baf)
 
 ## I want to donate time/expertise/code 
-
 Great. Make sure you read the [license](https://github.com/pliablepixels/zmNinja/blob/master/LICENSE) , read the [contributing guidelines](https://github.com/pliablepixels/zmNinja/blob/master/CONTRIBUTING.md) and if it works for you, happy to see what you'd like to do.
