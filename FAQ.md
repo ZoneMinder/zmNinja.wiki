@@ -17,6 +17,7 @@
 - [Connection/Authentication Issues](#connectionauthentication-issues)
     - [General Tips](#general-tips)
     - [Self signed certs](#self-signed-certs)
+    - [Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP](#everything-works-when-i-use-lan-ip-but-i-get-not-authenticated-when-i-use-wan-ip)
 - [Live Streaming  issues](#live-streaming--issues)
     - [Summary of "Everything works, but I can't see live feed"](#summary-of-everything-works-but-i-cant-see-live-feed)
     - [I can't see stream: And I can't see streams in ZoneMinder webconsole either](#i-cant-see-stream-and-i-cant-see-streams-in-zoneminder-webconsole-either)
@@ -31,7 +32,7 @@
 - [Event images/streaming related](#event-imagesstreaming-related)
     - [Event stream viewing does not work](#event-stream-viewing-does-not-work)
     - [Event thumbnails/images don't show](#event-thumbnailsimages-dont-show)
-- [zmNinja montage screen shows all my monitors, but in Event Montage, I only see 5?](#zmninja-montage-screen-shows-all-my-monitors-but-in-event-montage-i-only-see-5)
+    - [zmNinja montage screen shows all my monitors, but in Event Montage, I only see 5?](#zmninja-montage-screen-shows-all-my-monitors-but-in-event-montage-i-only-see-5)
 - [Other misc. issues](#other-misc-issues)
     - [I suddently see an error message saying I need to enable ZM_AUTH_HASH_LOGINS. This wasn't there before](#i-suddently-see-an-error-message-saying-i-need-to-enable-zm_auth_hash_logins-this-wasnt-there-before)
     - [zmNinja 1.2.515 and beyond says "Need API Upgrade" for the 24hr review feature. What does that mean?](#zmninja-12515-and-beyond-says-need-api-upgrade-for-the-24hr-review-feature-what-does-that-mean)
@@ -40,7 +41,6 @@
     - [The Montage screen is causing issues with my ZM server - I get connection timeout issues or MySQL connection problems](#the-montage-screen-is-causing-issues-with-my-zm-server---i-get-connection-timeout-issues-or-mysql-connection-problems)
     - [The app works great - except it doesn't work on ONE Android phone - works in others!](#the-app-works-great---except-it-doesnt-work-on-one-android-phone---works-in-others)
     - [APIs are not working ! ZM console works fine.](#apis-are-not-working--zm-console-works-fine)
-    - [Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP](#everything-works-when-i-use-lan-ip-but-i-get-not-authenticated-when-i-use-wan-ip)
     - [I'm using mocord/record and I don't see events without alarms](#im-using-mocordrecord-and-i-dont-see-events-without-alarms)
     - [Taking snapshots or downloading videos don't work in Android](#taking-snapshots-or-downloading-videos-dont-work-in-android)
     - [Pan/Tilt/Zoom doesn't work](#pantiltzoom-doesnt-work)
@@ -143,6 +143,37 @@ Do also note that 1.3.027 and beyond use a new WebView called WKWebView (because
 ### Self signed certs
 
 A lot of people use self-signed certs. I'd strongly recommend you use [LetsEncrypt](https://letsencrypt.org) if you can. It's free. That being said zmNinja does support self signed certs. Make sure "Enable Strict SSL" is off in Developer settings. You will need to restart the app.
+
+### Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP
+
+This is likely happening if you use self signed SSL certs.
+If you are using self signed certificated, you should make sure the "common name" matches the hostname (or public IP)
+of the server you are installing ZM in. If not, zmNinja's SSL handshake will fail.
+
+If you have used 'make-ssl-cert' or a similar tool that automatically generates the cert for you, its very likely
+you have certificate that uses the 'unix hostname' of your server. That will not work.
+
+Assuming you are usin apache and have SSL enabled, here is how to regenerate the certs (ubuntu specific, may need to tweak it for your distro)
+
+This will create a self-signed certificate/key pair and store it in /etc/apache2/ssl (you may have to create that directory, or store it elsewhere)
+
+```
+sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/apache2/ssl/zoneminder.key -out /etc/apache2/ssl/zoneminder.crt
+```
+
+Next up, edit your apache ssl config (example /etc/apache2/sites-available/default-ssl.conf)
+And add/modify the following lines:
+
+```
+SSLCertificateFile /etc/apache2/ssl/zoneminder.crt
+SSLCertificateKeyFile /etc/apache2/ssl/zoneminder.key
+```
+
+restart apache
+
+```
+sudo service apache2 restart
+```
 
 
 ## Live Streaming  issues
@@ -254,7 +285,7 @@ That being said, starting v1.3.0 of zmNinja onwards, I now support multi-port th
 
 starting zmNinja 1.3.26 and beyond, if you are using OPT_AUTH you need to enable AUTH_HASH_LOGINS or you won't be able to see image snapshots and thumbnails. Only applicable for mobiles.
 
-##  zmNinja montage screen shows all my monitors, but in Event Montage, I only see 5? 
+###  zmNinja montage screen shows all my monitors, but in Event Montage, I only see 5? 
 
 You are likely using Chrome (Android or desktop version). Chrome allows a total of 6 simultaneous connections to a domain/sub-domain. ZoneMinder uses a long running TCP stream for each monitor display (keeps sending jpeg images). This means you can only display 6 streams at a time in Chrome. I work around this problem by _not_ asking for live streams in montages - I ask for 'snapshots' and keep refreshing snapshots every 2 seconds. This makes montage display non-realtime, but scales to as many monitors you have. In Event Montage however, I am using zms to display long running streams - trying to do snapshots in event montage is a lot of work and I need to keep track of when the event ends, move to next image etc. I limit this to 5 because I need 1 for control messages.  
 
@@ -296,36 +327,6 @@ zmNinja uses an embedded chrome browser in its app. If you have safe browsing en
 
 Read [this](https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM)
 
-### Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP
-
-This is likely happening if you use self signed SSL certs.
-If you are using self signed certificated, you should make sure the "common name" matches the hostname (or public IP)
-of the server you are installing ZM in. If not, zmNinja's SSL handshake will fail.
-
-If you have used 'make-ssl-cert' or a similar tool that automatically generates the cert for you, its very likely
-you have certificate that uses the 'unix hostname' of your server. That will not work.
-
-Assuming you are usin apache and have SSL enabled, here is how to regenerate the certs (ubuntu specific, may need to tweak it for your distro)
-
-This will create a self-signed certificate/key pair and store it in /etc/apache2/ssl (you may have to create that directory, or store it elsewhere)
-
-```
-sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/apache2/ssl/zoneminder.key -out /etc/apache2/ssl/zoneminder.crt
-```
-
-Next up, edit your apache ssl config (example /etc/apache2/sites-available/default-ssl.conf)
-And add/modify the following lines:
-
-```
-SSLCertificateFile /etc/apache2/ssl/zoneminder.crt
-SSLCertificateKeyFile /etc/apache2/ssl/zoneminder.key
-```
-
-restart apache
-
-```
-sudo service apache2 restart
-```
 
 ### I'm using mocord/record and I don't see events without alarms 
 
