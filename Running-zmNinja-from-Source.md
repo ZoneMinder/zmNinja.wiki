@@ -102,7 +102,7 @@ cordova prepare
 
 ## Making an iOS build
 
-Note: You need to be doing this on a mac, with Xcode and the SDK installed
+Note: You need to be doing this on a mac, with Xcode and the SDK installed. You also need to have your developer certificates/etc. (I am not going to detail this out - there are many internet resources on this)
 
 There are a few steps you need to take to get the iOS build working for the first time. If you don't do this, you may get a compilation error that says `ld: library not found for -lGoogleToolboxForMac`
 
@@ -111,17 +111,20 @@ cd platforms/ios
 pod install
 ```
 
-You also need to ensure a provisioning profile is attached and the push notification plugin capability is properly configured. Load up `platforms/ios/zmNinja.xcworkspace` and assign it a code signing profile.Make sure the "Capabilities" tab shows a correctly configured "remote notification" capability.  I'm going light on details, because I assume you are a developer.  
 
 This does not produce an iOS ready ipa. What you need to do then is to open `platforms/ios/zmNinja.xcworkspace`
 in Xcode, and run.
 
 
-To compile a debug build for iOS, from zmNinja project root:
+To compile a debug build for iOS from command line, from zmNinja project root:
+First edit `./build-auto.json` and change the `developmentTeam` id to yours. Then:
 ```bash
- ionic cordova build ios
+ ./build_ios.sh
 ```
-If this results in a missing provisioning profile error, 
+
+To compile using XCode, open `platforms/ios/zmNinja.xcworkspace` - You need to use "Legacy Build" system if you are on XCode 10+. You can change this in XCode `File->Workspace Settings` and then build usual. Also switch to the Capabilities tab and make sure "Remote Notifications" is on in Background Modes and in iCloud section, Key-Value storage is enabled. If you see a "Fix issue" there, clicking on that button resolves everything.
+
+
 
 ## Making an Android build
 
