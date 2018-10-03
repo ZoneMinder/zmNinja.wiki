@@ -184,7 +184,7 @@ sudo service apache2 restart
 
 * Your ZoneMinder live view from the web console doesn't work either. If this is the case, fix ZoneMinder first
 * Your `cgi-bin` setting in zmNinja is incorrect. Please run the wizard
-* You are running zmNinja on Android and you are using Basic Authentication. See [here](#i-cant-see-streams-i-use-basic-auth)
+* You are using Basic Authentication. See [here](#i-cant-see-streams-i-use-basic-auth)
 * You have 'multi-server' configuration enabled and you have done it wrong. Go to ZM Web Console->Options->Servers - if you see any entries there and you don't know what multi-server is, or you don't use it, please disable multi-server
 * When trying to view live images, look at your *webserver* error logs - example Apache's `error.log` - see any image/jpg errors? That means you are missing libraries
 * You have set up a multi-server install of ZM without knowing you did See [here](#i-cant-see-streams--multi-server-is-enabled)
@@ -268,7 +268,7 @@ The chances are very high that you have enabled ZoneMinder's [Multi-Server](http
 ### zmNinja montage does not seem smooth - feeds seem a little delayed compared to ZM console
 zmNinja does not use `nph-zms` to display live feeds in montage. This is because Chrome only allows a maximum of 6 connections per (sub)domain which means you can't have more than 6 active TCP connections to a single domain at the same time. This also means that you can't display more than 6 monitors together. To avoid this, I use the zoneminder "snapshot" feature that displays a still from the monitor and then refresh it every X seconds (by default X=2 unless you switch to low bandwidth mode. You can change X in developer settings)
 
-That being said, starting v1.3.0 of zmNinja onwards, I now support multi-port that lets you stream as many monitors as you need. As of April 2018, multiport is only available from Isaac Connor's Storage Area fork and is not part of mainstream Zoneminder, unfortunately. Read [this](https://medium.com/zmninja/multi-port-storage-areas-and-more-d5836a336c93) post for more details. Note that thanks to a [webkit bug](https://bugs.webkit.org/show_bug.cgi?id=35377), this feature won't be enabled for iOS devices.
+That being said, starting v1.3.0 of zmNinja onwards, I now support multi-port that lets you stream as many monitors as you need. As of April 2018, multiport is only available from Isaac Connor's Storage Area fork and is not part of mainstream Zoneminder, unfortunately. Read [this](https://medium.com/zmninja/multi-port-storage-areas-and-more-d5836a336c93) post for more details. Note that thanks to a [webkit bug](https://bugs.webkit.org/show_bug.cgi?id=35377), this feature is disabled for iOS devices but you can enable it in Developer settings. 
 
 
 ## Event images/streaming related
