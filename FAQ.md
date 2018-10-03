@@ -183,6 +183,7 @@ sudo service apache2 restart
 *Please* be diligent in reviewing this list. You'd be surprised how many times I've had users tell me 'they have checked this list' only to find out later they skimmed details.
 
 * Your ZoneMinder live view from the web console doesn't work either. If this is the case, fix ZoneMinder first
+* Always try with the free desktop version first. Enable debug view by hitting Ctrl/Cmd+Alt+D and you can see debug logs in the console view. I can't emphasize enough how useful this is. 
 * Your `cgi-bin` setting in zmNinja is incorrect. Please run the wizard
 * You are using Basic Authentication. See [here](#i-cant-see-streams-i-use-basic-auth)
 * You have 'multi-server' configuration enabled and you have done it wrong. Go to ZM Web Console->Options->Servers - if you see any entries there and you don't know what multi-server is, or you don't use it, please disable multi-server
