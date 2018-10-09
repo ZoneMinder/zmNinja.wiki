@@ -20,6 +20,7 @@
     - [Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP](#everything-works-when-i-use-lan-ip-but-i-get-not-authenticated-when-i-use-wan-ip)
 - [Live streaming issues](#live-streaming-issues)
     - [Summary of "Everything works, but I can't see live feed"](#summary-of-everything-works-but-i-cant-see-live-feed)
+    - [General note](#general-note)
     - [I can't see stream: And I can't see streams in ZoneMinder webconsole either](#i-cant-see-stream-and-i-cant-see-streams-in-zoneminder-webconsole-either)
     - [I can't see streams: I use basic auth](#i-cant-see-streams-i-use-basic-auth)
         - [Skipping auth for `nph-zms` URLs](#skipping-auth-for-nph-zms-urls)
@@ -30,6 +31,7 @@
     - [I can't see streams: you have cgi-bin issues](#i-cant-see-streams-you-have-cgi-bin-issues)
     - [zmNinja montage does not seem smooth - feeds seem a little delayed compared to ZM console](#zmninja-montage-does-not-seem-smooth---feeds-seem-a-little-delayed-compared-to-zm-console)
 - [Event images/streaming related](#event-imagesstreaming-related)
+    - [General note](#general-note-1)
     - [Event stream viewing does not work](#event-stream-viewing-does-not-work)
     - [Event thumbnails/images don't show](#event-thumbnailsimages-dont-show)
     - [zmNinja montage screen shows all my monitors, but in Event Montage, I only see 5?](#zmninja-montage-screen-shows-all-my-monitors-but-in-event-montage-i-only-see-5)
@@ -192,6 +194,9 @@ sudo service apache2 restart
 * Look at  zmNinja, ZoneMinder and web server error logs at the time of error - one of them should give more clues. Please send me _all_ the logs if you ask for help
 * Read the set of notes below
 
+### General note
+To debug streaming notes, always try with the free desktop version first. When trying to stream simultaneously look at the debug logs of zmNinja (`Ctrl/Cmd+Alt+D` in desktop build, console and/or network tab) and your webserver error logs. 
+
 
 ### I can't see stream: And I can't see streams in ZoneMinder webconsole either
 Check if streaming works in the web interface. If it does not work, zmNinja won't work either. Fix ZM first
@@ -273,6 +278,9 @@ That being said, starting v1.3.0 of zmNinja onwards, I now support multi-port th
 
 
 ## Event images/streaming related
+
+### General note
+To debug streaming notes, always try with the free desktop version first. When trying to stream simultaneously look at the debug logs of zmNinja (`Ctrl/Cmd+Alt+D` in desktop build, console and/or network tab) and your webserver error logs. 
 
 ### Event stream viewing does not work 
 * Look at apache error logs - it often gives you hints
