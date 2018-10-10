@@ -16,6 +16,7 @@
     - [I updated my zmNinja app and all my server settings were cleared. Why?](#i-updated-my-zmninja-app-and-all-my-server-settings-were-cleared-why)
 - [Connection/Authentication issues](#connectionauthentication-issues)
     - [General tips](#general-tips)
+    - [Server Redirects](#server-redirects)
     - [Self signed certs](#self-signed-certs)
     - [Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP](#everything-works-when-i-use-lan-ip-but-i-get-not-authenticated-when-i-use-wan-ip)
 - [Live streaming issues](#live-streaming-issues)
@@ -134,6 +135,7 @@ Do also note that 1.3.027 and beyond use a new WebView called WKWebView (because
 ### General tips
 
 * Most of the issues I've seen so far are because zmNinja cannot reach ZoneMinder
+* Disable server redirects like 302 and then try if using the mobile app
 * To make sure there are no connection issues, launch your **phone browser** and try to reach ZoneMinder. If that doesn't work, neither with zmNinja. Many users try to access ZoneMinder from a desktop browser and/or on the same server it is running and forget the phone is a different device!
 * If you are using SSL, make sure you read the [SSL section](#everything-works-when-i-use-lan-ip-but-i-get-not-authenticated-when-i-use-wan-ip)
 * Don't use funky/special characters in passwords - try changing it to a complex password without funky characters and try
@@ -141,6 +143,11 @@ Do also note that 1.3.027 and beyond use a new WebView called WKWebView (because
 * If you are using basic authentication, make sure your credentials are correct. A good way to test is to first disable basic auth and enable it after you are sure things work without basic auth.
 * Please note zmNinja does NOT support Digest authentication. So please don't put in digest auth info when zmNinja asks for basic authentication
 * Look at your ZM logs and zmNinja logs - they help isolate the problem 
+
+### Server Redirects
+
+If the Wizard fails to connect in the mobile app but works in the desktop app, it may be that your server is sending redirects. Unfortunately,
+the current mobile HTTP stack doesn't handle cookies with redirects well. Till this bug is fixed by the plugin author Wizard won't work. Note that if you are running ZM 1.32 or above, you can directly enter your settings without using the wizard and it will work because it will try and use the new ZM 1.32 `login.json` API first.
 
 ### Self signed certs
 
