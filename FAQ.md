@@ -191,9 +191,16 @@ sudo service apache2 restart
 
 *Please* be diligent in reviewing this list. You'd be surprised how many times I've had users tell me 'they have checked this list' only to find out later they skimmed details.
 
-* Your ZoneMinder live view from the web console doesn't work either. If this is the case, fix ZoneMinder first
+* Your ZoneMinder live view from the web console doesn't work either. If this is the case, fix ZoneMinder first. Before you say "web console works fine", make sure you are running it from a different computer from where ZM is running.
+* The phone/computer running zmNinja does not have access to your ZM server. For example, many people test the web console on their LAN but test zmninja on a WAN connection
 * Always try with the [free desktop version](https://github.com/pliablepixels/zmNinja/releases) first. Enable debug view by hitting Ctrl/Cmd+Alt+D and you can see debug logs in the console view. I can't emphasize enough how useful this is. 
-* Your `cgi-bin` setting in zmNinja is incorrect. Please run the wizard
+* Your `cgi-bin` setting in zmNinja is incorrect. Please run the wizard. There are times when the wizard can fail. In those cases, open up ZM web console, go to view the monitor and do an "Inspect Source" in the browser. That will show you the cgi-bin link that you can use in zmNinja.
+
+For example:
+<img src="https://i.imgur.com/qsCB5QH.png" />
+
+In the above case my zmNinja cgi-bin setting is `https://myserver:myport:/zm/cgi-bin`
+
 * You are using Basic Authentication. See [here](#i-cant-see-streams-i-use-basic-auth)
 * You have 'multi-server' configuration enabled and you have done it wrong. Go to ZM Web Console->Options->Servers - if you see any entries there and you don't know what multi-server is, or you don't use it, please disable multi-server
 * When trying to view live images, look at your *webserver* error logs - example Apache's `error.log` - see any image/jpg errors? That means you are missing libraries
