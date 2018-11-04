@@ -199,7 +199,7 @@ sudo service apache2 restart
 For example:
 <img src="https://i.imgur.com/qsCB5QH.png" />
 
-In the above case my zmNinja cgi-bin setting is `https://myserver:myport:/zm/cgi-bin`
+In the above case my zmNinja cgi-bin setting is `https://myserver:myport/zm/cgi-bin`
 
 * You are using Basic Authentication. See [here](#i-cant-see-streams-i-use-basic-auth)
 * You have 'multi-server' configuration enabled and you have done it wrong. Go to ZM Web Console->Options->Servers - if you see any entries there and you don't know what multi-server is, or you don't use it, please disable multi-server
