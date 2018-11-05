@@ -191,6 +191,8 @@ sudo service apache2 restart
 
 *Please* be diligent in reviewing this list. You'd be surprised how many times I've had users tell me 'they have checked this list' only to find out later they skimmed details.
 
+* You think your APIs are working, but they are really not. If you open a browser and type in `https://yourserver/zm/api/monitors.json` and you see some text on top followed by monitor data, your APIs are _not_ working. You need to search the forums and figure out how to get rid of that text. 
+
 * Your ZoneMinder live view from the web console doesn't work either. If this is the case, fix ZoneMinder first. Before you say "web console works fine", make sure you are running it from a different computer from where ZM is running.
 * The phone/computer running zmNinja does not have access to your ZM server. For example, many people test the web console on their LAN but test zmninja on a WAN connection
 * Always try with the [free desktop version](https://github.com/pliablepixels/zmNinja/releases) first. Enable debug view by hitting Ctrl/Cmd+Alt+D and you can see debug logs in the console view. I can't emphasize enough how useful this is. 
