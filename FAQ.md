@@ -192,6 +192,8 @@ sudo service apache2 restart
 
 *Please* be diligent in reviewing this list. You'd be surprised how many times I've had users tell me 'they have checked this list' only to find out later they skimmed details.
 
+* Starting ZM 1.32 and beyond, please enable `AUTH_HASH_LOGINS` as well as set `AUTH_RELAY` to "hashed"
+
 * You think your APIs are working, but they are really not. If you open a browser and type in `https://yourserver/zm/api/monitors.json` and you see some text on top followed by monitor data, your APIs are _not_ working. You need to search the forums and figure out how to get rid of that text. 
 
 * Your ZoneMinder live view from the web console doesn't work either. If this is the case, fix ZoneMinder first. Before you say "web console works fine", make sure you are running it from a different computer from where ZM is running.
@@ -298,6 +300,8 @@ That being said, starting v1.3.0 of zmNinja onwards, I now support multi-port th
 
 ### 0.8.1. General note
 To debug streaming notes, always try with the free desktop version first. When trying to stream simultaneously look at the debug logs of zmNinja (`Ctrl/Cmd+Alt+D` in desktop build, console and/or network tab) and your webserver error logs. 
+
+Also,  Starting ZM 1.32 and beyond, please enable `AUTH_HASH_LOGINS` as well as set `AUTH_RELAY` to "hashed"
 
 ### 0.8.2. Event stream viewing does not work 
 * Look at apache error logs - it often gives you hints
