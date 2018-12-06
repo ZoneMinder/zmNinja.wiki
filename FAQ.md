@@ -293,7 +293,7 @@ The chances are very high that you have enabled ZoneMinder's [Multi-Server](http
 ### 0.7.7. zmNinja montage does not seem smooth - feeds seem a little delayed compared to ZM console
 zmNinja does not use `nph-zms` to display live feeds in montage. This is because Chrome only allows a maximum of 6 connections per (sub)domain which means you can't have more than 6 active TCP connections to a single domain at the same time. This also means that you can't display more than 6 monitors together. To avoid this, I use the zoneminder "snapshot" feature that displays a still from the monitor and then refresh it every X seconds (by default X=2 unless you switch to low bandwidth mode. You can change X in developer settings)
 
-That being said, starting v1.3.0 of zmNinja onwards, I now support multi-port that lets you stream as many monitors as you need. As of April 2018, multiport is only available from Isaac Connor's Storage Area fork and is not part of mainstream Zoneminder, unfortunately. Read [this](https://medium.com/zmninja/multi-port-storage-areas-and-more-d5836a336c93) post for more details. Note that thanks to a [webkit bug](https://bugs.webkit.org/show_bug.cgi?id=35377), this feature is disabled for iOS devices but you can enable it in Developer settings. 
+That being said, starting v1.3.0 of zmNinja onwards, I now support multi-port (available in ZM 1.32 onwards) that lets you stream as many monitors as you need. Read [this](https://medium.com/zmninja/multi-port-storage-areas-and-more-d5836a336c93) post for more details. 
 
 
 ## 0.8. Event images/streaming related
