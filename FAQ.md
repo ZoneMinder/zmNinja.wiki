@@ -157,7 +157,8 @@ A lot of people use self-signed certs. I'd strongly recommend you use [LetsEncry
 
 ### 0.6.4 SSL settings
 
-If you are getting `SSL protocol/handshake errors` in your logs, you very likely have specific ssl settings enabled server side that your device is not configured.
+If you are getting `SSL protocol/handshake errors` in your logs, you very likely have specific ssl settings enabled server side that your device network stack does not support. Note that just because it works with the device browser does not mean it will work with zmNinja as zmNinja does not use the browser HTTP implementation in mobile devices. 
+
 One use reported that a setting of `ssl_ecdh_curve secp384r1`  in his nginx config was resulting in zmNinja Android not being able to connect to the server. Changing it to `ssl_ecdh_curve secp521r1:secp384r1:prime256v1;` worked for him.
 
 I'd strongly recommend you remove all special ssl settings except the certificate and key file locations, make it work and then add the settings back one by one and see what works/does not work.
