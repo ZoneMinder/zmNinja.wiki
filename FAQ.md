@@ -18,7 +18,8 @@
     - [0.6.1. General tips](#061-general-tips)
     - [0.6.2. Server Redirects](#062-server-redirects)
     - [0.6.3. Self signed certs](#063-self-signed-certs)
-    - [0.6.4. Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP](#064-everything-works-when-i-use-lan-ip-but-i-get-%22not-authenticated%22-when-i-use-wan-ip)
+    - [0.6.4 SSL settings](#064-ssl-settings)
+    - [0.6. Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP](#06-everything-works-when-i-use-lan-ip-but-i-get-%22not-authenticated%22-when-i-use-wan-ip)
 - [0.7. Live streaming issues](#07-live-streaming-issues)
     - [0.7.1. Summary of Everything works, but I can't see live feed](#071-summary-of-everything-works-but-i-cant-see-live-feed)
     - [0.7.2. General note](#072-general-note)
@@ -135,10 +136,10 @@ Do also note that 1.3.027 and beyond use a new WebView called WKWebView (because
 
 ### 0.6.1. General tips
 
-* Most of the issues I've seen so far are because zmNinja cannot reach ZoneMinder
 * Disable server redirects like 302 and then try if using the mobile app
 * To make sure there are no connection issues, launch your **phone browser** and try to reach ZoneMinder. If that doesn't work, neither with zmNinja. Many users try to access ZoneMinder from a desktop browser and/or on the same server it is running and forget the phone is a different device!
 * If you are using SSL, make sure you read the [SSL section](#everything-works-when-i-use-lan-ip-but-i-get-not-authenticated-when-i-use-wan-ip)
+* Specific SSL settings can cause issues with Android or iOS
 * Don't use funky/special characters in passwords - try changing it to a complex password without funky characters and try
 * Use the wizard - I've seen many examples of typos when the user thinks they don't have a typo 
 * If you are using basic authentication, make sure your credentials are correct. A good way to test is to first disable basic auth and enable it after you are sure things work without basic auth.
@@ -154,7 +155,14 @@ the current mobile HTTP stack doesn't handle cookies with redirects well. Till t
 
 A lot of people use self-signed certs. I'd strongly recommend you use [LetsEncrypt](https://letsencrypt.org) if you can. It's free. That being said zmNinja does support self signed certs. Make sure "Enable Strict SSL" is off in Developer settings. You will need to restart the app.
 
-### 0.6.4. Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP
+### 0.6.4 SSL settings
+
+If you are getting `SSL protocol/handshake errors` in your logs, you very likely have specific ssl settings enabled server side that your device is not configured.
+One use reported that a setting of `ssl_ecdh_curve secp384r1`  in his nginx config was resulting in zmNinja Android not being able to connect to the server.
+I'd strongly recommend you remove all special ssl settings except the certificate and key file locations, make it work and then add the settings back one by one and see what works/does not work.
+
+### 0.6. Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP
+
 
 This is likely happening if you use self signed SSL certs.
 If you are using self signed certificated, you should make sure the "common name" matches the hostname (or public IP)
