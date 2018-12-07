@@ -192,7 +192,7 @@ sudo service apache2 restart
 
 *Please* be diligent in reviewing this list. You'd be surprised how many times I've had users tell me 'they have checked this list' only to find out later they skimmed details.
 
-* Starting ZM 1.32 and beyond, please enable `AUTH_HASH_LOGINS` as well as set `AUTH_RELAY` to "hashed"
+* Please enable `AUTH_HASH_LOGINS` as well as set `AUTH_RELAY` to "hashed"
 
 * You think your APIs are working, but they are really not. If you open a browser and type in `https://yourserver/zm/api/monitors.json` and you see some text on top followed by monitor data, your APIs are _not_ working. You need to search the forums and figure out how to get rid of that text. 
 
