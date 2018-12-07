@@ -138,7 +138,7 @@ Do also note that 1.3.027 and beyond use a new WebView called WKWebView (because
 
 * Disable server redirects like 302 and then try if using the mobile app
 * To make sure there are no connection issues, launch your **phone browser** and try to reach ZoneMinder. If that doesn't work, neither with zmNinja. Many users try to access ZoneMinder from a desktop browser and/or on the same server it is running and forget the phone is a different device!
-* If you are using SSL, make sure you read the [SSL section](#everything-works-when-i-use-lan-ip-but-i-get-not-authenticated-when-i-use-wan-ip)
+* Some phones need the SSL certificate installed in the device
 * Specific SSL settings can cause issues with Android or iOS
 * Don't use funky/special characters in passwords - try changing it to a complex password without funky characters and try
 * Use the wizard - I've seen many examples of typos when the user thinks they don't have a typo 
@@ -158,7 +158,8 @@ A lot of people use self-signed certs. I'd strongly recommend you use [LetsEncry
 ### 0.6.4 SSL settings
 
 If you are getting `SSL protocol/handshake errors` in your logs, you very likely have specific ssl settings enabled server side that your device is not configured.
-One use reported that a setting of `ssl_ecdh_curve secp384r1`  in his nginx config was resulting in zmNinja Android not being able to connect to the server.
+One use reported that a setting of `ssl_ecdh_curve secp384r1`  in his nginx config was resulting in zmNinja Android not being able to connect to the server. Changing it to `ssl_ecdh_curve secp521r1:secp384r1:prime256v1;` worked for him.
+
 I'd strongly recommend you remove all special ssl settings except the certificate and key file locations, make it work and then add the settings back one by one and see what works/does not work.
 
 ### 0.6. Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP
