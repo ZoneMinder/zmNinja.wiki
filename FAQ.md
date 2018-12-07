@@ -20,7 +20,7 @@
     - [0.6.3. Self signed certs](#063-self-signed-certs)
     - [0.6.4. Everything works when I use LAN IP, but I get "not authenticated" when I use WAN IP](#064-everything-works-when-i-use-lan-ip-but-i-get-%22not-authenticated%22-when-i-use-wan-ip)
 - [0.7. Live streaming issues](#07-live-streaming-issues)
-    - [0.7.1. Summary of "Everything works, but I can't see live feed"](#071-summary-of-%22everything-works-but-i-cant-see-live-feed%22)
+    - [0.7.1. Summary of Everything works, but I can't see live feed](#071-summary-of-everything-works-but-i-cant-see-live-feed)
     - [0.7.2. General note](#072-general-note)
     - [0.7.3. I can't see stream: And I can't see streams in ZoneMinder webconsole either](#073-i-cant-see-stream-and-i-cant-see-streams-in-zoneminder-webconsole-either)
     - [0.7.4. I can't see streams: I use basic auth](#074-i-cant-see-streams-i-use-basic-auth)
@@ -188,7 +188,7 @@ sudo service apache2 restart
 
 ## 0.7. Live streaming issues
 
-### 0.7.1. Summary of "Everything works, but I can't see live feed"
+### 0.7.1. Summary of Everything works, but I can't see live feed
 
 *Please* be diligent in reviewing this list. You'd be surprised how many times I've had users tell me 'they have checked this list' only to find out later they skimmed details.
 
