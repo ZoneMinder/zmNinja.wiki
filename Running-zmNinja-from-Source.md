@@ -26,37 +26,27 @@ Version note: The code is compiled using the following versions of tools. **If y
 
 
 ```
-cli packages: (/usr/local/lib/node_modules)
+onic:
 
-    @ionic/cli-utils  : 1.19.2
-    ionic (Ionic CLI) : 3.20.0
+   ionic (Ionic CLI) : 4.5.0 (/usr/local/lib/node_modules/ionic)
+   Ionic Framework   : ionic1 1.3.5
+   @ionic/v1-toolkit : 1.0.14
 
-global packages:
+Cordova:
 
-    cordova (Cordova CLI) : 8.0.0 
-    Gulp CLI              : CLI version 3.9.1 Local version 3.9.1
-
-local packages:
-
-    Cordova Platforms : android 6.3.0 ios 4.5.4
-    Ionic Framework   : ionic1 1.3.5
+   cordova (Cordova CLI) : 8.1.2 (cordova-lib@8.1.1)
+   Cordova Platforms     : android 7.1.4, ios 4.5.5
+   Cordova Plugins       : cordova-plugin-ionic-keyboard 2.1.3, cordova-plugin-ionic-webview 2.2.0, (and 29 other plugins)
 
 System:
 
-    Android SDK Tools : 26.1.1
-    ios-deploy        : 1.9.2 
-    Node              : v6.11.2
-    npm               : 3.10.10
-    OS                : macOS High Sierra
-    Xcode             : Xcode 9.4 Build version 9F1027a 
+   Android SDK Tools : 26.1.1 (/Users/Arjun/Library/Android/sdk/)
+   ios-deploy        : 2.0.0
+   NodeJS            : v8.11.2 (/usr/local/bin/node)
+   npm               : 5.6.0
+   OS                : macOS Mojave
+   Xcode             : Xcode 10.1 Build version 10B61
 
-Environment Variables:
-
-    ANDROID_HOME : /Users/pp/Library/Android/sdk/
-
-Misc:
-
-    backend : legacy
 
 ```
 
@@ -64,12 +54,13 @@ Misc:
 
 ### Install NodeJS
 
-Install NodeJS from [here](https://nodejs.org/en/download/). As of Dec 2017, I'm using Node `v6.11.2` (ionic-v1 projects seem to cause errors with newer versions of node. I use [n](https://github.com/tj/n) to manage node versions and switch between them)
+Install NodeJS from [here](https://nodejs.org/en/download/). As of Dec 2018, I'm using Node `v8.11.2`. I use [n](https://github.com/tj/n) to manage node versions and switch between them.
 
 
 ### Install cordova, ionic, and bower
 ```bash
 npm install -g cordova ionic bower 
+npm i -D @ionic/v1-toolkit
 ```
 
 And some more:
@@ -133,7 +124,7 @@ Note that you need the [Android SDK](http://developer.android.com/sdk/index.html
 
 From the zmNinja project root:
 ```bash
- ionic cordova build android
+ ./build_android.sh --debug (or --release)
 ```
 
 
@@ -141,7 +132,7 @@ If this complains of missing SDKs, you need to install the SDK version it reques
 This should produce an APK file. To install it on your phone over adb, you'd do something like
 
 ```bash
-adb install -r platforms/android/build/outputs/apk/android-armv7-debug.apk
+adb install -r <path-to-file>.apk
 ```
 
 ## Making a desktop build
