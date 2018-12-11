@@ -95,6 +95,7 @@ git clone --depth 1 https://github.com/pliablepixels/zmNinja.git
 cd zmNinja
 npm install
 bower install
+ionic cordova platform add android (or ios)
 cordova prepare
 ```
 
