@@ -26,7 +26,7 @@ Version note: The code is compiled using the following versions of tools. **If y
 
 
 ```
-onic:
+Ionic:
 
    ionic (Ionic CLI) : 4.5.0 (/usr/local/lib/node_modules/ionic)
    Ionic Framework   : ionic1 1.3.5
