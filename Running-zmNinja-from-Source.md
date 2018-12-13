@@ -132,7 +132,9 @@ If this complains of missing SDKs, you need to install the SDK version it reques
 This should produce an APK file. To install it on your phone over adb, you'd do something like
 
 ```bash
-adb install -r <path-to-file>.apk
+adb install -r debug_files/android-debug.apk #if you did --debug
+or
+adb install -r release_files/zmNinja.apk #if you did --release 
 ```
 
 ## Making a desktop build
