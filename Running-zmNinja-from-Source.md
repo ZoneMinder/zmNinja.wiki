@@ -133,7 +133,7 @@ This should produce an APK file. To install it on your phone over adb, you'd do 
 
 ```bash
 adb install -r debug_files/android-debug.apk #if you did --debug
-or
+or,
 adb install -r release_files/zmNinja.apk #if you did --release 
 ```
 
