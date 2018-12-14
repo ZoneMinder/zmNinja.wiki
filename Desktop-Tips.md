@@ -3,6 +3,7 @@
 - [Multiple instances](#multiple-instances)
 - [Hotkeys](#hotkeys)
 - [Keyboard bindings](#keyboard-bindings)
+- [Desktop data storage locations] (#desktop-data-storage-locations)
 
 
 ## Scope
@@ -91,3 +92,7 @@ Esc         -> Fit timeline back to view (reset)
 A           -> Previous Day
 D           -> Next Day
 ```
+
+## Desktop data storage locations
+
+The paths, typically, are: %APPDATA%/zmNinjaDesktop for Windows, $XDG_CONFIG_HOME/zmNinjaDesktop or ~/.config/zmNinjaDesktop for Linux and ~/Library/Application Support/zmNinjaDesktop for OSX
