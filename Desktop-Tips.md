@@ -3,7 +3,7 @@
 - [Multiple instances](#multiple-instances)
 - [Hotkeys](#hotkeys)
 - [Keyboard bindings](#keyboard-bindings)
-- [Desktop data storage locations] (#desktop-data-storage-locations)
+- [Desktop data storage locations](#desktop-data-storage-locations)
 
 
 ## Scope
