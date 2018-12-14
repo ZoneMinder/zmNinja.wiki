@@ -95,4 +95,9 @@ D           -> Next Day
 
 ## Desktop data storage locations
 
-The paths, typically, are: %APPDATA%/zmNinjaDesktop for Windows, $XDG_CONFIG_HOME/zmNinjaDesktop or ~/.config/zmNinjaDesktop for Linux and ~/Library/Application Support/zmNinjaDesktop for OSX
+User data is typically stored in the following locations:
+*  `%APPDATA%/zmNinjaDesktop` for Windows, 
+* `$XDG_CONFIG_HOME/zmNinjaDesktop` or `~/.config/zmNinjaDesktop` for Linux, and 
+* `~/Library/Application Support/zmNinjaDesktop` for OSX
+
+To completely remove the app, you may want to delete both the app bundle/binary and these locations as applicable on your system
