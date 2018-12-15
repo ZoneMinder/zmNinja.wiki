@@ -45,21 +45,14 @@ open -n ./zmninjapro.app --args --path=/path/to/instance2 &
 The following hotkeys are supported while the app is running:
 
 ```
-[Cmd/Ctrl] + Alt + F -> toggle between full screen and windowed mode
-[Cmd/Ctrl] + Alt + D -> opens the debug window. 
+[Cmd/Ctrl] + Shift + F -> toggle between full screen and windowed mode
+[Cmd/Ctrl] + Shift + D -> opens the debug window. 
                         Super useful to see what is going on, 
                         especially when things don't work
 
 ```
 
 ## Keyboard bindings
-
-The desktop version supports keyboard bindings as follows:
-**Global:**
-```
-Cmd/Ctrl + Alt + F -> toggle full screen
-Cmd/Ctrl + Alt + D -> open debug window
-```
 
 **Live Monitor View (single view, not montage):**
 ```
