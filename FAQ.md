@@ -370,7 +370,7 @@ Read [this](https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-wor
 Tap on the "..." menu option and toggle "Show all events". By default, it shows events with at least one alarm frame
 
 ### Taking snapshots or downloading videos don't work in Android
-If you are using self-signed certificates, you need to install the certificate on your phone. Installing is as easy as emailing yourself the ".crt" file and tapping on it from your device to install it.
+ If you are unable to download/save, look at your logs. If you see something like `"exception":"java.security.cert.CertPathValidatorException: Trust anchor for certification path not found."` , chances are you are using self-signed certs. You need to install the certificate on your phone. Installing is as easy as emailing yourself the ".crt" file and tapping on it from your device to install it. In general, both Apple and Google have been incrementally tightening rules for self signed certificates - they generally discourage usage of such certs and over time both Chrome (Android) and WkWebView (iOS) have added new restrictions/checks which affects usage.
 
 ### Pan/Tilt/Zoom doesn't work
 Tilt/Zoom/Presets support has not been added.
