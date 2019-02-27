@@ -74,6 +74,9 @@ I've just started uploading instructional videos for zmNinja. I'll add more over
 
 ## Asking for refunds
 
+If you have bought the iOS version of the app, it doesn't look like I can process a refund anymore. If any developer knows how, please let me know. Apple wants you to contact them directly using [this](https://support.apple.com/en-us/HT204084) link.
+
+For Android:
 If you're not happy with zmNinja and have bought the app, please [send me an email](mailto:pliablepixels@gmail.com) **with your order id**.
 
 Note that depending on how long ago you made the order, I may not be able to refund. Its not my policy - The app/play stores disable the refund option. For example, I could not refund an app a user purchased 2 years ago. 
