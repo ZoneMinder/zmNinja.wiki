@@ -148,6 +148,7 @@ I've migrated to using [electron-builder](https://github.com/electron-userland/e
 Typically, just running
 ```
 npm install
+bower install
 ```
 Should have installed everything. Validate by checking you have `electron` installed by invoking it on the command line
 
