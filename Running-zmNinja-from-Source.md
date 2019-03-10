@@ -41,7 +41,7 @@ Cordova:
 
 System:
 
-   Android SDK Tools : 26.1.1 (/Users/Arjun/Library/Android/sdk/)
+   Android SDK Tools : 26.1.1 (/Users/pp/Library/Android/sdk/)
    ios-deploy        : 2.0.0
    ios-sim           : 7.0.0
    NodeJS            : v8.11.2 (/usr/local/bin/node)
