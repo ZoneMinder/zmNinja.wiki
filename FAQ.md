@@ -116,7 +116,7 @@ I put out the source code, so people who know how to compile are able to do it t
 
 * If zmNinja was working, but it stopped after you upgraded ZoneMinder be sure to mention which version was working and which was not. In this case, please make sure you have validated the APIs work
 
-* Before you create an issue, please make sure you have read the sections on [connection issues](https://github.com/pliablepixels/zmNinja/wiki/FAQ#connectionauthentication-issues) and [streaming](https://github.com/pliablepixels/zmNinja/wiki/FAQ#live-streaming-issues) issues. 
+* Before you create an issue, please make sure you have read the sections on [connection issues](https://github.com/pliablepixels/zmNinja/wiki/FAQ#connectionauthentication-issues) and [streaming](https://github.com/pliablepixels/zmNinja/wiki/FAQ#live-streaming-issues) issues and [Step 6 of validating](https://github.com/pliablepixels/zmNinja/wiki/Validating-if-APIs-work-on-ZM) APIs. 
 
 * Its often hard to infer a problem especially when its due to some unique apache/nginx mungling you might have done but haven't told me about it. In such cases, try and give me remote access to your ZM for a day. Configure a limited user with just one monitor. It will save hours of frustration (mostly on my side). Thanks
 
