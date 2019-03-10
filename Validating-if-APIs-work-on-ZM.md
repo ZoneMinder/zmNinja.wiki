@@ -33,6 +33,13 @@ Type in ``http://server/zm/api/monitors.json`` --> you should see a response lik
 }
 
 ```
+
+* Step 6: (If you find your APIs show ok, but zmNinja has issues)
+  * Open a browser, log into ZM
+  * Open a new tab, enter ``http://server/zm/api/host/getVersion.json``
+  * Now, right click and do a `View Source` in your browser (different browsers may have different names for it). This brings up a full source code view of the page. Do you ONLY see the JSON output or do you see gobs of HTML on top like `<pre class=` and lots of cake related messages? If you do, you need to fix it.
+
+
 if you find the page empty, your APIs/permissions have a problem. Please post in the ZM forums (**please DON'T** contact me first as its not a zmNinja bug)
 
 Type in ``http://server/zm/api/events.json`` --> you should see a response like: (this list may be an empty set if you don't have events but you will still see the `{"events":[]}` text - if you find the page empty, your APIs have a problem. Please post in the ZM forums (please **DON'T** contact me first, as its not a zmNinja bug)
@@ -56,8 +63,3 @@ Type in ``http://server/zm/api/events.json`` --> you should see a response like:
  - view or edit access to system
 
 * If you are accessing zmNinja remotely, make sure you first access ZM remotely from your desktop browser, ensure it works and then use the same DNS/IP for zmNinja
-
-### How to report errors
-
-* I'm not a magician. I don't know why something is not working if you don't provide sufficient inputs. Enable debug logs in zmNinja Developer options and then email me the logs. Thats a good start. 
-* Its often hard to infer a problem especially when its due to some unique apache/nginx mungling you might have done but haven't told me about it. In such cases, try and give me remote access to your ZM for a day. Configure a limited user with just one monitor. It will save hours of frustration (mostly on my side). Thanks
