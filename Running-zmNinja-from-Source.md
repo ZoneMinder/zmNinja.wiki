@@ -24,29 +24,30 @@
 
 Version note: The code is compiled using the following versions of tools. **If you are using newer versions of ionic the code may not compile - I don't have the time to upgrade yet. Finally, if you choose to go the source route, I expect you to spend a lot of time yourself debugging first before you create an issue. Even if you do create an issue, I have very limited bandwidth to debug source compilation issues for you.** Thanks.
 
-
+Output of `ionic info`
 ```
 Ionic:
 
    ionic (Ionic CLI) : 4.5.0 (/usr/local/lib/node_modules/ionic)
    Ionic Framework   : ionic1 1.3.5
-   @ionic/v1-toolkit : 1.0.14
+   @ionic/v1-toolkit : 1.0.19
 
 Cordova:
 
    cordova (Cordova CLI) : 8.1.2 (cordova-lib@8.1.1)
-   Cordova Platforms     : android 7.1.4, ios 4.5.5
-   Cordova Plugins       : cordova-plugin-ionic-keyboard 2.1.3, cordova-plugin-ionic-webview 2.2.0, (and 29 other plugins)
+   Cordova Platforms     : android 7.1.4, ios 5.0.0
+   Cordova Plugins       : cordova-plugin-ionic-keyboard 2.1.3, cordova-plugin-ionic-webview 2.2.0,
+(and 30 other plugins)
 
 System:
 
-   Android SDK Tools : 26.1.1 (/Users/pp/Library/Android/sdk/)
+   Android SDK Tools : 26.1.1 (/Users/Arjun/Library/Android/sdk/)
    ios-deploy        : 2.0.0
+   ios-sim           : 7.0.0
    NodeJS            : v8.11.2 (/usr/local/bin/node)
    npm               : 5.6.0
    OS                : macOS Mojave
    Xcode             : Xcode 10.1 Build version 10B61
-
 
 ```
 
