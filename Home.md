@@ -14,4 +14,4 @@ Check out the table of contents on the right for direct access to sub-topics
 
 [Configuring nginx for APIs](https://github.com/pliablepixels/zmNinja/wiki/How-to-configure-APIs-with-nginx)
 
-[How to report errors] (https://github.com/pliablepixels/zmNinja/wiki/FAQ#how-to-report-errors)
+[How to report errors](https://github.com/pliablepixels/zmNinja/wiki/FAQ#how-to-report-errors)
