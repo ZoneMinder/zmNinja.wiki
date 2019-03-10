@@ -112,10 +112,18 @@ I put out the source code, so people who know how to compile are able to do it t
 
 ### How to report errors
 
-* I'm not a magician. I don't know why something is not working if you don't provide sufficient inputs. Enable debug logs in zmNinja Developer options and then email me the logs. Thats a good start. 
+* I'm not a magician. I don't know why something is not working if you don't provide sufficient inputs. Start by creating a [GitHub issue](https://github.com/pliablepixels/zmNinja/issues) and please fill in the template correctly. If you don't want to post debug logs in the issue, [email](mailto:pliablepixels+zmNinja@gmail.com) them to me and mention in the issue you've emailed them (you can email by going to logs screen and tapping on the envelope button (mobile) or you can download logs (cloud icon, desktop version) 
+
+* If zmNinja was working, but it stopped after you upgraded ZoneMinder be sure to mention which version was working and which was not. In this case, please make sure you have validated the APIs work
+
+* Before you create an issue, please make sure you have read the sections on [connection issues](https://github.com/pliablepixels/zmNinja/wiki/FAQ#connectionauthentication-issues) and [streaming](https://github.com/pliablepixels/zmNinja/wiki/FAQ#live-streaming-issues) issues. 
+
 * Its often hard to infer a problem especially when its due to some unique apache/nginx mungling you might have done but haven't told me about it. In such cases, try and give me remote access to your ZM for a day. Configure a limited user with just one monitor. It will save hours of frustration (mostly on my side). Thanks
+
 * I have released the desktop version free - download it [here](https://github.com/pliablepixels/zmNinja/releases). Its always easier to debug on the desktop version - give it a try. If you hit Ctrl+Alt+D (or Cmd+Alt+D) it brings up a debug window - it helps debugging
-* Always tell me what your ZoneMinder version is
+
+* Always tell me what your ZoneMinder & zmNinja versions are
+
 * If your app suddenly stopped working:
     * Send me DEBUG logs of the app
     * tell me what changed (got to be something. You updated the app, you upgraded ZM)
