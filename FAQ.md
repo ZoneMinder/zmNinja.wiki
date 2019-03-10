@@ -112,7 +112,7 @@ I put out the source code, so people who know how to compile are able to do it t
 
 ### How to report errors
 
-* I'm not a magician. I don't know why something is not working if you don't provide sufficient inputs. Start by creating a [GitHub issue](https://github.com/pliablepixels/zmNinja/issues) and please fill in the template correctly. If you don't want to post debug logs in the issue, [email](mailto:pliablepixels+zmNinja@gmail.com) them to me and mention in the issue you've emailed them (you can email by going to logs screen and tapping on the envelope button (mobile) or you can download logs (cloud icon, desktop version) 
+* I don't know why something is not working if you don't provide sufficient inputs. Start by creating a [GitHub issue](https://github.com/pliablepixels/zmNinja/issues) and please fill in the template correctly. If you don't want to post debug logs in the issue, [email](mailto:pliablepixels+zmNinja@gmail.com) them to me and mention in the issue you've emailed them (you can email by going to logs screen and tapping on the envelope button (mobile) or you can download logs (cloud icon, desktop version) 
 
 * If zmNinja was working, but it stopped after you upgraded ZoneMinder be sure to mention which version was working and which was not. In this case, please make sure you have validated the APIs work
 
