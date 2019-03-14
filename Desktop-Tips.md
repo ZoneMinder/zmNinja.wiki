@@ -45,6 +45,7 @@ open -n ./zmninjapro.app --args --path=/path/to/instance2 &
 The following hotkeys are supported while the app is running:
 
 ```
+[Cmd/Ctrl] + L         -> Lock app (if pin code is being used)
 [Cmd/Ctrl] + Shift + F -> toggle between full screen and windowed mode
 [Cmd/Ctrl] + Shift + D -> opens the debug window. 
                         Super useful to see what is going on, 
