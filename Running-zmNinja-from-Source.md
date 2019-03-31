@@ -1,1 +1,1 @@
-[Moved - click here](http://pliablepixels.github.io/zmNinja/)
+[Moved - click here](https://zmninja.readthedocs.io/en/latest/guides/source.html)
