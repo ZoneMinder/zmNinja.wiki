@@ -1,3 +1,5 @@
+Note: I now have annotated help screens. Click [HERE]( https://docs.google.com/document/d/1BqAe1NbvzLpr02LJK4Sfz41L_mI9fmB4I99GriKcNvg/edit?usp=sharing)
+
 
 | Montage | Developer |
 | --- | --- |
