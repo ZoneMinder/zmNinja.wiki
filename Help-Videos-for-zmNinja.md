@@ -1,4 +1,4 @@
-## Note: I now have annotated help screens. Click [HERE]( https://docs.google.com/document/d/1BqAe1NbvzLpr02LJK4Sfz41L_mI9fmB4I99GriKcNvg/edit?usp=sharing)
+## Note: I now have annotated help screens. Click [HERE](https://docs.google.com/document/d/e/2PACX-1vS9z-ANNUbPRMhCWbS-PFJtB_6y6O_vwrZfLE6-TjPo3O0bPQeMUjjeTSXFvILU_w4ZTgU01CM9Hz8p/pub)
 
 ### Videos are not maintained anymore and may not have updated screens
 
